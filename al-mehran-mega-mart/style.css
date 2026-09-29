@@ -1,0 +1,2384 @@
+﻿/*
+Theme Name: AL-MEHRAN MEGA MART
+Author: AL-MEHRAN MEGA MART
+Description: Custom responsive WooCommerce theme based on the approved AL-MEHRAN MEGA MART design.
+Version: 1.0.0
+Text Domain: al-mehran-mega-mart
+*/
+
+/* =========================================================
+   AL-MEHRAN MEGA MART
+   GLOBAL DESIGN SYSTEM
+   ========================================================= */
+
+:root {
+	--amm-burgundy-950: #2b020d;
+	--amm-burgundy-900: #4c0519;
+	--amm-burgundy-800: #881337;
+	--amm-burgundy-700: #9f1239;
+	--amm-red: #be123c;
+
+	--amm-gold-500: #eab308;
+	--amm-gold-400: #facc15;
+	--amm-gold-300: #fde047;
+
+	--amm-white: #ffffff;
+	--amm-slate-50: #f8fafc;
+	--amm-slate-100: #f1f5f9;
+	--amm-slate-200: #e2e8f0;
+	--amm-slate-500: #64748b;
+	--amm-slate-700: #334155;
+	--amm-slate-900: #0f172a;
+
+	--amm-shadow-soft: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+	--amm-shadow-card: 0 2px 12px rgba(0, 0, 0, 0.06);
+
+	--amm-radius: 18px;
+	--amm-radius-lg: 28px;
+}
+
+
+/* =========================================================
+   RESET / GLOBAL
+   ========================================================= */
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	background: var(--amm-slate-50);
+	color: var(--amm-slate-900);
+	font-family: "Plus Jakarta Sans", "Inter", Arial, sans-serif;
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+}
+
+body,
+button,
+input,
+textarea,
+select {
+	font-family: "Plus Jakarta Sans", "Inter", Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	margin-top: 0;
+	font-family: "Outfit", "Plus Jakarta Sans", Arial, sans-serif;
+	line-height: 1.15;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+	display: block;
+}
+
+button,
+input,
+textarea,
+select {
+	font-size: inherit;
+}
+
+button {
+	cursor: pointer;
+}
+
+
+/* =========================================================
+   CONTAINER
+   ========================================================= */
+
+.container,
+.amm-container {
+	width: min(1200px, calc(100% - 32px));
+	margin-inline: auto;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.site-header {
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	background: rgba(255, 255, 255, 0.96);
+	backdrop-filter: blur(12px);
+	border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+	box-shadow: var(--amm-shadow-soft);
+}
+
+.site-header .container {
+	min-height: 76px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 24px;
+}
+
+.site-logo {
+	color: var(--amm-burgundy-800);
+	font-family: "Outfit", sans-serif;
+	font-size: 22px;
+	font-weight: 800;
+	letter-spacing: -0.03em;
+	white-space: nowrap;
+}
+
+.site-navigation ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.site-navigation a {
+	display: inline-flex;
+	align-items: center;
+	padding: 9px 12px;
+	border-radius: 12px;
+	color: var(--amm-slate-700);
+	font-size: 13px;
+	font-weight: 700;
+	transition: 0.2s ease;
+}
+
+.site-navigation a:hover {
+	background: var(--amm-slate-100);
+	color: var(--amm-burgundy-800);
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.amm-hero {
+	position: relative;
+	overflow: hidden;
+	padding: 64px 0;
+	color: var(--amm-white);
+	background:
+		radial-gradient(circle at 80% 20%, rgba(234, 179, 8, 0.15), transparent 30%),
+		linear-gradient(
+			110deg,
+			var(--amm-burgundy-950),
+			var(--amm-burgundy-900) 55%,
+			var(--amm-slate-900)
+		);
+}
+
+.amm-hero::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	opacity: 0.08;
+	background-image: radial-gradient(var(--amm-gold-400) 1px, transparent 1px);
+	background-size: 16px 16px;
+	pointer-events: none;
+}
+
+.amm-hero-grid {
+	position: relative;
+	z-index: 1;
+	display: grid;
+	grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.65fr);
+	gap: 48px;
+	align-items: center;
+}
+
+.amm-hero-content {
+	max-width: 720px;
+}
+
+.amm-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 20px;
+	padding: 7px 14px;
+	border: 1px solid rgba(250, 204, 21, 0.3);
+	border-radius: 999px;
+	background: rgba(234, 179, 8, 0.12);
+	color: var(--amm-gold-300);
+	font-size: 11px;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.amm-hero h1 {
+	margin-bottom: 20px;
+	color: #fff;
+	font-size: clamp(36px, 5vw, 64px);
+	font-weight: 800;
+	letter-spacing: -0.045em;
+}
+
+.amm-hero h1 span {
+	color: var(--amm-gold-400);
+}
+
+.amm-hero-content > p {
+	max-width: 680px;
+	margin: 0 0 28px;
+	color: #e2e8f0;
+	font-size: 15px;
+}
+
+.amm-primary-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 48px;
+	padding: 0 24px;
+	border-radius: 16px;
+	background: var(--amm-gold-500);
+	color: var(--amm-slate-900);
+	font-size: 13px;
+	font-weight: 900;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	box-shadow: 0 0 25px -5px rgba(234, 179, 8, 0.35);
+	transition: 0.2s ease;
+}
+
+.amm-primary-btn:hover {
+	background: var(--amm-gold-400);
+	transform: translateY(-2px);
+}
+
+.amm-hero-card {
+	position: relative;
+	padding: 28px;
+	border: 4px solid rgba(250, 204, 21, 0.35);
+	border-radius: var(--amm-radius-lg);
+	background: #fff;
+	color: var(--amm-slate-900);
+	box-shadow: 0 25px 60px rgba(0, 0, 0, 0.22);
+}
+
+.amm-hero-card::before {
+	content: "AL-MEHRAN";
+	position: absolute;
+	top: -14px;
+	right: 22px;
+	padding: 5px 12px;
+	border-radius: 999px;
+	background: var(--amm-burgundy-800);
+	color: #fff;
+	font-size: 10px;
+	font-weight: 900;
+	letter-spacing: 0.08em;
+}
+
+.amm-hero-card-icon {
+	width: 52px;
+	height: 52px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 14px;
+	border-radius: 16px;
+	background: #ffe4e6;
+	color: var(--amm-burgundy-800);
+	font-size: 24px;
+}
+
+.amm-hero-card h2 {
+	margin-bottom: 5px;
+	color: var(--amm-burgundy-800);
+	font-size: 24px;
+	font-weight: 800;
+}
+
+.amm-hero-card p {
+	margin: 0 0 20px;
+	color: var(--amm-slate-500);
+	font-size: 13px;
+}
+
+.amm-hero-features {
+	display: grid;
+	gap: 8px;
+	padding: 14px;
+	border: 1px solid var(--amm-slate-200);
+	border-radius: 16px;
+	background: var(--amm-slate-50);
+	color: var(--amm-slate-700);
+	font-size: 12px;
+	font-weight: 700;
+}
+
+
+/* =========================================================
+   BUSINESS SELECTOR
+   ========================================================= */
+
+.amm-businesses {
+	padding: 72px 0;
+	background: var(--amm-slate-50);
+}
+
+.amm-section-heading {
+	max-width: 680px;
+	margin: 0 auto 34px;
+	text-align: center;
+}
+
+.amm-section-heading > span {
+	display: inline-block;
+	margin-bottom: 8px;
+	color: var(--amm-burgundy-800);
+	font-size: 11px;
+	font-weight: 900;
+	letter-spacing: 0.12em;
+}
+
+.amm-section-heading h2 {
+	margin-bottom: 10px;
+	color: var(--amm-slate-900);
+	font-size: clamp(28px, 4vw, 40px);
+	font-weight: 800;
+	letter-spacing: -0.035em;
+}
+
+.amm-section-heading p {
+	margin: 0;
+	color: var(--amm-slate-500);
+	font-size: 14px;
+}
+
+.amm-business-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 18px;
+}
+
+.amm-business-card {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	min-height: 300px;
+	padding: 28px;
+	overflow: hidden;
+	border: 1px solid var(--amm-slate-200);
+	border-radius: var(--amm-radius-lg);
+	background: #fff;
+	box-shadow: var(--amm-shadow-card);
+	transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.amm-business-card::after {
+	content: "";
+	position: absolute;
+	width: 150px;
+	height: 150px;
+	right: -55px;
+	bottom: -65px;
+	border-radius: 50%;
+	background: rgba(234, 179, 8, 0.08);
+}
+
+.amm-business-card:hover {
+	transform: translateY(-5px);
+	border-color: rgba(136, 19, 55, 0.2);
+	box-shadow: 0 16px 40px rgba(15, 23, 42, 0.1);
+}
+
+.amm-business-card.mart {
+	border-top: 4px solid var(--amm-burgundy-800);
+}
+
+.amm-business-card.bakers {
+	border-top: 4px solid var(--amm-gold-500);
+}
+
+.amm-business-card.restaurant {
+	border-top: 4px solid #ea580c;
+}
+
+.amm-business-icon {
+	width: 62px;
+	height: 62px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 22px;
+	border-radius: 20px;
+	background: #fff1f2;
+	font-size: 29px;
+}
+
+.amm-business-card.bakers .amm-business-icon {
+	background: #fef9c3;
+}
+
+.amm-business-card.restaurant .amm-business-icon {
+	background: #ffedd5;
+}
+
+.amm-business-label {
+	display: block;
+	margin-bottom: 8px;
+	color: var(--amm-slate-500);
+	font-size: 10px;
+	font-weight: 900;
+	letter-spacing: 0.1em;
+}
+
+.amm-business-card h3 {
+	margin-bottom: 10px;
+	color: var(--amm-burgundy-800);
+	font-size: 21px;
+	font-weight: 800;
+}
+
+.amm-business-card.bakers h3 {
+	color: #a16207;
+}
+
+.amm-business-card.restaurant h3 {
+	color: #c2410c;
+}
+
+.amm-business-card p {
+	margin: 0;
+	color: var(--amm-slate-500);
+	font-size: 12px;
+	line-height: 1.7;
+}
+
+.amm-business-arrow {
+	margin-top: auto;
+	padding-top: 24px;
+	color: var(--amm-burgundy-800);
+	font-size: 12px;
+	font-weight: 900;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+
+/* =========================================================
+   TRUST STRIP
+   ========================================================= */
+
+.amm-trust {
+	padding: 18px 0;
+	background: #fff;
+	border-top: 1px solid var(--amm-slate-200);
+	border-bottom: 1px solid var(--amm-slate-200);
+}
+
+.amm-trust-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 12px;
+}
+
+.amm-trust-grid > div {
+	padding: 14px;
+	border: 1px solid var(--amm-slate-200);
+	border-radius: 16px;
+	background: #fff;
+}
+
+.amm-trust-grid strong,
+.amm-trust-grid span {
+	display: block;
+}
+
+.amm-trust-grid strong {
+	margin-bottom: 3px;
+	color: var(--amm-burgundy-800);
+	font-size: 12px;
+	font-weight: 900;
+}
+
+.amm-trust-grid span {
+	color: var(--amm-slate-500);
+	font-size: 10px;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.site-footer {
+	padding: 32px 0;
+	background: var(--amm-burgundy-950);
+	color: #cbd5e1;
+}
+
+.site-footer .container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.site-footer p {
+	margin: 0;
+	font-size: 12px;
+}
+
+.footer-navigation ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.footer-navigation a {
+	color: #cbd5e1;
+	font-size: 11px;
+}
+
+.footer-navigation a:hover {
+	color: var(--amm-gold-400);
+}
+
+
+/* =========================================================
+   WORDPRESS HELPERS
+   ========================================================= */
+
+.screen-reader-text {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+	.amm-hero {
+		padding: 52px 0;
+	}
+
+	.amm-hero-grid {
+		grid-template-columns: 1fr;
+		gap: 34px;
+	}
+
+	.amm-hero-content {
+		text-align: center;
+		margin-inline: auto;
+	}
+
+	.amm-hero-content > p {
+		margin-inline: auto;
+	}
+
+	.amm-business-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.amm-business-card {
+		min-height: 250px;
+	}
+
+	.amm-trust-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.site-navigation {
+		display: none;
+	}
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+	.container,
+	.amm-container {
+		width: min(100% - 24px, 1200px);
+	}
+
+	.site-header .container {
+		min-height: 64px;
+	}
+
+	.site-logo {
+		font-size: 18px;
+	}
+
+	.amm-hero {
+		padding: 42px 0;
+	}
+
+	.amm-badge {
+		font-size: 9px;
+		padding: 6px 10px;
+	}
+
+	.amm-hero h1 {
+		font-size: 35px;
+	}
+
+	.amm-hero-content > p {
+		font-size: 13px;
+	}
+
+	.amm-primary-btn {
+		width: 100%;
+	}
+
+	.amm-hero-card {
+		padding: 22px;
+		border-width: 3px;
+	}
+
+	.amm-businesses {
+		padding: 52px 0;
+	}
+
+	.amm-section-heading {
+		margin-bottom: 25px;
+	}
+
+	.amm-section-heading h2 {
+		font-size: 29px;
+	}
+
+	.amm-business-card {
+		min-height: 270px;
+		padding: 23px;
+		border-radius: 22px;
+	}
+
+	.amm-business-card h3 {
+		font-size: 19px;
+	}
+
+	.amm-trust-grid {
+		grid-template-columns: 1fr 1fr;
+		gap: 8px;
+	}
+
+	.amm-trust-grid > div {
+		padding: 11px;
+	}
+
+	.site-footer .container {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.footer-navigation ul {
+		gap: 6px;
+	}
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+	.amm-hero h1 {
+		font-size: 31px;
+	}
+
+	.amm-business-card {
+		padding: 20px;
+	}
+
+	.amm-trust-grid {
+		grid-template-columns: 1fr;
+	}
+}
+/* =========================================================
+   AL-MEHRAN MEGA MART
+   HEADER SYSTEM
+   ========================================================= */
+
+.amm-topbar {
+	background: var(--amm-burgundy-950);
+	color: #fff;
+	font-size: 11px;
+}
+
+.amm-topbar-inner {
+	min-height: 34px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.amm-topbar-left,
+.amm-topbar-right {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.amm-topbar-badge {
+	padding: 3px 8px;
+	border-radius: 999px;
+	background: rgba(234, 179, 8, 0.16);
+	color: var(--amm-gold-300);
+	font-size: 9px;
+	font-weight: 900;
+	letter-spacing: .08em;
+}
+
+.amm-topbar-message {
+	color: #e2e8f0;
+}
+
+.amm-phone-link,
+.amm-delivery-link {
+	color: #fff;
+	font-weight: 700;
+}
+
+.amm-phone-link:hover,
+.amm-delivery-link:hover {
+	color: var(--amm-gold-400);
+}
+
+
+/* =========================================================
+   MAIN HEADER
+   ========================================================= */
+
+.amm-main-header {
+	background: #fff;
+	border-bottom: 1px solid var(--amm-slate-200);
+	position: sticky;
+	top: 32px;
+	z-index: 90;
+}
+
+.amm-header-main {
+	min-height: 88px;
+	display: grid;
+	grid-template-columns: auto minmax(280px, 1fr) auto;
+	align-items: center;
+	gap: 28px;
+}
+
+
+/* LOGO */
+
+.amm-logo {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	min-width: 210px;
+}
+
+.amm-logo-icon {
+	width: 48px;
+	height: 48px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 15px;
+	background: var(--amm-burgundy-800);
+	color: var(--amm-gold-400);
+	box-shadow: 0 6px 18px rgba(136, 19, 55, .18);
+}
+
+.amm-logo-icon span {
+	font-size: 22px;
+}
+
+.amm-logo-text strong,
+.amm-logo-text span {
+	display: block;
+}
+
+.amm-logo-text strong {
+	color: var(--amm-burgundy-800);
+	font-family: "Outfit", sans-serif;
+	font-size: 19px;
+	font-weight: 900;
+	letter-spacing: -.03em;
+}
+
+.amm-logo-text span {
+	margin-top: 2px;
+	color: var(--amm-slate-500);
+	font-size: 8px;
+	font-weight: 900;
+	letter-spacing: .1em;
+}
+
+
+/* SEARCH */
+
+.amm-header-search {
+	min-width: 0;
+}
+
+.amm-search-form {
+	height: 46px;
+	display: flex;
+	align-items: center;
+	border: 1px solid var(--amm-slate-200);
+	border-radius: 14px;
+	background: var(--amm-slate-50);
+	overflow: hidden;
+	transition: .2s ease;
+}
+
+.amm-search-form:focus-within {
+	border-color: rgba(136, 19, 55, .4);
+	background: #fff;
+	box-shadow: 0 0 0 3px rgba(136, 19, 55, .06);
+}
+
+.amm-search-icon {
+	flex: 0 0 auto;
+	padding-left: 15px;
+	color: var(--amm-slate-500);
+	font-size: 23px;
+	line-height: 1;
+}
+
+.amm-search-form input[type="search"] {
+	min-width: 0;
+	flex: 1;
+	height: 100%;
+	padding: 0 12px;
+	border: 0;
+	outline: 0;
+	background: transparent;
+	color: var(--amm-slate-900);
+	font-size: 12px;
+}
+
+.amm-search-form input[type="search"]::placeholder {
+	color: #94a3b8;
+}
+
+.amm-search-form button {
+	height: 34px;
+	margin-right: 6px;
+	padding: 0 15px;
+	border: 0;
+	border-radius: 10px;
+	background: var(--amm-burgundy-800);
+	color: #fff;
+	font-size: 11px;
+	font-weight: 800;
+	cursor: pointer;
+}
+
+.amm-search-form button:hover {
+	background: var(--amm-burgundy-700);
+}
+
+
+/* ACTIONS */
+
+.amm-header-actions {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.amm-header-action {
+	min-width: 58px;
+	padding: 7px 6px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2px;
+	border-radius: 12px;
+	color: var(--amm-slate-700);
+	transition: .2s ease;
+}
+
+.amm-header-action:hover {
+	background: var(--amm-slate-100);
+	color: var(--amm-burgundy-800);
+}
+
+.amm-action-icon {
+	font-size: 19px;
+	line-height: 1;
+}
+
+.amm-action-label {
+	font-size: 8px;
+	font-weight: 800;
+	white-space: nowrap;
+}
+
+.amm-cart-button {
+	position: relative;
+	min-width: 94px;
+	min-height: 48px;
+	display: flex;
+	align-items: center;
+	gap: 7px;
+	padding: 6px 10px;
+	border-radius: 14px;
+	background: var(--amm-burgundy-800);
+	color: #fff;
+	transition: .2s ease;
+}
+
+.amm-cart-button:hover {
+	background: var(--amm-burgundy-700);
+	transform: translateY(-1px);
+}
+
+.amm-cart-icon {
+	font-size: 19px;
+	line-height: 1;
+}
+
+.amm-cart-text small,
+.amm-cart-text strong {
+	display: block;
+}
+
+.amm-cart-text small {
+	font-size: 8px;
+	opacity: .8;
+}
+
+.amm-cart-text strong {
+	font-size: 10px;
+	font-weight: 900;
+}
+
+.amm-cart-count {
+	position: absolute;
+	top: -6px;
+	right: -5px;
+	min-width: 19px;
+	height: 19px;
+	padding: 0 4px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 2px solid #fff;
+	border-radius: 999px;
+	background: var(--amm-gold-500);
+	color: var(--amm-slate-900);
+	font-size: 9px;
+	font-weight: 900;
+}
+
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
+.amm-navigation {
+	border-top: 1px solid var(--amm-slate-100);
+	background: #fff;
+}
+
+.amm-navigation-inner {
+	min-height: 44px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.amm-navigation-links,
+.amm-navigation-businesses {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.amm-navigation-links a {
+	padding: 7px 11px;
+	border-radius: 9px;
+	color: var(--amm-slate-700);
+	font-size: 11px;
+	font-weight: 800;
+	white-space: nowrap;
+}
+
+.amm-navigation-links a:hover,
+.amm-navigation-links a.active {
+	background: #fff1f2;
+	color: var(--amm-burgundy-800);
+}
+
+.amm-navigation-businesses {
+	font-size: 9px;
+}
+
+.amm-navigation-businesses > span {
+	margin-right: 3px;
+	color: var(--amm-slate-500);
+	font-weight: 700;
+}
+
+.amm-navigation-businesses a {
+	padding: 5px 8px;
+	border-radius: 999px;
+	background: var(--amm-slate-50);
+	color: var(--amm-slate-700);
+	font-size: 9px;
+	font-weight: 800;
+}
+
+.amm-navigation-businesses a:hover {
+	background: #fff7ed;
+	color: var(--amm-burgundy-800);
+}
+
+
+/* MOBILE SEARCH/BUSINESS BAR */
+
+.amm-mobile-search,
+.amm-mobile-business-bar {
+	display: none;
+}
+
+
+/* =========================================================
+   TABLET HEADER
+   ========================================================= */
+
+@media (max-width: 1050px) {
+
+	.amm-header-main {
+		grid-template-columns: auto 1fr auto;
+		gap: 14px;
+	}
+
+	.amm-logo {
+		min-width: auto;
+	}
+
+	.amm-logo-text span {
+		display: none;
+	}
+
+	.amm-logo-text strong {
+		font-size: 16px;
+	}
+
+	.amm-track-action {
+		display: none;
+	}
+
+	.amm-navigation-businesses {
+		display: none;
+	}
+}
+
+
+/* =========================================================
+   MOBILE HEADER
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+	.amm-topbar {
+		display: none;
+	}
+
+	.amm-main-header {
+		position: sticky;
+		top: 0;
+	}
+
+	.amm-header-main {
+		min-height: 62px;
+		display: flex;
+		gap: 8px;
+	}
+
+	.amm-logo {
+		flex: 1;
+		min-width: 0;
+	}
+
+	.amm-logo-icon {
+		width: 39px;
+		height: 39px;
+		border-radius: 12px;
+	}
+
+	.amm-logo-icon span {
+		font-size: 18px;
+	}
+
+	.amm-logo-text strong {
+		font-size: 15px;
+		white-space: nowrap;
+	}
+
+	.amm-header-search {
+		display: none;
+	}
+
+	.amm-header-actions {
+		gap: 2px;
+	}
+
+	.amm-header-action {
+		min-width: 34px;
+		padding: 5px;
+	}
+
+	.amm-action-label {
+		display: none;
+	}
+
+	.amm-action-icon {
+		font-size: 19px;
+	}
+
+	.amm-header-action.amm-track-action {
+		display: none;
+	}
+
+	.amm-cart-button {
+		min-width: 43px;
+		width: 43px;
+		height: 43px;
+		padding: 0;
+		justify-content: center;
+		border-radius: 12px;
+	}
+
+	.amm-cart-text {
+		display: none;
+	}
+
+	.amm-cart-icon {
+		font-size: 18px;
+	}
+
+	.amm-cart-count {
+		top: -5px;
+		right: -5px;
+	}
+
+	.amm-navigation {
+		display: none;
+	}
+
+	.amm-mobile-search {
+		display: block;
+		padding: 0 0 10px;
+	}
+
+	.amm-mobile-search .amm-search-form {
+		height: 42px;
+	}
+
+	.amm-mobile-search .amm-search-form input[type="search"] {
+		font-size: 12px;
+	}
+
+	.amm-mobile-business-bar {
+		display: flex;
+		gap: 6px;
+		padding: 7px 12px;
+		overflow-x: auto;
+		background: #fff;
+		border-bottom: 1px solid var(--amm-slate-200);
+		scrollbar-width: none;
+	}
+
+	.amm-mobile-business-bar::-webkit-scrollbar {
+		display: none;
+	}
+
+	.amm-mobile-business-bar a {
+		flex: 0 0 auto;
+		padding: 6px 10px;
+		border: 1px solid var(--amm-slate-200);
+		border-radius: 999px;
+		background: var(--amm-slate-50);
+		color: var(--amm-slate-700);
+		font-size: 9px;
+		font-weight: 800;
+		white-space: nowrap;
+	}
+
+	.amm-mobile-business-bar a:hover {
+		border-color: var(--amm-burgundy-800);
+		color: var(--amm-burgundy-800);
+	}
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+	.amm-logo-text strong {
+		font-size: 13px;
+	}
+
+	.amm-logo-icon {
+		width: 35px;
+		height: 35px;
+	}
+
+	.amm-header-action {
+		min-width: 30px;
+	}
+
+	.amm-cart-button {
+		width: 39px;
+		min-width: 39px;
+		height: 39px;
+	}
+}
+/* =========================================================
+   AL-MEHRAN BUSINESS / PRODUCT ARCHIVE
+   Premium Responsive UI
+   ========================================================= */
+
+.amm-business-archive {
+	background: #f7f9fc;
+	color: #14213d;
+}
+
+/* Business Header */
+.amm-business-header {
+	background:
+		radial-gradient(circle at 85% 30%, rgba(255,255,255,.08), transparent 28%),
+		linear-gradient(135deg, #4b0010 0%, #680018 55%, #151a2e 100%);
+	padding: 55px 0 60px;
+	color: #fff;
+}
+
+.amm-business-header .amm-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+.amm-business-header .amm-badge {
+	display: inline-block;
+	background: rgba(255, 193, 7, .14);
+	border: 1px solid rgba(255, 193, 7, .55);
+	color: #ffd000;
+	border-radius: 999px;
+	padding: 8px 16px;
+	font-size: 12px;
+	font-weight: 800;
+	letter-spacing: .7px;
+	margin-bottom: 18px;
+}
+
+.amm-business-header h1 {
+	margin: 0;
+	color: #fff;
+	font-size: clamp(32px, 5vw, 54px);
+	line-height: 1.05;
+	font-weight: 900;
+	letter-spacing: -1.5px;
+}
+
+.amm-business-description {
+	max-width: 700px;
+	margin-top: 16px;
+	color: rgba(255,255,255,.78);
+	font-size: 16px;
+	line-height: 1.7;
+}
+
+/* Products Area */
+.amm-business-products {
+	padding: 55px 0 80px;
+}
+
+.amm-business-products .amm-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+/* Product Grid */
+.amm-product-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 24px;
+}
+
+/* Product Card */
+.amm-product-card {
+	display: flex;
+	flex-direction: column;
+	background: #fff;
+	border: 1px solid #e8edf4;
+	border-radius: 20px;
+	overflow: hidden;
+	text-decoration: none !important;
+	color: #14213d !important;
+	box-shadow: 0 6px 25px rgba(20, 33, 61, .06);
+	transition:
+		transform .25s ease,
+		box-shadow .25s ease,
+		border-color .25s ease;
+}
+
+.amm-product-card:hover {
+	transform: translateY(-6px);
+	border-color: rgba(151, 15, 57, .25);
+	box-shadow: 0 18px 40px rgba(20, 33, 61, .13);
+}
+
+/* Product Image */
+.amm-product-image {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	aspect-ratio: 1 / 1;
+	background: #f8fafc;
+	overflow: hidden;
+}
+
+.amm-product-image img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	padding: 18px;
+	transition: transform .35s ease;
+}
+
+.amm-product-card:hover .amm-product-image img {
+	transform: scale(1.045);
+}
+
+/* Product Content */
+.amm-product-content {
+	padding: 18px 18px 20px;
+}
+
+.amm-product-content h2 {
+	margin: 0 0 10px;
+	font-size: 17px;
+	line-height: 1.35;
+	font-weight: 800;
+	color: #14213d;
+}
+
+.amm-product-price {
+	font-size: 18px;
+	font-weight: 900;
+	color: #970f39;
+}
+
+.amm-product-price del {
+	color: #9aa3b2;
+	font-size: 14px;
+	font-weight: 500;
+	margin-right: 5px;
+}
+
+.amm-product-price ins {
+	text-decoration: none;
+	color: #970f39;
+}
+
+/* Empty State */
+.amm-no-products {
+	background: #fff;
+	border: 1px solid #e7ebf2;
+	border-radius: 20px;
+	padding: 65px 25px;
+	text-align: center;
+	box-shadow: 0 8px 30px rgba(20,33,61,.05);
+}
+
+.amm-no-products h2 {
+	margin: 0 0 10px;
+	color: #14213d;
+	font-size: 28px;
+	font-weight: 800;
+}
+
+.amm-no-products p {
+	margin: 0 auto;
+	max-width: 550px;
+	color: #68758a;
+	line-height: 1.7;
+}
+
+/* Pagination */
+.amm-pagination {
+	margin-top: 45px;
+	display: flex;
+	justify-content: center;
+}
+
+.amm-pagination .nav-links {
+	display: flex;
+	gap: 8px;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.amm-pagination a,
+.amm-pagination span {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 42px;
+	height: 42px;
+	padding: 0 13px;
+	border-radius: 10px;
+	border: 1px solid #e1e6ee;
+	background: #fff;
+	color: #14213d;
+	text-decoration: none;
+	font-weight: 700;
+}
+
+.amm-pagination .current {
+	background: #970f39;
+	border-color: #970f39;
+	color: #fff;
+}
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+	.amm-product-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+
+	.amm-business-products {
+		padding-top: 45px;
+	}
+
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+	.amm-business-header {
+		padding: 38px 0 42px;
+	}
+
+	.amm-business-header .amm-container,
+	.amm-business-products .amm-container {
+		padding-left: 16px;
+		padding-right: 16px;
+	}
+
+	.amm-business-header h1 {
+		font-size: 34px;
+		letter-spacing: -.8px;
+	}
+
+	.amm-business-description {
+		font-size: 14px;
+	}
+
+	.amm-business-products {
+		padding: 32px 0 55px;
+	}
+
+	.amm-product-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 14px;
+	}
+
+	.amm-product-card {
+		border-radius: 15px;
+	}
+
+	.amm-product-image img {
+		padding: 10px;
+	}
+
+	.amm-product-content {
+		padding: 13px 12px 15px;
+	}
+
+	.amm-product-content h2 {
+		font-size: 14px;
+		margin-bottom: 7px;
+	}
+
+	.amm-product-price {
+		font-size: 16px;
+	}
+
+	.amm-product-price del {
+		font-size: 12px;
+	}
+
+	.amm-no-products {
+		padding: 45px 18px;
+		border-radius: 16px;
+	}
+
+	.amm-no-products h2 {
+		font-size: 23px;
+	}
+
+}
+
+/* =========================================================
+   SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+	.amm-product-grid {
+		gap: 10px;
+	}
+
+	.amm-product-content {
+		padding-left: 10px;
+		padding-right: 10px;
+	}
+
+	.amm-product-content h2 {
+		font-size: 13px;
+	}
+
+}
+/* =========================================================
+   AL-MEHRAN — PREMIUM PRODUCT CARD V2
+   ========================================================= */
+
+.amm-product-card {
+	position: relative;
+	background: #ffffff;
+	border: 1px solid #e8eaf0;
+	border-radius: 22px;
+	overflow: hidden;
+	box-shadow: 0 8px 28px rgba(20, 33, 61, 0.07);
+	transition: all .28s ease;
+}
+
+.amm-product-card:hover {
+	transform: translateY(-7px);
+	border-color: rgba(151, 15, 57, .18);
+	box-shadow: 0 18px 42px rgba(20, 33, 61, .14);
+}
+
+
+/* Product image area */
+
+.amm-product-image {
+	background: #f8f9fb;
+	aspect-ratio: 1 / 1;
+	border-bottom: 1px solid #eef0f4;
+	padding: 0;
+}
+
+.amm-product-image img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	padding: 0;
+	display: block;
+	transition: transform .4s ease;
+}
+
+.amm-product-card:hover .amm-product-image img {
+	transform: scale(1.05);
+}
+
+
+/* =========================================================
+   SALE BADGE — PREMIUM RIBBON
+   ========================================================= */
+
+.amm-sale-badge {
+	top: 15px;
+	left: 15px;
+
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+
+	padding: 8px 13px;
+
+	background: #970f39;
+	color: #ffffff;
+
+	border-radius: 8px;
+
+	font-size: 11px;
+	font-weight: 900;
+	text-transform: uppercase;
+	letter-spacing: .6px;
+
+	box-shadow: 0 5px 14px rgba(151, 15, 57, .25);
+}
+
+
+/* Out of stock badge */
+
+.amm-stock-badge {
+	top: 15px;
+	right: 15px;
+
+	padding: 8px 12px;
+
+	background: #202a3b;
+	color: #fff;
+
+	border-radius: 8px;
+
+	font-size: 10px;
+	font-weight: 800;
+}
+
+
+/* =========================================================
+   PRODUCT CONTENT
+   ========================================================= */
+
+.amm-product-content {
+	padding: 19px 19px 20px;
+}
+
+.amm-product-brand {
+	margin-bottom: 7px;
+
+	color: #9a1a43;
+
+	font-size: 10px;
+	font-weight: 900;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+
+.amm-product-title-link h2 {
+	color: #14213d;
+
+	font-size: 17px;
+	line-height: 1.35;
+	font-weight: 800;
+
+	margin: 0 0 11px;
+
+	display: -webkit-box;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+
+
+/* =========================================================
+   PRICE
+   ========================================================= */
+
+.amm-product-price {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 7px;
+
+	margin-bottom: 7px;
+
+	font-size: 20px;
+	font-weight: 900;
+	color: #970f39;
+}
+
+.amm-product-price del {
+	color: #9ba3af;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.amm-product-price ins {
+	color: #970f39;
+	text-decoration: none;
+}
+
+
+/* =========================================================
+   STOCK
+   ========================================================= */
+
+.amm-product-stock {
+	margin: 4px 0 14px;
+}
+
+.amm-in-stock,
+.amm-out-stock {
+	font-size: 12px;
+	font-weight: 800;
+}
+
+.amm-in-stock {
+	color: #16844b;
+}
+
+.amm-out-stock {
+	color: #c62828;
+}
+
+
+/* =========================================================
+   ADD TO CART
+   ========================================================= */
+
+.amm-product-action {
+	margin-top: 0;
+}
+
+.amm-add-cart-btn {
+	width: 100%;
+	min-height: 46px;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+
+	border-radius: 12px;
+
+	background: #970f39;
+	color: #fff !important;
+
+	font-size: 14px;
+	font-weight: 800;
+
+	box-shadow: 0 5px 14px rgba(151, 15, 57, .18);
+
+	transition: all .22s ease;
+}
+
+.amm-add-cart-btn:hover {
+	background: #78082d;
+	color: #fff !important;
+
+	transform: translateY(-2px);
+
+	box-shadow: 0 8px 20px rgba(151, 15, 57, .25);
+}
+
+
+/* View Options */
+
+.amm-view-options-btn {
+	background: #14213d;
+	box-shadow: 0 5px 14px rgba(20, 33, 61, .15);
+}
+
+.amm-view-options-btn:hover {
+	background: #0d172b;
+}
+
+
+/* Disabled */
+
+.amm-disabled-btn {
+	background: #e4e7ec;
+	color: #7b8492 !important;
+	box-shadow: none;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+	.amm-product-card {
+		border-radius: 17px;
+	}
+
+	.amm-product-content {
+		padding: 14px;
+	}
+
+	.amm-product-title-link h2 {
+		font-size: 14px;
+	}
+
+	.amm-product-price {
+		font-size: 17px;
+	}
+
+	.amm-product-price del {
+		font-size: 12px;
+	}
+
+	.amm-add-cart-btn {
+		min-height: 43px;
+		font-size: 13px;
+		border-radius: 10px;
+	}
+
+	.amm-sale-badge,
+	.amm-stock-badge {
+		top: 10px;
+		font-size: 9px;
+		padding: 7px 9px;
+	}
+
+	.amm-sale-badge {
+		left: 10px;
+	}
+
+	.amm-stock-badge {
+		right: 10px;
+	}
+}
+/* =========================================================
+   AL-MEHRAN PRODUCT CARD — TYPOGRAPHY + IMAGE FIX
+   ========================================================= */
+
+/* Product image: NO CROPPING */
+.amm-product-image {
+	background: #ffffff;
+	aspect-ratio: 1 / 1;
+	padding: 18px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+}
+
+.amm-product-image img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain !important;
+	padding: 0 !important;
+	display: block;
+	transition: transform .35s ease;
+}
+
+.amm-product-card:hover .amm-product-image img {
+	transform: scale(1.035);
+}
+
+
+/* Product title — cleaner premium look */
+.amm-product-title-link h2 {
+	margin: 0 0 12px;
+
+	color: #172033;
+
+	font-family:
+		-apple-system,
+		BlinkMacSystemFont,
+		"Segoe UI",
+		Roboto,
+		Arial,
+		sans-serif;
+
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 1.45;
+
+	letter-spacing: -0.15px;
+
+	display: block;
+
+	/* Don't force ugly truncation */
+	overflow: visible;
+}
+
+
+/* Product content spacing */
+.amm-product-content {
+	padding: 18px 19px 20px;
+}
+
+
+/* Price typography */
+.amm-product-price {
+	font-family:
+		-apple-system,
+		BlinkMacSystemFont,
+		"Segoe UI",
+		Roboto,
+		Arial,
+		sans-serif;
+
+	font-size: 19px;
+	font-weight: 800;
+	letter-spacing: -0.2px;
+}
+
+
+/* Sale badge slightly more refined */
+.amm-sale-badge {
+	top: 14px;
+	left: 14px;
+
+	padding: 7px 12px;
+
+	border-radius: 7px;
+
+	font-size: 10px;
+	font-weight: 800;
+	letter-spacing: .7px;
+}
+
+
+/* Mobile */
+@media (max-width: 767px) {
+
+	.amm-product-image {
+		padding: 10px;
+	}
+
+	.amm-product-title-link h2 {
+		font-size: 14px;
+		line-height: 1.4;
+		font-weight: 700;
+	}
+
+	.amm-product-content {
+		padding: 14px;
+	}
+
+	.amm-product-price {
+		font-size: 17px;
+	}
+}
+/* =========================================================
+   AL-MEHRAN HOMEPAGE CART BUTTON
+   HOMEPAGE ONLY
+   IMPORTANT: Does NOT affect single product page
+========================================================= */
+
+.amm-home-product-card .woocommerce-cart-action .button,
+.amm-home-product-card .woocommerce-cart-action .add_to_cart_button {
+	background-color: #881337 !important;
+	color: #ffffff !important;
+
+	font-size: 8px !important;
+	font-weight: 900 !important;
+
+	padding: 0 8px !important;
+	height: 31px !important;
+	min-width: 62px !important;
+
+	border-radius: 8px !important;
+	border: none !important;
+
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+
+	text-transform: none !important;
+	letter-spacing: 0 !important;
+	white-space: nowrap !important;
+
+	box-shadow: 0 3px 8px rgba(136, 19, 55, 0.16) !important;
+
+	transition:
+		background-color .2s ease,
+		transform .2s ease,
+		box-shadow .2s ease !important;
+}
+
+.amm-home-product-card .woocommerce-cart-action .button:hover,
+.amm-home-product-card .woocommerce-cart-action .add_to_cart_button:hover {
+	background-color: #6f0f2d !important;
+	color: #ffffff !important;
+
+	transform: translateY(-1px) !important;
+
+	box-shadow: 0 5px 12px rgba(136, 19, 55, 0.22) !important;
+}
+
+.amm-home-product-card .woocommerce-cart-action .added_to_cart {
+	font-size: 8px !important;
+	font-weight: 700 !important;
+
+	color: #ca8a04 !important;
+
+	margin-left: 5px !important;
+
+	text-decoration: underline !important;
+}
+
+
+/* =========================================================
+   HOMEPAGE CART BUTTON — MOBILE
+========================================================= */
+
+@media (max-width: 640px) {
+
+	.amm-home-product-card .woocommerce-cart-action .button,
+	.amm-home-product-card .woocommerce-cart-action .add_to_cart_button {
+
+		height: 28px !important;
+		min-width: 55px !important;
+
+		padding: 0 7px !important;
+
+		border-radius: 7px !important;
+
+		font-size: 7px !important;
+	}
+
+	.amm-home-product-card .woocommerce-cart-action .added_to_cart {
+		font-size: 7px !important;
+		margin-left: 4px !important;
+	}
+}
+}
+
+.woocommerce-cart-action .button:hover,
+.woocommerce-cart-action .add_to_cart_button:hover {
+    background-color: #4c0519 !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(136, 19, 55, 0.3) !important;
+}
+
+.woocommerce-cart-action .added_to_cart {
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    color: #ca8a04 !important;
+    margin-left: 6px !important;
+    text-decoration: underline !important;
+}
+/* =========================================================
+   AL-MEHRAN WORDPRESS MENU
+   Professional Navigation UI
+========================================================= */
+
+.amm-primary-menu {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.amm-primary-menu > li {
+	margin: 0;
+	padding: 0;
+	position: relative;
+	list-style: none;
+}
+
+.amm-primary-menu > li > a {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+
+	padding: 14px 16px;
+
+	color: #ffffff;
+	text-decoration: none;
+
+	font-size: 13px;
+	font-weight: 800;
+
+	white-space: nowrap;
+
+	border-bottom: 2px solid transparent;
+
+	transition:
+		background-color .2s ease,
+		color .2s ease,
+		border-color .2s ease;
+}
+
+/* Hover */
+
+.amm-primary-menu > li > a:hover {
+	background: #1e293b;
+	color: #facc15;
+	border-bottom-color: #facc15;
+}
+
+
+/* Active menu */
+
+.amm-primary-menu > li.current-menu-item > a,
+.amm-primary-menu > li.current-menu-ancestor > a,
+.amm-primary-menu > li.current_page_item > a {
+	color: #facc15;
+	border-bottom-color: #facc15;
+}
+
+
+/* =========================================================
+   MENU ICONS
+========================================================= */
+
+.amm-primary-menu > li > a::before {
+	font-family: "Font Awesome 6 Free";
+	font-weight: 900;
+
+	font-size: 13px;
+
+	color: #facc15;
+
+	display: inline-block;
+}
+
+
+/* Home */
+
+.amm-primary-menu > li:nth-child(1) > a::before {
+	content: "\f015";
+}
+
+
+/* Mega Mart */
+
+.amm-primary-menu > li:nth-child(2) > a::before {
+	content: "\f07a";
+}
+
+
+/* Bakers */
+
+.amm-primary-menu > li:nth-child(3) > a::before {
+	content: "\f7ec";
+}
+
+
+/* Restaurant */
+
+.amm-primary-menu > li:nth-child(4) > a::before {
+	content: "\f2e7";
+}
+
+
+/* =========================================================
+   MOBILE SAFETY
+========================================================= */
+
+@media (max-width: 767px) {
+
+	.amm-primary-menu {
+		width: 100%;
+		overflow-x: auto;
+
+		scrollbar-width: none;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	.amm-primary-menu::-webkit-scrollbar {
+		display: none;
+	}
+
+	.amm-primary-menu > li {
+		flex: 0 0 auto;
+	}
+
+	.amm-primary-menu > li > a {
+		padding: 12px 13px;
+		font-size: 12px;
+	}
+
+}
+/* =========================================================
+   WOOCOMMERCE THANK YOU / ORDER RECEIVED PAGE POLISH
+========================================================= */
+
+.woocommerce-order {
+    max-width: 900px;
+    margin: 40px auto 60px auto;
+    padding: 0 15px;
+    font-family: inherit;
+    color: #1e293b;
+}
+
+/* Success Heading */
+.woocommerce-order > .woocommerce-notice--success,
+.woocommerce-thankyou-order-received {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #16a34a;
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+}
+
+/* Order Meta Overview Grid (Order Number, Date, Total, Payment Method) */
+ul.woocommerce-order-overview.woocommerce-thankyou-order-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px !important;
+    list-style: none !important;
+    margin: 0 0 30px 0 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+ul.woocommerce-order-overview li {
+    border-right: 1px solid #f1f5f9;
+    padding: 5px 12px;
+    margin: 0 !important;
+    font-size: 13px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+}
+
+ul.woocommerce-order-overview li:last-child {
+    border-right: none;
+}
+
+ul.woocommerce-order-overview li strong {
+    display: block;
+    font-size: 16px;
+    color: #0f172a;
+    font-weight: 700;
+    margin-top: 4px;
+    text-transform: none;
+}
+
+/* Headings */
+.woocommerce-order h2,
+.woocommerce-order h3,
+.woocommerce-order .woocommerce-order-details__title,
+.woocommerce-order .woocommerce-column__title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 30px 0 15px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+/* Order Details Table */
+.woocommerce-order table.woocommerce-table--order-details {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.woocommerce-order table.woocommerce-table--order-details th,
+.woocommerce-order table.woocommerce-table--order-details td {
+    padding: 14px 18px;
+    font-size: 14px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.woocommerce-order table.woocommerce-table--order-details thead th {
+    background: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+.woocommerce-order table.woocommerce-table--order-details tbody td.woocommerce-table__product-name {
+    color: #1e293b;
+    font-weight: 500;
+}
+
+.woocommerce-order table.woocommerce-table--order-details tfoot th {
+    background: #fafafa;
+    color: #475569;
+    font-weight: 600;
+    border-top: 1px solid #e2e8f0;
+}
+
+.woocommerce-order table.woocommerce-table--order-details tfoot td {
+    background: #fafafa;
+    color: #0f172a;
+    font-weight: 700;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* Customer / Billing Address Section */
+.woocommerce-order .woocommerce-customer-details {
+    margin-top: 30px;
+}
+
+.woocommerce-order .woocommerce-customer-details address {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    font-style: normal;
+    line-height: 1.8;
+    color: #334155;
+    font-size: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.woocommerce-order .woocommerce-customer-details address p {
+    margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    ul.woocommerce-order-overview.woocommerce-thankyou-order-details {
+        grid-template-columns: 1fr 1fr;
+    }
+    ul.woocommerce-order-overview li {
+        border-right: none;
+        border-bottom: 1px solid #f1f5f9;
+        padding-bottom: 8px;
+    }
+}
