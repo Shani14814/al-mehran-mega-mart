@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - Business Archive Template
  * File: taxonomy-amm_business.php
@@ -176,15 +176,15 @@ if ($business_slug === 'al-mehran-mega-mart') {
         </div>
 
         <!-- PAGINATION -->
-        <div class="pt-6 flex justify-center">
+        <nav class="amm-pagination flex justify-center pt-8 pb-4" aria-label="Business Products Pagination">
             <?php
             echo paginate_links(array(
-                'prev_text' => '<i class="fas fa-chevron-left"></i>',
-                'next_text' => '<i class="fas fa-chevron-right"></i>',
+                'prev_text' => '<i class="fas fa-chevron-left text-xs"></i> <span>Prev</span>',
+                'next_text' => '<span>Next</span> <i class="fas fa-chevron-right text-xs"></i>',
                 'type'      => 'list',
             ));
             ?>
-        </div>
+        </nav>
 
     <?php else : ?>
         <div class="bg-white p-12 rounded-3xl border border-slate-200 text-center space-y-4 shadow-card">

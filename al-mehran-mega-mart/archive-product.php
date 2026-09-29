@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - Shop / Category Archive Template
  * File: woocommerce/archive-product.php
@@ -233,21 +233,21 @@ get_header();
                 </div>
 
                 <!-- PAGINATION -->
-                <div class="pt-6 flex justify-center">
+                <nav class="amm-pagination flex justify-center pt-8 pb-4" aria-label="Product Catalog Pagination">
                     <?php
                     echo paginate_links(array(
                         'base'         => esc_url_raw(str_replace(999999999, '%#%', remove_query_arg('add-to-cart', get_pagenum_link(999999999, false)))),
                         'format'       => '',
                         'current'      => max(1, get_query_var('paged')),
                         'total'        => $wp_query->max_num_pages,
-                        'prev_text'    => '&larr; Previous',
-                        'next_text'    => 'Next &rarr;',
+                        'prev_text'    => '<i class="fas fa-chevron-left text-xs"></i> <span>Prev</span>',
+                        'next_text'    => '<span>Next</span> <i class="fas fa-chevron-right text-xs"></i>',
                         'type'         => 'list',
-                        'end_size'     => 3,
-                        'mid_size'     => 3,
+                        'end_size'     => 2,
+                        'mid_size'     => 2,
                     ));
                     ?>
-                </div>
+                </nav>
 
             <?php else : ?>
                 <!-- EMPTY STATE -->

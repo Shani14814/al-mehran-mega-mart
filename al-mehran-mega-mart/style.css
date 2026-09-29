@@ -1,4 +1,4 @@
-﻿/*
+/*
 Theme Name: AL-MEHRAN MEGA MART
 Author: AL-MEHRAN MEGA MART
 Description: Custom responsive WooCommerce theme based on the approved AL-MEHRAN MEGA MART design.
@@ -1448,40 +1448,135 @@ button {
 	line-height: 1.7;
 }
 
-/* Pagination */
-.amm-pagination {
-	margin-top: 45px;
+/* =========================================================
+   PAGINATION (Amazon / Daraz Modern Style)
+   ========================================================= */
+.amm-pagination,
+.woocommerce-pagination {
+	margin-top: 36px;
+	margin-bottom: 24px;
 	display: flex;
 	justify-content: center;
+	align-items: center;
+	width: 100%;
 }
 
-.amm-pagination .nav-links {
-	display: flex;
-	gap: 8px;
-	flex-wrap: wrap;
-	justify-content: center;
+.amm-pagination ul.page-numbers,
+.woocommerce-pagination ul.page-numbers,
+ul.page-numbers {
+	display: flex !important;
+	flex-direction: row !important;
+	align-items: center !important;
+	justify-content: center !important;
+	flex-wrap: wrap !important;
+	gap: 8px !important;
+	list-style: none !important;
+	padding: 0 !important;
+	margin: 0 !important;
 }
 
+ul.page-numbers > li {
+	list-style: none !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	display: inline-flex !important;
+}
+
+ul.page-numbers a.page-numbers,
+ul.page-numbers span.page-numbers,
 .amm-pagination a,
 .amm-pagination span {
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	min-width: 42px;
-	height: 42px;
-	padding: 0 13px;
-	border-radius: 10px;
-	border: 1px solid #e1e6ee;
-	background: #fff;
-	color: #14213d;
-	text-decoration: none;
-	font-weight: 700;
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	min-width: 42px !important;
+	height: 42px !important;
+	padding: 0 14px !important;
+	border-radius: 10px !important;
+	border: 1px solid #e2e8f0 !important;
+	background: #ffffff !important;
+	color: #1e293b !important;
+	text-decoration: none !important;
+	font-weight: 700 !important;
+	font-size: 13px !important;
+	transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+	box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+	gap: 6px !important;
+	user-select: none !important;
 }
 
+/* Hover State */
+ul.page-numbers a.page-numbers:hover,
+.amm-pagination a:hover {
+	border-color: #881337 !important;
+	color: #881337 !important;
+	background: #fff1f2 !important;
+	transform: translateY(-1px) !important;
+	box-shadow: 0 4px 6px -1px rgba(136, 19, 55, 0.12) !important;
+}
+
+/* Active / Current Page */
+ul.page-numbers span.page-numbers.current,
 .amm-pagination .current {
-	background: #970f39;
-	border-color: #970f39;
-	color: #fff;
+	background: #881337 !important;
+	border-color: #881337 !important;
+	color: #ffffff !important;
+	font-weight: 800 !important;
+	box-shadow: 0 4px 10px rgba(136, 19, 55, 0.25) !important;
+	cursor: default !important;
+	transform: none !important;
+}
+
+/* Prev / Next Specific Buttons */
+ul.page-numbers a.prev.page-numbers,
+ul.page-numbers a.next.page-numbers {
+	padding: 0 16px !important;
+	font-weight: 700 !important;
+	background: #ffffff !important;
+	color: #0f172a !important;
+}
+
+ul.page-numbers a.prev.page-numbers:hover,
+ul.page-numbers a.next.page-numbers:hover {
+	background: #881337 !important;
+	border-color: #881337 !important;
+	color: #ffffff !important;
+}
+
+ul.page-numbers a.prev.page-numbers:hover i,
+ul.page-numbers a.next.page-numbers:hover i {
+	color: #ffffff !important;
+}
+
+/* Dots (...) */
+ul.page-numbers span.page-numbers.dots,
+.amm-pagination span.dots {
+	border: none !important;
+	background: transparent !important;
+	box-shadow: none !important;
+	color: #94a3b8 !important;
+	min-width: 24px !important;
+	padding: 0 4px !important;
+	cursor: default !important;
+	font-size: 14px !important;
+	font-weight: bold !important;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 640px) {
+	ul.page-numbers {
+		gap: 5px !important;
+	}
+	ul.page-numbers a.page-numbers,
+	ul.page-numbers span.page-numbers,
+	.amm-pagination a,
+	.amm-pagination span {
+		min-width: 36px !important;
+		height: 36px !important;
+		padding: 0 10px !important;
+		font-size: 12px !important;
+		border-radius: 8px !important;
+	}
 }
 
 /* =========================================================
