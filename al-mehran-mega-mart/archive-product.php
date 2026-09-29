@@ -233,8 +233,9 @@ get_header();
                 </div>
 
                 <!-- PAGINATION -->
-                <nav class="amm-pagination flex justify-center pt-8 pb-4" aria-label="Product Catalog Pagination">
+                <nav class="amm-pagination flex flex-wrap items-center justify-center gap-1.5 md:gap-2 pt-8 pb-4" aria-label="Product Catalog Pagination">
                     <?php
+                    $is_mobile = wp_is_mobile();
                     echo paginate_links(array(
                         'base'         => esc_url_raw(str_replace(999999999, '%#%', remove_query_arg('add-to-cart', get_pagenum_link(999999999, false)))),
                         'format'       => '',
@@ -242,9 +243,9 @@ get_header();
                         'total'        => $wp_query->max_num_pages,
                         'prev_text'    => '<i class="fas fa-chevron-left text-xs"></i> <span>Prev</span>',
                         'next_text'    => '<span>Next</span> <i class="fas fa-chevron-right text-xs"></i>',
-                        'type'         => 'list',
-                        'end_size'     => 2,
-                        'mid_size'     => 2,
+                        'type'         => 'plain',
+                        'end_size'     => $is_mobile ? 1 : 2,
+                        'mid_size'     => $is_mobile ? 1 : 2,
                     ));
                     ?>
                 </nav>

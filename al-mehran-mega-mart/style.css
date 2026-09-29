@@ -1528,6 +1528,8 @@ ul.page-numbers span.page-numbers.current,
 }
 
 /* Prev / Next Specific Buttons */
+.amm-pagination a.prev,
+.amm-pagination a.next,
 ul.page-numbers a.prev.page-numbers,
 ul.page-numbers a.next.page-numbers {
 	padding: 0 16px !important;
@@ -1536,6 +1538,8 @@ ul.page-numbers a.next.page-numbers {
 	color: #0f172a !important;
 }
 
+.amm-pagination a.prev:hover,
+.amm-pagination a.next:hover,
 ul.page-numbers a.prev.page-numbers:hover,
 ul.page-numbers a.next.page-numbers:hover {
 	background: #881337 !important;
@@ -1543,19 +1547,22 @@ ul.page-numbers a.next.page-numbers:hover {
 	color: #ffffff !important;
 }
 
+.amm-pagination a.prev:hover i,
+.amm-pagination a.next:hover i,
 ul.page-numbers a.prev.page-numbers:hover i,
 ul.page-numbers a.next.page-numbers:hover i {
 	color: #ffffff !important;
 }
 
 /* Dots (...) */
-ul.page-numbers span.page-numbers.dots,
-.amm-pagination span.dots {
+.amm-pagination span.dots,
+.amm-pagination span.page-numbers.dots,
+ul.page-numbers span.page-numbers.dots {
 	border: none !important;
 	background: transparent !important;
 	box-shadow: none !important;
 	color: #94a3b8 !important;
-	min-width: 24px !important;
+	min-width: 20px !important;
 	padding: 0 4px !important;
 	cursor: default !important;
 	font-size: 14px !important;
@@ -1564,18 +1571,34 @@ ul.page-numbers span.page-numbers.dots,
 
 /* Mobile Responsiveness */
 @media (max-width: 640px) {
+	.amm-pagination,
+	.woocommerce-pagination,
 	ul.page-numbers {
-		gap: 5px !important;
+		margin-top: 24px !important;
+		margin-bottom: 20px !important;
+		gap: 4px !important;
 	}
-	ul.page-numbers a.page-numbers,
-	ul.page-numbers span.page-numbers,
 	.amm-pagination a,
-	.amm-pagination span {
-		min-width: 36px !important;
-		height: 36px !important;
-		padding: 0 10px !important;
+	.amm-pagination span,
+	ul.page-numbers a.page-numbers,
+	ul.page-numbers span.page-numbers {
+		min-width: 32px !important;
+		height: 34px !important;
+		padding: 0 8px !important;
 		font-size: 12px !important;
 		border-radius: 8px !important;
+		gap: 3px !important;
+	}
+	.amm-pagination a.prev,
+	.amm-pagination a.next,
+	ul.page-numbers a.prev.page-numbers,
+	ul.page-numbers a.next.page-numbers {
+		padding: 0 10px !important;
+	}
+	.amm-pagination span.dots,
+	ul.page-numbers span.page-numbers.dots {
+		min-width: 16px !important;
+		padding: 0 2px !important;
 	}
 }
 

@@ -176,12 +176,15 @@ if ($business_slug === 'al-mehran-mega-mart') {
         </div>
 
         <!-- PAGINATION -->
-        <nav class="amm-pagination flex justify-center pt-8 pb-4" aria-label="Business Products Pagination">
+        <nav class="amm-pagination flex flex-wrap items-center justify-center gap-1.5 md:gap-2 pt-8 pb-4" aria-label="Business Products Pagination">
             <?php
+            $is_mobile = wp_is_mobile();
             echo paginate_links(array(
                 'prev_text' => '<i class="fas fa-chevron-left text-xs"></i> <span>Prev</span>',
                 'next_text' => '<span>Next</span> <i class="fas fa-chevron-right text-xs"></i>',
-                'type'      => 'list',
+                'type'      => 'plain',
+                'end_size'  => $is_mobile ? 1 : 2,
+                'mid_size'  => $is_mobile ? 1 : 2,
             ));
             ?>
         </nav>
