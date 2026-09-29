@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - Single Product Template
  * File: woocommerce/single-product.php
@@ -542,6 +542,21 @@ if (!function_exists('almehran_parse_restaurant_item_line')) {
                     $r_img = 'https://placehold.co/400x400/881337/ffffff?text=AL-MEHRAN+MART';
                 }
                 $r_price = $rel_prod->get_price_html();
+
+                // Clean Category Extraction (Matches archive-product.php standard)
+                $r_terms = get_the_terms($rel_prod->get_id(), 'product_cat');
+                $r_cat_name = 'Grocery Item';
+                if (!empty($r_terms) && !is_wp_error($r_terms)) {
+                    foreach ($r_terms as $term) {
+                        if (strtolower($term->slug) !== 'uncategorized') {
+                            $r_cat_name = $term->name;
+                            break;
+                        }
+                    }
+                    if ($r_cat_name === 'Grocery Item' && !empty($r_terms[0])) {
+                        $r_cat_name = $r_terms[0]->name;
+                    }
+                }
                 ?>
                 <div class="bg-white rounded-3xl border border-slate-200/90 shadow-card hover:shadow-xl transition-all duration-300 flex flex-col justify-between overflow-hidden group relative">
                     <?php if ($rel_prod->is_on_sale()) : ?>
@@ -561,8 +576,8 @@ if (!function_exists('almehran_parse_restaurant_item_line')) {
 
                     <div class="p-3.5 flex-1 flex flex-col justify-between space-y-3">
                         <div class="space-y-1">
-                            <div class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider">
-                                <?php echo esc_html(wc_get_product_category_list($rel_prod->get_id(), ', ')); ?>
+                            <div class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider truncate">
+                                <?php echo esc_html($r_cat_name); ?>
                             </div>
                             <h4 class="font-bold text-xs md:text-sm text-slate-800 line-clamp-2 hover:text-brand-800 leading-snug font-heading">
                                 <a href="<?php echo esc_url($rel_prod->get_permalink()); ?>" class="text-inherit no-underline">

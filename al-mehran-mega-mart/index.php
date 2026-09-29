@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - Homepage Template
  * File: index.php
@@ -504,6 +504,21 @@ get_header();
                     if (!$image_url) {
                         $image_url = 'https://placehold.co/400x400/881337/ffffff?text=AL-MEHRAN+MART';
                     }
+
+                    // Clean Category Extraction
+                    $terms = get_the_terms($product->get_id(), 'product_cat');
+                    $cat_name = 'Grocery Item';
+                    if (!empty($terms) && !is_wp_error($terms)) {
+                        foreach ($terms as $t) {
+                            if (strtolower($t->slug) !== 'uncategorized') {
+                                $cat_name = $t->name;
+                                break;
+                            }
+                        }
+                        if ($cat_name === 'Grocery Item' && !empty($terms[0])) {
+                            $cat_name = $terms[0]->name;
+                        }
+                    }
                     ?>
                     <div class="bg-white rounded-3xl border border-slate-200/90 shadow-card hover:shadow-xl transition-all duration-300 flex flex-col justify-between overflow-hidden group relative">
                         <?php if ($product->is_on_sale()) : ?>
@@ -523,8 +538,8 @@ get_header();
 
                         <div class="p-3.5 flex-1 flex flex-col justify-between space-y-3">
                             <div class="space-y-1">
-                                <div class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider">
-                                    <?php echo esc_html(wc_get_product_category_list($product->get_id(), ', ')); ?>
+                                <div class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider truncate">
+                                    <?php echo esc_html($cat_name); ?>
                                 </div>
                                 <h3 class="font-bold text-xs md:text-sm text-slate-800 line-clamp-2 hover:text-brand-800 leading-snug font-heading">
                                     <a href="<?php the_permalink(); ?>" class="text-inherit no-underline"><?php the_title(); ?></a>
