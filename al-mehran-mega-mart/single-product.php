@@ -201,8 +201,30 @@ if (!function_exists('almehran_parse_restaurant_item_line')) {
                     alt="<?php the_title_attribute(); ?>" 
                     class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
                     id="amm-main-product-img"
+                    data-original-src="<?php echo esc_url($image_url); ?>"
+                    data-original-alt="<?php the_title_attribute(); ?>"
                 />
             </div>
+
+            <?php
+            $attachment_ids = $product->get_gallery_image_ids();
+            if (!empty($attachment_ids)) :
+            ?>
+                <div class="flex items-center gap-2 overflow-x-auto pb-1" id="amm-gallery-thumbs">
+                    <button type="button" class="w-14 h-14 rounded-xl border-2 border-brand-800 p-1 bg-white overflow-hidden shrink-0 cursor-pointer transition-all amm-thumb-btn active" data-img-src="<?php echo esc_url($image_url); ?>">
+                        <img src="<?php echo esc_url($image_url); ?>" class="w-full h-full object-contain" alt="Main thumb" />
+                    </button>
+                    <?php foreach ($attachment_ids as $attachment_id) : 
+                        $thumb_full = wp_get_attachment_image_url($attachment_id, 'full');
+                        $thumb_sm   = wp_get_attachment_image_url($attachment_id, 'thumbnail');
+                        if (!$thumb_full) continue;
+                    ?>
+                        <button type="button" class="w-14 h-14 rounded-xl border border-slate-200 hover:border-brand-800 p-1 bg-white overflow-hidden shrink-0 cursor-pointer transition-all amm-thumb-btn" data-img-src="<?php echo esc_url($thumb_full); ?>">
+                            <img src="<?php echo esc_url($thumb_sm ? $thumb_sm : $thumb_full); ?>" class="w-full h-full object-contain" alt="Gallery thumb" loading="lazy" />
+                        </button>
+                    <?php endforeach; ?>
+                </div>
+            <?php endif; ?>
 
             <div class="bg-rose-50 border border-rose-100 rounded-2xl py-3 px-4 flex items-center justify-center gap-2 text-brand-900 text-xs font-bold text-center">
                 <i class="fas fa-shield-alt text-brand-800 text-sm"></i>
@@ -220,7 +242,7 @@ if (!function_exists('almehran_parse_restaurant_item_line')) {
                         AL-MEHRAN VERIFIED
                     </span>
                     <span class="text-slate-500 font-bold text-xs">
-                        SKU: <strong class="text-slate-800"><?php echo esc_html($sku); ?></strong>
+                        SKU: <strong class="text-slate-800" id="amm-product-sku" data-original-sku="<?php echo esc_html($sku); ?>"><?php echo esc_html($sku); ?></strong>
                     </span>
                 </div>
 
@@ -751,6 +773,166 @@ document.addEventListener('DOMContentLoaded', function() {
         portionInputs.forEach(input => input.addEventListener('change', updateRestaurantTotalPrice));
         addonInputs.forEach(input => input.addEventListener('change', updateRestaurantTotalPrice));
         updateRestaurantTotalPrice();
+    }
+
+    // =========================================================
+    // Variable Product: Instant Variation Image & Data Switching
+    // =========================================================
+    const mainImg = document.getElementById('amm-main-product-img');
+    const skuEl   = document.getElementById('amm-product-sku');
+
+    function switchProductImage(newSrc, newSrcset, newAlt) {
+        if (!mainImg || !newSrc || mainImg.src === newSrc) return;
+        mainImg.style.transition = 'opacity 0.2s ease-in-out';
+        mainImg.style.opacity = '0.3';
+        setTimeout(() => {
+            mainImg.src = newSrc;
+            if (newSrcset) {
+                mainImg.srcset = newSrcset;
+            } else {
+                mainImg.removeAttribute('srcset');
+            }
+            if (newAlt) mainImg.alt = newAlt;
+            mainImg.style.opacity = '1';
+        }, 150);
+    }
+
+    function resetProductImage() {
+        if (!mainImg) return;
+        const originalSrc    = mainImg.getAttribute('data-original-src');
+        const originalSrcset = mainImg.getAttribute('data-original-srcset');
+        const originalAlt    = mainImg.getAttribute('data-original-alt');
+        if (originalSrc && mainImg.src !== originalSrc) {
+            switchProductImage(originalSrc, originalSrcset, originalAlt);
+        }
+    }
+
+    if (mainImg) {
+        if (!mainImg.getAttribute('data-original-src')) {
+            mainImg.setAttribute('data-original-src', mainImg.src);
+            mainImg.setAttribute('data-original-alt', mainImg.alt || '');
+            if (mainImg.srcset) {
+                mainImg.setAttribute('data-original-srcset', mainImg.srcset);
+            }
+        }
+    }
+
+    // 1. Standard WooCommerce jQuery Event Integration
+    if (typeof jQuery !== 'undefined') {
+        jQuery(document).on('found_variation', 'form.variations_form', function(event, variation) {
+            if (variation) {
+                // Update Main Image to Variation Image
+                if (variation.image && (variation.image.full_src || variation.image.src || variation.image.url)) {
+                    const imgUrl = variation.image.full_src || variation.image.src || variation.image.url;
+                    switchProductImage(imgUrl, variation.image.srcset || '', variation.image.alt || '');
+                }
+
+                // Update SKU if set
+                if (skuEl && variation.sku) {
+                    skuEl.textContent = variation.sku;
+                }
+
+                // Update Display Price
+                if (priceDisplay && variation.display_price) {
+                    priceDisplay.textContent = 'Rs. ' + parseFloat(variation.display_price).toLocaleString();
+                }
+
+                // Update WhatsApp link
+                if (waButton && variation.display_price) {
+                    let currentHref = decodeURIComponent(waButton.getAttribute('href'));
+                    let updatedHref = currentHref.replace(/\*Price:\* Rs\. [0-9,]+/i, '*Price:* Rs. ' + parseFloat(variation.display_price).toLocaleString());
+                    waButton.setAttribute('href', encodeURI(updatedHref));
+                }
+            }
+        });
+
+        jQuery(document).on('reset_data', 'form.variations_form', function() {
+            resetProductImage();
+            if (skuEl && skuEl.getAttribute('data-original-sku')) {
+                skuEl.textContent = skuEl.getAttribute('data-original-sku');
+            }
+            if (priceDisplay && priceDisplay.getAttribute('data-base-price')) {
+                priceDisplay.textContent = 'Rs. ' + parseFloat(priceDisplay.getAttribute('data-base-price')).toLocaleString();
+            }
+        });
+    }
+
+    // 2. Pure JavaScript Fallback (Direct DOM dropdown change listener)
+    const variationsForm = document.querySelector('form.variations_form');
+    if (variationsForm) {
+        let variationsData = null;
+        try {
+            const rawData = variationsForm.getAttribute('data-product_variations');
+            if (rawData) {
+                variationsData = JSON.parse(rawData);
+            }
+        } catch (e) {
+            variationsData = null;
+        }
+
+        const variationSelects = variationsForm.querySelectorAll('select');
+        function checkAndSwitchVariation() {
+            if (!variationsData || !Array.isArray(variationsData)) return;
+
+            const selectedAttributes = {};
+            let isAnySelected = false;
+            let areAllSelected = true;
+
+            variationSelects.forEach(select => {
+                const name = select.name;
+                const value = select.value;
+                if (value) {
+                    selectedAttributes[name] = value;
+                    isAnySelected = true;
+                } else {
+                    areAllSelected = false;
+                }
+            });
+
+            if (areAllSelected && isAnySelected) {
+                const match = variationsData.find(v => {
+                    const attrs = v.attributes || {};
+                    for (const key in selectedAttributes) {
+                        if (attrs[key] !== undefined && attrs[key] !== '' && attrs[key] !== selectedAttributes[key]) {
+                            return false;
+                        }
+                    }
+                    return true;
+                });
+
+                if (match && match.image && (match.image.full_src || match.image.src || match.image.url)) {
+                    const targetSrc = match.image.full_src || match.image.src || match.image.url;
+                    switchProductImage(targetSrc, match.image.srcset || '', match.image.alt || '');
+                }
+            } else if (!isAnySelected) {
+                resetProductImage();
+            }
+        }
+
+        variationSelects.forEach(sel => {
+            sel.addEventListener('change', () => {
+                setTimeout(checkAndSwitchVariation, 100);
+            });
+        });
+    }
+
+    // 3. Gallery Thumbnails Click (if gallery thumbs exist)
+    const galleryThumbs = document.querySelectorAll('.amm-thumb-btn');
+    if (galleryThumbs.length > 0) {
+        galleryThumbs.forEach(thumb => {
+            thumb.addEventListener('click', function() {
+                const src = this.getAttribute('data-img-src');
+                if (src) {
+                    switchProductImage(src, '', '');
+                    galleryThumbs.forEach(t => {
+                        t.classList.remove('border-brand-800');
+                        t.classList.add('border-slate-200');
+                    });
+                    this.classList.add('border-brand-800');
+                    this.classList.remove('border-slate-200');
+                }
+            });
+        });
     }
 });
 </script>
