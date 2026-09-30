@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - Theme Functions
  * File: functions.php
@@ -955,3 +955,92 @@ function amm_business_custom_document_title($title) {
     }
     return $title;
 }
+
+/* =========================================================
+   WOOCOMMERCE GLOBAL STORE ATTRIBUTES SEEDER (Fragrance & Color)
+   ========================================================= */
+
+function amm_register_store_attributes() {
+    if ( ! function_exists( 'wc_create_attribute' ) || ! function_exists( 'wc_get_attribute_taxonomies' ) ) {
+        return;
+    }
+
+    $seeded_version = get_option( 'amm_store_attributes_seeded_v1' );
+    if ( $seeded_version && ! isset( $_GET['amm_force_seed_attributes'] ) ) {
+        return;
+    }
+
+    $attributes_def = array(
+        'fragrance' => array(
+            'name'         => 'Fragrance',
+            'slug'         => 'fragrance',
+            'type'         => 'select',
+            'order_by'     => 'menu_order',
+            'has_archives' => true,
+            'terms'        => array(
+                'Floral', 'Fruity', 'Citrus', 'Woody', 'Oud', 'Musky', 'Amber',
+                'Vanilla', 'Sweet', 'Fresh', 'Aquatic', 'Spicy', 'Oriental',
+                'Aromatic', 'Leather', 'Powdery', 'Green', 'Earthy', 'Smoky',
+                'Gourmand', 'Chypre', 'Fougere', 'Unisex'
+            ),
+        ),
+        'color' => array(
+            'name'         => 'Color',
+            'slug'         => 'color',
+            'type'         => 'select',
+            'order_by'     => 'menu_order',
+            'has_archives' => true,
+            'terms'        => array(
+                'Black', 'White', 'Dark Blue', 'Navy Blue', 'Royal Blue', 'Light Blue',
+                'Green', 'Dark Green', 'Red', 'Maroon', 'Pink', 'Rose Gold',
+                'Gold', 'Silver', 'Bronze', 'Brown', 'Beige', 'Cream',
+                'Purple', 'Violet', 'Grey', 'Amber', 'Transparent'
+            ),
+        ),
+    );
+
+    $existing_taxonomies = wc_get_attribute_taxonomies();
+    $existing_slugs = array();
+    if ( ! empty( $existing_taxonomies ) ) {
+        foreach ( $existing_taxonomies as $tax ) {
+            $existing_slugs[] = $tax->attribute_name;
+        }
+    }
+
+    foreach ( $attributes_def as $slug => $data ) {
+        if ( ! in_array( $slug, $existing_slugs, true ) ) {
+            wc_create_attribute( array(
+                'name'         => $data['name'],
+                'slug'         => $slug,
+                'type'         => $data['type'],
+                'order_by'     => $data['order_by'],
+                'has_archives' => $data['has_archives'],
+            ) );
+        }
+
+        $taxonomy = 'pa_' . $slug;
+
+        if ( ! taxonomy_exists( $taxonomy ) ) {
+            register_taxonomy(
+                $taxonomy,
+                apply_filters( 'woocommerce_taxonomy_objects_' . $taxonomy, array( 'product' ) ),
+                apply_filters( 'woocommerce_taxonomy_args_' . $taxonomy, array(
+                    'hierarchical' => false,
+                    'show_ui'      => true,
+                    'query_var'    => true,
+                    'rewrite'      => false,
+                ) )
+            );
+        }
+
+        foreach ( $data['terms'] as $term_name ) {
+            if ( ! term_exists( $term_name, $taxonomy ) ) {
+                wp_insert_term( $term_name, $taxonomy );
+            }
+        }
+    }
+
+    delete_transient( 'wc_attribute_taxonomies' );
+    update_option( 'amm_store_attributes_seeded_v1', 1 );
+}
+add_action( 'init', 'amm_register_store_attributes', 20 );
