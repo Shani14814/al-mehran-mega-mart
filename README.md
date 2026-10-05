@@ -41,6 +41,12 @@ al-mehran-mega-mart/
     └── woocommerce-compatibility.php
 ```
 
+## Recent Features & Changelog
+- **Dynamic Variable Product Image Switcher:** Real-time main image, SKU, and price switching when selecting product color/variation attributes (`single-product.php`).
+- **Global WooCommerce Attributes:** Auto-seeded `Fragrance` (23 terms) and `Color` (23 terms) global taxonomies (`functions.php`).
+- **Clean Category Extraction:** Formatted clean text category badges on product detail and catalog cards (`single-product.php`, `index.php`).
+- **Daraz/Amazon-Style Pagination:** Fully responsive horizontal card-style pagination with arrow controls for both mobile and desktop (`style.css`, `archive-product.php`).
+
 ## Security & Maintenance
 - All development follows the strict rules defined in `PROJECT_RULES.md`.
 - No sensitive credentials or API keys are stored in this repository.
