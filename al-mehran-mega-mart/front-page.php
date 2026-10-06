@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - Master Production Homepage Template
  * File: front-page.php
@@ -757,28 +757,6 @@ if ($deal_p && is_a($deal_p, 'WC_Product')) :
         <?php
         $categories = get_terms(array('taxonomy' => 'product_cat', 'hide_empty' => false, 'parent' => 0));
         
-        $cat_fallback_images = array(
-            'baby-care'           => 'https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&q=80&w=400',
-            'bakery-snacks'       => 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=400',
-            'bbq'                 => 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&q=80&w=400',
-            'beverages'           => 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=400',
-            'biscuits'            => 'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&q=80&w=400',
-            'biscuits-snacks'     => 'https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&q=80&w=400',
-            'bread'               => 'https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&q=80&w=400',
-            'fast-food'           => 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80&w=400',
-            'burgers'             => 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80&w=400',
-            'dairy-milk'          => 'https://images.unsplash.com/photo-1528750997573-59b89d56f4f7?auto=format&fit=crop&q=80&w=400',
-            'cooking-oil-ghee'    => 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&q=80&w=400',
-            'rice-flour-pulses'   => 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&q=80&w=400',
-            'spices-condiments'   => 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=400',
-            'tea-coffee'          => 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&q=80&w=400',
-            'personal-care'       => 'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&q=80&w=400',
-            'household-cleaning'  => 'https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&q=80&w=400',
-            'cakes'               => 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=400',
-            'sweets'              => 'https://images.unsplash.com/photo-1582293041079-7814c2f12063?auto=format&fit=crop&q=80&w=400',
-            'pizza'               => 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=400'
-        );
-
         if (!empty($categories) && !is_wp_error($categories)) :
             foreach ($categories as $cat) :
                 if ($cat->slug === 'uncategorized') continue;
@@ -787,7 +765,9 @@ if ($deal_p && is_a($deal_p, 'WC_Product')) :
                 $cat_bg = $thumbnail_id ? wp_get_attachment_url($thumbnail_id) : '';
                 
                 if (!$cat_bg) {
-                    $cat_bg = isset($cat_fallback_images[$cat->slug]) ? $cat_fallback_images[$cat->slug] : 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=400';
+                    $cat_bg = function_exists('amm_get_category_fallback_image') 
+                        ? amm_get_category_fallback_image($cat->slug, $cat->name) 
+                        : 'https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&q=80&w=500';
                 }
                 
                 $cat_link = get_term_link($cat);
