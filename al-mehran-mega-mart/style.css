@@ -2524,3 +2524,41 @@ ul.woocommerce-order-overview li strong {
 .amm-category-soft-card:hover {
     transform: translateY(-6px) scale(1.01);
 }
+
+/* ==========================================================================
+   AL-MEHRAN BAKERS SPECIALS - Smooth Product Carousel & Soft UI
+   ========================================================================== */
+.amm-bakers-scroll-track {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: auto;
+    will-change: scroll-position;
+}
+.amm-bakers-scroll-track::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+.amm-bakers-product-slide {
+    will-change: transform, box-shadow;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+}
+.amm-bakers-product-slide:hover {
+    transform: translateY(-4px);
+}
+.amm-bakers-product-slide .amm-home-product-card {
+    border: 1px solid #fde68a !important;
+    background: #ffffff !important;
+    box-shadow: 0 4px 14px -3px rgba(217, 119, 6, 0.08) !important;
+    height: 100%;
+}
+.amm-bakers-product-slide:hover .amm-home-product-card {
+    border-color: #f59e0b !important;
+    box-shadow: 0 14px 28px -6px rgba(217, 119, 6, 0.18) !important;
+}
+.amm-bakers-product-slide .amm-home-business-label {
+    color: #b45309 !important;
+}

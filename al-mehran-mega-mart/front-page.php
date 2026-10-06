@@ -1000,50 +1000,85 @@ if (!function_exists('amm_render_product_card')) {
     </div>
 </section>
 
-<!-- 10. BAKERS SPECIALS (STYLED HEADER - LINKED TO BAKERS) -->
-<section id="featured-bakers" class="amm-section-wrapper amm-section-alt">
-    <div class="max-w-7xl mx-auto">
-        <div class="amm-section-header-box bg-white">
-            <div class="flex items-center gap-3">
-                <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center text-sm shadow">
-                    <i class="fas fa-bread-slice"></i>
-                </span>
-                <div>
-                    <span class="text-[10px] font-extrabold text-amber-700 uppercase tracking-widest block">Fresh Daily Bakes</span>
-                    <h2 class="text-lg md:text-2xl font-extrabold text-slate-900 font-heading">AL-MEHRAN Bakers Specials</h2>
+<!-- 10. BAKERS SPECIALS (SOFT LUXURY UI + PRODUCT CAROUSEL ANIMATION) -->
+<section id="featured-bakers" class="amm-section-wrapper py-6 md:py-10 bg-gradient-to-b from-amber-50/40 via-white to-amber-50/20 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4">
+        <!-- Header -->
+        <div class="flex items-center justify-between gap-3 mb-4 md:mb-6">
+            <div class="space-y-0.5 md:space-y-1">
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 md:px-3 md:py-1 rounded-full bg-amber-100/80 border border-amber-300/60 shadow-sm mb-0.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-600 animate-pulse"></span>
+                    <span class="text-[9px] md:text-[10px] font-black text-amber-900 uppercase tracking-widest">Fresh Daily Bakes</span>
                 </div>
+                <div class="flex items-center gap-2">
+                    <span class="w-8 h-8 md:w-9 md:h-9 rounded-xl bg-amber-600 text-white flex items-center justify-center text-xs md:text-sm shadow-sm">
+                        <i class="fas fa-bread-slice"></i>
+                    </span>
+                    <h2 class="text-base sm:text-xl md:text-2xl font-extrabold text-slate-900 font-heading tracking-tight leading-tight">
+                        AL-MEHRAN Bakers Specials
+                    </h2>
+                </div>
+                <p class="hidden md:block text-xs md:text-sm text-slate-500 font-medium leading-relaxed max-w-xl">
+                    Freshly baked artisanal cakes, crispy biscuits, traditional mithai, pastries and hot snacks.
+                </p>
             </div>
-            <a href="<?php echo esc_url($bakers_link); ?>" class="text-amber-800 hover:text-amber-900 text-xs font-bold flex items-center gap-1 no-underline font-heading">
-                See Bakers Menu <i class="fas fa-chevron-right"></i>
-            </a>
+
+            <!-- Controls (Desktop & Mobile) -->
+            <div class="flex items-center gap-2 self-end">
+                <a href="<?php echo esc_url($bakers_link); ?>" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold text-amber-800 hover:text-amber-900 bg-amber-100/60 hover:bg-amber-100 border border-amber-200 px-3 py-1.5 rounded-xl transition-all no-underline font-heading mr-1">
+                    See Bakers Menu <i class="fas fa-chevron-right text-[10px]"></i>
+                </a>
+                <button type="button" id="ammBakersPrev" aria-label="Previous Bakery Products" class="w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-xl md:rounded-2xl bg-white border border-amber-200/80 text-amber-900 hover:bg-amber-600 hover:text-white hover:border-amber-600 flex items-center justify-center text-xs sm:text-sm shadow-sm hover:shadow-md transition-all active:scale-95 cursor-pointer">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button type="button" id="ammBakersNext" aria-label="Next Bakery Products" class="w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-xl md:rounded-2xl bg-white border border-amber-200/80 text-amber-900 hover:bg-amber-600 hover:text-white hover:border-amber-600 flex items-center justify-center text-xs sm:text-sm shadow-sm hover:shadow-md transition-all active:scale-95 cursor-pointer">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
         </div>
 
-        <?php
-        $bakers_query = new WP_Query(array(
-            'post_type'      => 'product',
-            'posts_per_page' => 4,
-            'post_status'    => 'publish',
-            'tax_query'      => array(
-                array(
-                    'taxonomy' => 'amm_business',
-                    'field'    => 'slug',
-                    'terms'    => 'al-mehran-bakers',
-                ),
-            ),
-        ));
+        <!-- Carousel Container with Soft Fade Masks -->
+        <div class="relative group/bakers">
+            <!-- Left Soft Gradient Mask -->
+            <div class="pointer-events-none absolute left-0 top-0 bottom-0 w-6 md:w-12 bg-gradient-to-r from-amber-50/70 to-transparent z-10 hidden sm:block"></div>
+            <!-- Right Soft Gradient Mask -->
+            <div class="pointer-events-none absolute right-0 top-0 bottom-0 w-6 md:w-12 bg-gradient-to-l from-amber-50/70 to-transparent z-10 hidden sm:block"></div>
 
-        if ($bakers_query->have_posts()) :
-        ?>
-            <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-5">
+            <div id="ammBakersTrack" class="amm-bakers-scroll-track flex gap-3 md:gap-4 overflow-x-auto pb-4 pt-1" style="scrollbar-width: none; -ms-overflow-style: none;">
                 <?php
-                while ($bakers_query->have_posts()) : $bakers_query->the_post();
-                    global $product;
-                    amm_render_product_card($product, 'AL-MEHRAN BAKERS');
-                endwhile;
-                wp_reset_postdata();
+                $bakers_query = new WP_Query(array(
+                    'post_type'      => 'product',
+                    'posts_per_page' => 12,
+                    'post_status'    => 'publish',
+                    'tax_query'      => array(
+                        'relation' => 'OR',
+                        array(
+                            'taxonomy' => 'amm_business',
+                            'field'    => 'slug',
+                            'terms'    => array('al-mehran-bakers'),
+                        ),
+                        array(
+                            'taxonomy' => 'product_cat',
+                            'field'    => 'slug',
+                            'terms'    => array('bakery-snacks', 'biscuits', 'biscuits-snacks', 'bread', 'cakes', 'pastries', 'sweets', 'sweet-bakers'),
+                        ),
+                    ),
+                ));
+
+                if ($bakers_query->have_posts()) :
+                    while ($bakers_query->have_posts()) : $bakers_query->the_post();
+                        global $product;
+                ?>
+                        <div class="amm-bakers-product-slide shrink-0 min-w-[160px] max-w-[165px] sm:min-w-[195px] sm:max-w-[200px] md:min-w-[240px] md:max-w-[245px]">
+                            <?php amm_render_product_card($product, 'AL-MEHRAN BAKERS'); ?>
+                        </div>
+                <?php
+                    endwhile;
+                    wp_reset_postdata();
+                endif;
                 ?>
             </div>
-        <?php endif; ?>
+        </div>
     </div>
 </section>
 
@@ -1390,6 +1425,102 @@ if (!function_exists('amm_render_product_card')) {
         prevBtn.addEventListener('click', () => {
             pauseTemporarily(2500);
             const cardWidth = track.firstElementChild ? track.firstElementChild.offsetWidth + 16 : 200;
+            track.scrollBy({ left: -(cardWidth * 2), behavior: 'smooth' });
+        });
+    }
+})();
+
+// Bakers Specials Carousel Auto-scrolling Animation Engine (Mobile & PC)
+(function() {
+    const track = document.getElementById('ammBakersTrack');
+    const prevBtn = document.getElementById('ammBakersPrev');
+    const nextBtn = document.getElementById('ammBakersNext');
+    if (!track) return;
+
+    let isPaused = false;
+    let isTouching = false;
+    let resumeTimeout = null;
+    let animationId = null;
+    let scrollSpeed = 0.75; // Calm, appetizing glide speed
+    let accumulator = 0;
+
+    // Start auto-scroll after 1.5 seconds
+    setTimeout(() => {
+        startAutoScroll();
+    }, 1500);
+
+    function autoScrollStep() {
+        if (!isPaused && !isTouching && track) {
+            accumulator += scrollSpeed;
+            if (accumulator >= 1) {
+                const step = Math.floor(accumulator);
+                accumulator -= step;
+                track.scrollLeft += step;
+
+                // When reaching the end, smooth rewind to beginning
+                const maxScroll = track.scrollWidth - track.clientWidth;
+                if (maxScroll > 10 && track.scrollLeft >= maxScroll - 4) {
+                    track.scrollTo({ left: 0, behavior: 'smooth' });
+                    isPaused = true;
+                    clearTimeout(resumeTimeout);
+                    resumeTimeout = setTimeout(() => {
+                        if (!isTouching) isPaused = false;
+                    }, 1500);
+                }
+            }
+        }
+        animationId = requestAnimationFrame(autoScrollStep);
+    }
+
+    function startAutoScroll() {
+        if (!animationId) {
+            animationId = requestAnimationFrame(autoScrollStep);
+        }
+    }
+
+    function pauseTemporarily(delay = 1200) {
+        isPaused = true;
+        clearTimeout(resumeTimeout);
+        resumeTimeout = setTimeout(() => {
+            if (!isTouching) isPaused = false;
+        }, delay);
+    }
+
+    // Pause on Mouse Hover (Desktop)
+    track.addEventListener('mouseenter', () => { isPaused = true; });
+    track.addEventListener('mouseleave', () => { pauseTemporarily(600); });
+
+    // Touch & Swipe Support (Mobile iOS / Android)
+    track.addEventListener('touchstart', () => {
+        isTouching = true;
+        isPaused = true;
+    }, { passive: true });
+
+    track.addEventListener('touchend', () => {
+        isTouching = false;
+        pauseTemporarily(1000);
+    }, { passive: true });
+
+    track.addEventListener('touchcancel', () => {
+        isTouching = false;
+        pauseTemporarily(1000);
+    }, { passive: true });
+
+    // Arrow Buttons Controls (Desktop & Mobile)
+    if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+            pauseTemporarily(2500);
+            const slide = track.querySelector('.amm-bakers-product-slide');
+            const cardWidth = slide ? slide.offsetWidth + 16 : 220;
+            track.scrollBy({ left: cardWidth * 2, behavior: 'smooth' });
+        });
+    }
+
+    if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+            pauseTemporarily(2500);
+            const slide = track.querySelector('.amm-bakers-product-slide');
+            const cardWidth = slide ? slide.offsetWidth + 16 : 220;
             track.scrollBy({ left: -(cardWidth * 2), behavior: 'smooth' });
         });
     }
