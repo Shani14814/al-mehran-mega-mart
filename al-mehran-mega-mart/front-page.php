@@ -754,26 +754,26 @@ if ($deal_p && is_a($deal_p, 'WC_Product')) :
 
 
 <!-- 5. SHOP BY CATEGORY (SOFT LUXURY UI + AUTO-SCROLL ANIMATION) -->
-<section id="shop-categories" class="amm-section-wrapper py-6 md:py-10 bg-gradient-to-b from-slate-50/70 via-white to-slate-50/40 relative">
+<section id="shop-categories" class="amm-section-wrapper py-4 md:py-10 bg-gradient-to-b from-slate-50/70 via-white to-slate-50/40 relative">
     <div class="max-w-7xl mx-auto px-4">
-        <!-- Section Header -->
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-5 md:mb-7">
-            <div class="space-y-1.5">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 border border-brand-200/60 shadow-sm">
-                    <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
-                    <span class="text-[10px] md:text-[11px] font-black text-brand-800 uppercase tracking-widest">Curated Collections</span>
+        <!-- Section Header: Super Compact on Mobile, Full Luxury on PC -->
+        <div class="flex items-center justify-between gap-3 mb-3 md:mb-7">
+            <div class="space-y-0.5 md:space-y-1.5">
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 md:px-3 md:py-1 rounded-full bg-brand-50 border border-brand-200/60 shadow-sm">
+                    <span class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-gold-500 animate-pulse"></span>
+                    <span class="text-[9px] md:text-[11px] font-black text-brand-800 uppercase tracking-widest">Curated Collections</span>
                 </div>
-                <h2 class="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 font-heading tracking-tight">
+                <h2 class="text-base sm:text-xl md:text-3xl font-extrabold text-slate-900 font-heading tracking-tight leading-tight">
                     Shop By Category
                 </h2>
-                <p class="text-xs sm:text-sm text-slate-500 font-medium leading-relaxed max-w-xl">
+                <p class="hidden md:block text-xs sm:text-sm text-slate-500 font-medium leading-relaxed max-w-xl">
                     Explore 40+ departments with fresh arrivals, grocery staples, bakery delights & everyday essentials.
                 </p>
             </div>
 
-            <!-- Controls (Prev / Next & Live Indicator) -->
-            <div class="flex items-center gap-2 self-start sm:self-end">
-                <span class="hidden md:inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-400 mr-2 bg-white px-3 py-1.5 rounded-full border border-slate-200 shadow-sm">
+            <!-- Controls (Desktop Only - Avoid Clutter on Mobile) -->
+            <div class="hidden md:flex items-center gap-2 self-end">
+                <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-400 mr-2 bg-white px-3 py-1.5 rounded-full border border-slate-200 shadow-sm">
                     <i class="fas fa-arrows-left-right text-brand-800 text-[10px]"></i> Auto-Scrolling
                 </span>
                 <button type="button" id="ammCatPrev" aria-label="Previous Categories" class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-white border border-slate-200 text-slate-700 hover:bg-brand-800 hover:text-white hover:border-brand-800 flex items-center justify-center text-xs sm:text-sm shadow-sm hover:shadow-md transition-all active:scale-95 cursor-pointer">
@@ -792,7 +792,7 @@ if ($deal_p && is_a($deal_p, 'WC_Product')) :
             <!-- Right Soft Gradient Mask -->
             <div class="pointer-events-none absolute right-0 top-0 bottom-0 w-8 md:w-16 bg-gradient-to-l from-white via-white/80 to-transparent z-10 hidden sm:block"></div>
 
-            <div id="ammCategoryTrack" class="amm-category-scroll-track flex gap-4 overflow-x-auto pb-4 pt-2 scroll-smooth" style="scrollbar-width: none; -ms-overflow-style: none;">
+            <div id="ammCategoryTrack" class="amm-category-scroll-track flex gap-2.5 sm:gap-3.5 md:gap-4 overflow-x-auto pb-2.5 md:pb-4 pt-1 md:pt-2" style="scrollbar-width: none; -ms-overflow-style: none;">
                 <?php
                 $categories = get_terms(array('taxonomy' => 'product_cat', 'hide_empty' => false, 'parent' => 0));
                 
@@ -811,7 +811,7 @@ if ($deal_p && is_a($deal_p, 'WC_Product')) :
                         
                         $cat_link = get_term_link($cat);
                 ?>
-                        <a href="<?php echo esc_url($cat_link); ?>" class="amm-category-soft-card group relative min-w-[145px] sm:min-w-[165px] md:min-w-[185px] h-[190px] md:h-[215px] rounded-3xl overflow-hidden shadow-[0_8px_20px_-6px_rgba(15,23,42,0.12)] hover:shadow-[0_20px_35px_-8px_rgba(15,23,42,0.3)] cursor-pointer transition-all duration-500 hover:-translate-y-2 flex flex-col justify-end p-4 shrink-0 no-underline border border-slate-200/80 hover:border-gold-400/50 bg-slate-900">
+                        <a href="<?php echo esc_url($cat_link); ?>" class="amm-category-soft-card group relative min-w-[105px] max-w-[105px] sm:min-w-[130px] sm:max-w-[130px] md:min-w-[185px] md:max-w-none h-[130px] sm:h-[155px] md:h-[215px] rounded-2xl md:rounded-3xl overflow-hidden shadow-[0_4px_14px_-3px_rgba(15,23,42,0.1)] md:shadow-[0_8px_20px_-6px_rgba(15,23,42,0.12)] hover:shadow-[0_20px_35px_-8px_rgba(15,23,42,0.3)] cursor-pointer transition-all duration-400 md:duration-500 hover:-translate-y-1.5 md:hover:-translate-y-2 flex flex-col justify-end p-2.5 md:p-4 shrink-0 no-underline border border-slate-200/80 hover:border-gold-400/50 bg-slate-900">
                             <!-- Background Image with Soft Zoom -->
                             <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 ease-out group-hover:scale-110" style="background-image: url('<?php echo esc_url($cat_bg); ?>');"></div>
                             
@@ -819,20 +819,20 @@ if ($deal_p && is_a($deal_p, 'WC_Product')) :
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/50 to-slate-900/15 group-hover:via-slate-950/40 transition-colors duration-500"></div>
                             
                             <!-- Card Content -->
-                            <div class="relative z-10 space-y-1.5 text-center">
+                            <div class="relative z-10 space-y-1 md:space-y-1.5 text-center">
                                 <!-- Soft Pill Badge -->
-                                <span class="inline-flex items-center gap-1.5 text-[10px] md:text-[11px] font-bold text-slate-200 bg-black/40 backdrop-blur-md px-2.5 py-0.5 rounded-full border border-white/15 shadow-sm group-hover:bg-gold-400/25 group-hover:text-gold-200 group-hover:border-gold-400/30 transition-all">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 group-hover:bg-gold-400 animate-pulse"></span>
+                                <span class="inline-flex items-center gap-1 md:gap-1.5 text-[8.5px] sm:text-[9.5px] md:text-[11px] font-bold text-slate-200 bg-black/45 backdrop-blur-md px-1.5 py-0.5 md:px-2.5 md:py-0.5 rounded-full border border-white/15 shadow-sm group-hover:bg-gold-400/25 group-hover:text-gold-200 group-hover:border-gold-400/30 transition-all">
+                                    <span class="w-1 h-1 md:w-1.5 md:h-1.5 rounded-full bg-emerald-400 group-hover:bg-gold-400 animate-pulse"></span>
                                     <?php echo esc_html($cat->count); ?> Items
                                 </span>
 
                                 <!-- Title -->
-                                <h3 class="font-extrabold text-xs sm:text-sm md:text-[15px] text-white font-heading tracking-tight drop-shadow-md group-hover:text-gold-300 transition-colors line-clamp-1 px-1">
+                                <h3 class="font-extrabold text-[11px] sm:text-xs md:text-[15px] text-white font-heading tracking-tight drop-shadow-md group-hover:text-gold-300 transition-colors line-clamp-1 px-0.5 md:px-1 leading-tight">
                                     <?php echo esc_html($cat->name); ?>
                                 </h3>
 
-                                <!-- Soft "Explore" Micro Interaction -->
-                                <div class="overflow-hidden h-0 group-hover:h-4 transition-all duration-300">
+                                <!-- Soft "Explore" Micro Interaction (Desktop Only) -->
+                                <div class="hidden md:block overflow-hidden h-0 group-hover:h-4 transition-all duration-300">
                                     <span class="text-[10px] text-gold-300 font-bold inline-flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                                         Explore <i class="fas fa-arrow-right text-[8px] transform group-hover:translate-x-0.5 transition-transform"></i>
                                     </span>
@@ -1309,9 +1309,10 @@ if (!function_exists('amm_render_product_card')) {
     if (!track) return;
 
     let isPaused = false;
+    let isTouching = false;
     let resumeTimeout = null;
     let animationId = null;
-    let scrollSpeed = 0.9; // Smooth, gentle luxury speed (approx 55px/second)
+    let scrollSpeed = 0.85; // Silky smooth speed
     let accumulator = 0;
 
     // Start auto-scroll after exactly 1 second as user requested
@@ -1320,7 +1321,7 @@ if (!function_exists('amm_render_product_card')) {
     }, 1000);
 
     function autoScrollStep() {
-        if (!isPaused && track) {
+        if (!isPaused && !isTouching && track) {
             accumulator += scrollSpeed;
             if (accumulator >= 1) {
                 const step = Math.floor(accumulator);
@@ -1329,12 +1330,12 @@ if (!function_exists('amm_render_product_card')) {
 
                 // When reaching the end, smooth rewind to beginning
                 const maxScroll = track.scrollWidth - track.clientWidth;
-                if (track.scrollLeft >= maxScroll - 2) {
+                if (maxScroll > 10 && track.scrollLeft >= maxScroll - 4) {
                     track.scrollTo({ left: 0, behavior: 'smooth' });
                     isPaused = true;
                     clearTimeout(resumeTimeout);
                     resumeTimeout = setTimeout(() => {
-                        isPaused = false;
+                        if (!isTouching) isPaused = false;
                     }, 1400);
                 }
             }
@@ -1348,27 +1349,38 @@ if (!function_exists('amm_render_product_card')) {
         }
     }
 
-    function pauseTemporarily(delay = 2000) {
+    function pauseTemporarily(delay = 1200) {
         isPaused = true;
         clearTimeout(resumeTimeout);
         resumeTimeout = setTimeout(() => {
-            isPaused = false;
+            if (!isTouching) isPaused = false;
         }, delay);
     }
 
-    // Pause on Mouse Hover
+    // Pause on Mouse Hover (Desktop)
     track.addEventListener('mouseenter', () => { isPaused = true; });
-    track.addEventListener('mouseleave', () => { pauseTemporarily(800); });
+    track.addEventListener('mouseleave', () => { pauseTemporarily(600); });
 
-    // Touch & Swipe Support (Mobile)
-    track.addEventListener('touchstart', () => { isPaused = true; }, { passive: true });
-    track.addEventListener('touchend', () => { pauseTemporarily(1500); }, { passive: true });
-    track.addEventListener('touchcancel', () => { pauseTemporarily(1500); }, { passive: true });
+    // Touch & Swipe Support (Mobile iOS / Android)
+    track.addEventListener('touchstart', () => {
+        isTouching = true;
+        isPaused = true;
+    }, { passive: true });
 
-    // Arrow Buttons Controls
+    track.addEventListener('touchend', () => {
+        isTouching = false;
+        pauseTemporarily(1000);
+    }, { passive: true });
+
+    track.addEventListener('touchcancel', () => {
+        isTouching = false;
+        pauseTemporarily(1000);
+    }, { passive: true });
+
+    // Arrow Buttons Controls (Desktop)
     if (nextBtn) {
         nextBtn.addEventListener('click', () => {
-            pauseTemporarily(3000);
+            pauseTemporarily(2500);
             const cardWidth = track.firstElementChild ? track.firstElementChild.offsetWidth + 16 : 200;
             track.scrollBy({ left: cardWidth * 2, behavior: 'smooth' });
         });
@@ -1376,7 +1388,7 @@ if (!function_exists('amm_render_product_card')) {
 
     if (prevBtn) {
         prevBtn.addEventListener('click', () => {
-            pauseTemporarily(3000);
+            pauseTemporarily(2500);
             const cardWidth = track.firstElementChild ? track.firstElementChild.offsetWidth + 16 : 200;
             track.scrollBy({ left: -(cardWidth * 2), behavior: 'smooth' });
         });

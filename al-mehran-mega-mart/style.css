@@ -2508,7 +2508,7 @@ ul.woocommerce-order-overview li strong {
     scrollbar-width: none;
     -ms-overflow-style: none;
     -webkit-overflow-scrolling: touch;
-    scroll-behavior: smooth;
+    scroll-behavior: auto;
     will-change: scroll-position;
 }
 .amm-category-scroll-track::-webkit-scrollbar {
