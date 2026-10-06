@@ -2500,3 +2500,27 @@ ul.woocommerce-order-overview li strong {
         padding-bottom: 8px;
     }
 }
+
+/* ==========================================================================
+   AL-MEHRAN MEGA MART - Soft Category Carousel & Smooth Animation
+   ========================================================================== */
+.amm-category-scroll-track {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+    will-change: scroll-position;
+}
+.amm-category-scroll-track::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+.amm-category-soft-card {
+    will-change: transform, box-shadow;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+}
+.amm-category-soft-card:hover {
+    transform: translateY(-6px) scale(1.01);
+}

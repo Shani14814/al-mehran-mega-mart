@@ -753,39 +753,95 @@ if ($deal_p && is_a($deal_p, 'WC_Product')) :
 
 
 
- <div class="flex gap-3.5 overflow-x-auto pb-4 hide-scrollbar pt-2">
-        <?php
-        $categories = get_terms(array('taxonomy' => 'product_cat', 'hide_empty' => false, 'parent' => 0));
-        
-        if (!empty($categories) && !is_wp_error($categories)) :
-            foreach ($categories as $cat) :
-                if ($cat->slug === 'uncategorized') continue;
+<!-- 5. SHOP BY CATEGORY (SOFT LUXURY UI + AUTO-SCROLL ANIMATION) -->
+<section id="shop-categories" class="amm-section-wrapper py-6 md:py-10 bg-gradient-to-b from-slate-50/70 via-white to-slate-50/40 relative">
+    <div class="max-w-7xl mx-auto px-4">
+        <!-- Section Header -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-5 md:mb-7">
+            <div class="space-y-1.5">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 border border-brand-200/60 shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
+                    <span class="text-[10px] md:text-[11px] font-black text-brand-800 uppercase tracking-widest">Curated Collections</span>
+                </div>
+                <h2 class="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 font-heading tracking-tight">
+                    Shop By Category
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-500 font-medium leading-relaxed max-w-xl">
+                    Explore 40+ departments with fresh arrivals, grocery staples, bakery delights & everyday essentials.
+                </p>
+            </div>
+
+            <!-- Controls (Prev / Next & Live Indicator) -->
+            <div class="flex items-center gap-2 self-start sm:self-end">
+                <span class="hidden md:inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-400 mr-2 bg-white px-3 py-1.5 rounded-full border border-slate-200 shadow-sm">
+                    <i class="fas fa-arrows-left-right text-brand-800 text-[10px]"></i> Auto-Scrolling
+                </span>
+                <button type="button" id="ammCatPrev" aria-label="Previous Categories" class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-white border border-slate-200 text-slate-700 hover:bg-brand-800 hover:text-white hover:border-brand-800 flex items-center justify-center text-xs sm:text-sm shadow-sm hover:shadow-md transition-all active:scale-95 cursor-pointer">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button type="button" id="ammCatNext" aria-label="Next Categories" class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-white border border-slate-200 text-slate-700 hover:bg-brand-800 hover:text-white hover:border-brand-800 flex items-center justify-center text-xs sm:text-sm shadow-sm hover:shadow-md transition-all active:scale-95 cursor-pointer">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Carousel Container with Soft Edge Fades -->
+        <div class="relative group/carousel">
+            <!-- Left Soft Gradient Mask -->
+            <div class="pointer-events-none absolute left-0 top-0 bottom-0 w-8 md:w-16 bg-gradient-to-r from-white via-white/80 to-transparent z-10 hidden sm:block"></div>
+            <!-- Right Soft Gradient Mask -->
+            <div class="pointer-events-none absolute right-0 top-0 bottom-0 w-8 md:w-16 bg-gradient-to-l from-white via-white/80 to-transparent z-10 hidden sm:block"></div>
+
+            <div id="ammCategoryTrack" class="amm-category-scroll-track flex gap-4 overflow-x-auto pb-4 pt-2 scroll-smooth" style="scrollbar-width: none; -ms-overflow-style: none;">
+                <?php
+                $categories = get_terms(array('taxonomy' => 'product_cat', 'hide_empty' => false, 'parent' => 0));
                 
-                $thumbnail_id = get_term_meta($cat->term_id, 'thumbnail_id', true);
-                $cat_bg = $thumbnail_id ? wp_get_attachment_url($thumbnail_id) : '';
-                
-                if (!$cat_bg) {
-                    $cat_bg = function_exists('amm_get_category_fallback_image') 
-                        ? amm_get_category_fallback_image($cat->slug, $cat->name) 
-                        : 'https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&q=80&w=500';
-                }
-                
-                $cat_link = get_term_link($cat);
-        ?>
-                <a href="<?php echo esc_url($cat_link); ?>" class="relative min-w-[140px] md:min-w-[160px] h-[165px] rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl cursor-pointer transition-all duration-300 text-center flex flex-col justify-end p-3.5 group shrink-0 no-underline border border-slate-800/40">
-                    <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 ease-out group-hover:scale-110" style="background-image: url('<?php echo esc_url($cat_bg); ?>');"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/65 to-slate-900/20 group-hover:via-slate-950/50 transition-colors"></div>
-                    
-                    <div class="relative z-10 space-y-0.5">
-                        <h3 class="font-extrabold text-xs md:text-sm text-white drop-shadow-md line-clamp-1 font-heading group-hover:text-gold-400 transition-colors">
-                            <?php echo esc_html($cat->name); ?>
-                        </h3>
-                        <span class="text-[10px] text-slate-200 font-medium drop-shadow block">
-                            <?php echo esc_html($cat->count); ?> Items
-                        </span>
-                    </div>
-                </a>
-        <?php endforeach; endif; ?>
+                if (!empty($categories) && !is_wp_error($categories)) :
+                    foreach ($categories as $cat) :
+                        if ($cat->slug === 'uncategorized') continue;
+                        
+                        $thumbnail_id = get_term_meta($cat->term_id, 'thumbnail_id', true);
+                        $cat_bg = $thumbnail_id ? wp_get_attachment_url($thumbnail_id) : '';
+                        
+                        if (!$cat_bg) {
+                            $cat_bg = function_exists('amm_get_category_fallback_image') 
+                                ? amm_get_category_fallback_image($cat->slug, $cat->name) 
+                                : 'https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&q=80&w=500';
+                        }
+                        
+                        $cat_link = get_term_link($cat);
+                ?>
+                        <a href="<?php echo esc_url($cat_link); ?>" class="amm-category-soft-card group relative min-w-[145px] sm:min-w-[165px] md:min-w-[185px] h-[190px] md:h-[215px] rounded-3xl overflow-hidden shadow-[0_8px_20px_-6px_rgba(15,23,42,0.12)] hover:shadow-[0_20px_35px_-8px_rgba(15,23,42,0.3)] cursor-pointer transition-all duration-500 hover:-translate-y-2 flex flex-col justify-end p-4 shrink-0 no-underline border border-slate-200/80 hover:border-gold-400/50 bg-slate-900">
+                            <!-- Background Image with Soft Zoom -->
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 ease-out group-hover:scale-110" style="background-image: url('<?php echo esc_url($cat_bg); ?>');"></div>
+                            
+                            <!-- Soft Gradient Vignette -->
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/50 to-slate-900/15 group-hover:via-slate-950/40 transition-colors duration-500"></div>
+                            
+                            <!-- Card Content -->
+                            <div class="relative z-10 space-y-1.5 text-center">
+                                <!-- Soft Pill Badge -->
+                                <span class="inline-flex items-center gap-1.5 text-[10px] md:text-[11px] font-bold text-slate-200 bg-black/40 backdrop-blur-md px-2.5 py-0.5 rounded-full border border-white/15 shadow-sm group-hover:bg-gold-400/25 group-hover:text-gold-200 group-hover:border-gold-400/30 transition-all">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 group-hover:bg-gold-400 animate-pulse"></span>
+                                    <?php echo esc_html($cat->count); ?> Items
+                                </span>
+
+                                <!-- Title -->
+                                <h3 class="font-extrabold text-xs sm:text-sm md:text-[15px] text-white font-heading tracking-tight drop-shadow-md group-hover:text-gold-300 transition-colors line-clamp-1 px-1">
+                                    <?php echo esc_html($cat->name); ?>
+                                </h3>
+
+                                <!-- Soft "Explore" Micro Interaction -->
+                                <div class="overflow-hidden h-0 group-hover:h-4 transition-all duration-300">
+                                    <span class="text-[10px] text-gold-300 font-bold inline-flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Explore <i class="fas fa-arrow-right text-[8px] transform group-hover:translate-x-0.5 transition-transform"></i>
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                <?php endforeach; endif; ?>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -1243,6 +1299,88 @@ if (!function_exists('amm_render_product_card')) {
     }
 
     startAuto();
+})();
+
+// Category Carousel Auto-scrolling Animation Engine
+(function() {
+    const track = document.getElementById('ammCategoryTrack');
+    const prevBtn = document.getElementById('ammCatPrev');
+    const nextBtn = document.getElementById('ammCatNext');
+    if (!track) return;
+
+    let isPaused = false;
+    let resumeTimeout = null;
+    let animationId = null;
+    let scrollSpeed = 0.9; // Smooth, gentle luxury speed (approx 55px/second)
+    let accumulator = 0;
+
+    // Start auto-scroll after exactly 1 second as user requested
+    setTimeout(() => {
+        startAutoScroll();
+    }, 1000);
+
+    function autoScrollStep() {
+        if (!isPaused && track) {
+            accumulator += scrollSpeed;
+            if (accumulator >= 1) {
+                const step = Math.floor(accumulator);
+                accumulator -= step;
+                track.scrollLeft += step;
+
+                // When reaching the end, smooth rewind to beginning
+                const maxScroll = track.scrollWidth - track.clientWidth;
+                if (track.scrollLeft >= maxScroll - 2) {
+                    track.scrollTo({ left: 0, behavior: 'smooth' });
+                    isPaused = true;
+                    clearTimeout(resumeTimeout);
+                    resumeTimeout = setTimeout(() => {
+                        isPaused = false;
+                    }, 1400);
+                }
+            }
+        }
+        animationId = requestAnimationFrame(autoScrollStep);
+    }
+
+    function startAutoScroll() {
+        if (!animationId) {
+            animationId = requestAnimationFrame(autoScrollStep);
+        }
+    }
+
+    function pauseTemporarily(delay = 2000) {
+        isPaused = true;
+        clearTimeout(resumeTimeout);
+        resumeTimeout = setTimeout(() => {
+            isPaused = false;
+        }, delay);
+    }
+
+    // Pause on Mouse Hover
+    track.addEventListener('mouseenter', () => { isPaused = true; });
+    track.addEventListener('mouseleave', () => { pauseTemporarily(800); });
+
+    // Touch & Swipe Support (Mobile)
+    track.addEventListener('touchstart', () => { isPaused = true; }, { passive: true });
+    track.addEventListener('touchend', () => { pauseTemporarily(1500); }, { passive: true });
+    track.addEventListener('touchcancel', () => { pauseTemporarily(1500); }, { passive: true });
+
+    // Arrow Buttons Controls
+    if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+            pauseTemporarily(3000);
+            const cardWidth = track.firstElementChild ? track.firstElementChild.offsetWidth + 16 : 200;
+            track.scrollBy({ left: cardWidth * 2, behavior: 'smooth' });
+        });
+    }
+
+    if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+            pauseTemporarily(3000);
+            const cardWidth = track.firstElementChild ? track.firstElementChild.offsetWidth + 16 : 200;
+            track.scrollBy({ left: -(cardWidth * 2), behavior: 'smooth' });
+        });
+    }
 })();
 
 function ammToggleFaq(index) {
