@@ -69,6 +69,10 @@ function amm_get_category_fallback_image($slug = '', $name = '') {
         'cakes'                        => 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=500',
         'pastries'                     => 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=500',
         'sweets'                       => 'https://images.unsplash.com/photo-1582293041079-7814c2f12063?auto=format&fit=crop&q=80&w=500',
+        'chocolates'                   => 'https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&q=80&w=500',
+        'chocolate'                    => 'https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&q=80&w=500',
+        'cadbury'                      => 'https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&q=80&w=500',
+        'cadbury-dairy-milk'           => 'https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&q=80&w=500',
         'frozen-foods'                 => 'https://images.unsplash.com/photo-1584278860047-22db9ff82bed?auto=format&fit=crop&q=80&w=500',
         
         // Cooking & Staples
@@ -146,6 +150,9 @@ function amm_get_category_fallback_image($slug = '', $name = '') {
     }
     if (preg_match('/(clean|cleaning|household|detergent|surf|wash|harpic|mop)/i', $str)) {
         return 'https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&q=80&w=500';
+    }
+    if (preg_match('/(chocolate|chocolates|cadbury|cocoa)/i', $str)) {
+        return 'https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&q=80&w=500';
     }
     if (preg_match('/(milk|dairy|lactogrow|cheese|yogurt|butter)/i', $str)) {
         return 'https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&q=80&w=500';
