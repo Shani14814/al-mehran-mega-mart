@@ -73,6 +73,10 @@ function amm_get_category_fallback_image($slug = '', $name = '') {
         'chocolate'                    => 'https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&q=80&w=500',
         'cadbury'                      => 'https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&q=80&w=500',
         'cadbury-dairy-milk'           => 'https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&q=80&w=500',
+        'custard-jelly'                => 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80&w=500',
+        'instant-noodles'              => 'https://images.unsplash.com/photo-1612927601601-6638404737ce?auto=format&fit=crop&q=80&w=500',
+        'ketchup-mayonnaise-sauce'     => 'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=500',
+        'sauces-condiments'            => 'https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=500',
         'frozen-foods'                 => 'https://images.unsplash.com/photo-1584278860047-22db9ff82bed?auto=format&fit=crop&q=80&w=500',
         
         // Cooking & Staples
@@ -180,6 +184,12 @@ function amm_get_category_fallback_image($slug = '', $name = '') {
     }
     if (preg_match('/(cake|pastry|pastries|cupcake|bakery)/i', $str)) {
         return 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=500';
+    }
+    if (preg_match('/(noodle|noodles|maggi)/i', $str)) {
+        return 'https://images.unsplash.com/photo-1612927601601-6638404737ce?auto=format&fit=crop&q=80&w=500';
+    }
+    if (preg_match('/(custard|jelly|pudding)/i', $str)) {
+        return 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80&w=500';
     }
     if (preg_match('/(sweet|sweets|mithai|halwa|dessert)/i', $str)) {
         return 'https://images.unsplash.com/photo-1582293041079-7814c2f12063?auto=format&fit=crop&q=80&w=500';
