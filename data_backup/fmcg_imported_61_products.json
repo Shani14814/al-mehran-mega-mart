@@ -1,0 +1,490 @@
+[
+  {
+    "name": "RAFHAN PUDDING 78G",
+    "price": "190.00",
+    "brand": "Rafhan",
+    "cat": "Custard & Jelly",
+    "image_key": "rafhan_pudding",
+    "img_file": "rafhan_pudding.jpg"
+  },
+  {
+    "name": "RAFHAN JELLY MANGO 80G",
+    "price": "190.00",
+    "brand": "Rafhan",
+    "cat": "Custard & Jelly",
+    "image_key": "rafhan_jelly_mango",
+    "img_file": "rafhan_jelly_mango.jpg"
+  },
+  {
+    "name": "RAFHAN JELLY BANANA 80G",
+    "price": "190.00",
+    "brand": "Rafhan",
+    "cat": "Custard & Jelly",
+    "image_key": "rafhan_jelly_banana",
+    "img_file": "rafhan_jelly_banana.jpg"
+  },
+  {
+    "name": "RAFHAN JEELY STRABERRY 80G",
+    "price": "190.00",
+    "brand": "Rafhan",
+    "cat": "Custard & Jelly",
+    "image_key": "rafhan_jelly_strawberry",
+    "img_file": "rafhan_jelly_strawberry.jpg"
+  },
+  {
+    "name": "KNORR PULAO CUBES 20G",
+    "price": "75.00",
+    "brand": "Knorr",
+    "cat": "Spices & Condiments",
+    "image_key": "knorr_pulao_cubes",
+    "img_file": "knorr_pulao_cubes.jpg"
+  },
+  {
+    "name": "RAFHAN CORN OIL 3 L",
+    "price": "2900.00",
+    "brand": "Rafhan",
+    "cat": "Cooking Oil & Ghee",
+    "image_key": "rafhan_corn_oil",
+    "img_file": "rafhan_corn_oil_3l.jpg"
+  },
+  {
+    "name": "SUNLIGHT 1KG YELLOW",
+    "price": "99.00",
+    "brand": "Sunlight",
+    "cat": "Household Cleaning",
+    "image_key": "sunlight_yellow",
+    "img_file": "sunlight_yellow.jpg"
+  },
+  {
+    "name": "KNORR CHICKEN NOODLES 66GM",
+    "price": "70.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chicken",
+    "img_file": "knorr_noodles_chicken.jpg"
+  },
+  {
+    "name": "KNORR CHILLI GARLIC 1KG",
+    "price": "450.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_chilli_garlic",
+    "img_file": "knorr_chilli_garlic.jpg"
+  },
+  {
+    "name": "RAFHAN CORN FLOUR 285G",
+    "price": "180.00",
+    "brand": "Rafhan",
+    "cat": "Rice, Flour & Pulses",
+    "image_key": "rafhan_corn_flour",
+    "img_file": "rafhan_corn_flour.jpg"
+  },
+  {
+    "name": "KNORR CHATT PATTA 31.5",
+    "price": "35.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chatpatta",
+    "img_file": "knorr_noodles_chatpatta.jpg"
+  },
+  {
+    "name": "KNORR CHATT PATTA 270G",
+    "price": "270.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chatpatta",
+    "img_file": "knorr_noodles_chatpatta.jpg"
+  },
+  {
+    "name": "KNORR CHIKEN FAMILY PACK",
+    "price": "180.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_family",
+    "img_file": "knorr_noodles_family.jpg"
+  },
+  {
+    "name": "RAFHAN VANILLA CUSTERD 275G",
+    "price": "220.00",
+    "brand": "Rafhan",
+    "cat": "Custard & Jelly",
+    "image_key": "rafhan_custard_vanilla",
+    "img_file": "rafhan_custard_vanilla.jpg"
+  },
+  {
+    "name": "RAFHAN STRAWBERRY CUSTARD 275G",
+    "price": "220.00",
+    "brand": "Rafhan",
+    "cat": "Custard & Jelly",
+    "image_key": "rafhan_custard_strawberry",
+    "img_file": "rafhan_custard_strawberry.jpg"
+  },
+  {
+    "name": "RAFHAN MANGO CUSTARD 275G",
+    "price": "220.00",
+    "brand": "Rafhan",
+    "cat": "Custard & Jelly",
+    "image_key": "rafhan_custard_mango",
+    "img_file": "rafhan_custard_mango.jpg"
+  },
+  {
+    "name": "RAFHAN CUSTARD BANANA 275GM",
+    "price": "220.00",
+    "brand": "Rafhan",
+    "cat": "Custard & Jelly",
+    "image_key": "rafhan_custard_banana",
+    "img_file": "rafhan_custard_banana.jpg"
+  },
+  {
+    "name": "RAFHAN VANILLA ICE CREAM 275G",
+    "price": "220.00",
+    "brand": "Rafhan",
+    "cat": "Custard & Jelly",
+    "image_key": "rafhan_icecream_vanilla",
+    "img_file": "rafhan_icecream_vanilla.png"
+  },
+  {
+    "name": "KNORR CHICKEN CUBES 1.5G",
+    "price": "75.00",
+    "brand": "Knorr",
+    "cat": "Spices & Condiments",
+    "image_key": "knorr_chicken_cubes",
+    "img_file": "knorr_chicken_cubes.jpg"
+  },
+  {
+    "name": "KNORR CHICKEN",
+    "price": "50.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chicken",
+    "img_file": "knorr_noodles_chicken.jpg"
+  },
+  {
+    "name": "KNORR CREAM OF CHICKEN SOUP",
+    "price": "170.00",
+    "brand": "Knorr",
+    "cat": "Spices & Condiments",
+    "image_key": "knorr_soup_chicken",
+    "img_file": "knorr_soup_chicken.jpg"
+  },
+  {
+    "name": "KNORR CHICKEN NODDLE 33GM",
+    "price": "35.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chicken",
+    "img_file": "knorr_noodles_chicken.jpg"
+  },
+  {
+    "name": "KNORR TOMATO KETHUP 400G",
+    "price": "250.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_ketchup",
+    "img_file": "knorr_ketchup.jpg"
+  },
+  {
+    "name": "KNORR CHILLI GARIC 400G",
+    "price": "250.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_chilli_garlic",
+    "img_file": "knorr_chilli_garlic.jpg"
+  },
+  {
+    "name": "KNORR TOMATO TETCHUP 800G",
+    "price": "420.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_ketchup",
+    "img_file": "knorr_ketchup.jpg"
+  },
+  {
+    "name": "KNORR GREEN CHUTNEY 400G",
+    "price": "400.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_green_chutney",
+    "img_file": "knorr_green_chutney.jpg"
+  },
+  {
+    "name": "KNOOR BARBECUE SAUCE 400L",
+    "price": "400.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_bbq_sauce",
+    "img_file": "knorr_bbq_sauce.jpg"
+  },
+  {
+    "name": "KNORR CHICKEN NOODLES 270G",
+    "price": "270.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chicken",
+    "img_file": "knorr_noodles_chicken.jpg"
+  },
+  {
+    "name": "KNORR TOMATO KITCHUP 800GM",
+    "price": "400.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_ketchup",
+    "img_file": "knorr_ketchup.jpg"
+  },
+  {
+    "name": "KNOOR CHILLI GORLIC SAUCE 800GM",
+    "price": "410.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_chilli_garlic",
+    "img_file": "knorr_chilli_garlic.jpg"
+  },
+  {
+    "name": "KNORR TOMATO KETCHUP 400GM",
+    "price": "240.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_ketchup",
+    "img_file": "knorr_ketchup.jpg"
+  },
+  {
+    "name": "KNOOR CHIILI GARLIC 400GM",
+    "price": "230.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_chilli_garlic",
+    "img_file": "knorr_chilli_garlic.jpg"
+  },
+  {
+    "name": "RAFHAN VANILLA CUSTARD 275GM",
+    "price": "200.00",
+    "brand": "Rafhan",
+    "cat": "Custard & Jelly",
+    "image_key": "rafhan_custard_vanilla",
+    "img_file": "rafhan_custard_vanilla.jpg"
+  },
+  {
+    "name": "RAFHAN STRAWBERRY CUSTARD 275GM",
+    "price": "180.00",
+    "brand": "Rafhan",
+    "cat": "Custard & Jelly",
+    "image_key": "rafhan_custard_strawberry",
+    "img_file": "rafhan_custard_strawberry.jpg"
+  },
+  {
+    "name": "ENGRGILE GLUCOSE 400G",
+    "price": "300.00",
+    "brand": "Energile",
+    "cat": "Beverages",
+    "image_key": "energile_glucose",
+    "img_file": "energile_glucose.jpg"
+  },
+  {
+    "name": "KNORR CHICKEN NOODLES",
+    "price": "270.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chicken",
+    "img_file": "knorr_noodles_chicken.jpg"
+  },
+  {
+    "name": "KNORR CHATTA PATTA 6X1",
+    "price": "299.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chatpatta",
+    "img_file": "knorr_noodles_chatpatta.jpg"
+  },
+  {
+    "name": "KNORR CHICKEN NOODLES 180G",
+    "price": "199.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chicken",
+    "img_file": "knorr_noodles_chicken.jpg"
+  },
+  {
+    "name": "KNORR CHATTA PATTA 180G",
+    "price": "190.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chatpatta",
+    "img_file": "knorr_noodles_chatpatta.jpg"
+  },
+  {
+    "name": "KNORR CHICKEN NOODLE 50G",
+    "price": "50.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chicken",
+    "img_file": "knorr_noodles_chicken.jpg"
+  },
+  {
+    "name": "KNORR CHAT PATA 50G",
+    "price": "50.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chatpatta",
+    "img_file": "knorr_noodles_chatpatta.jpg"
+  },
+  {
+    "name": "KNORR TOMATO KETCHUP 190G",
+    "price": "120.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_ketchup",
+    "img_file": "knorr_ketchup.jpg"
+  },
+  {
+    "name": "KNORR CHILLI GARLIC 190G",
+    "price": "120.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_chilli_garlic",
+    "img_file": "knorr_chilli_garlic.jpg"
+  },
+  {
+    "name": "KNORR C/POWDER 15G",
+    "price": "30.00",
+    "brand": "Knorr",
+    "cat": "Spices & Condiments",
+    "image_key": "knorr_chicken_powder",
+    "img_file": "knorr_chicken_powder.png"
+  },
+  {
+    "name": "KNORR CHATT PATTA MASALA",
+    "price": "30.00",
+    "brand": "Knorr",
+    "cat": "Spices & Condiments",
+    "image_key": "knorr_chatpatta_masala",
+    "img_file": "knorr_chatpatta_masala.jpg"
+  },
+  {
+    "name": "KNORR CHICKEN POWDER",
+    "price": "150.00",
+    "brand": "Knorr",
+    "cat": "Spices & Condiments",
+    "image_key": "knorr_chicken_powder",
+    "img_file": "knorr_chicken_powder.png"
+  },
+  {
+    "name": "KNORR CHATTA PATTA 100GM",
+    "price": "99.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chatpatta",
+    "img_file": "knorr_noodles_chatpatta.jpg"
+  },
+  {
+    "name": "KNORR FULL MEAL",
+    "price": "90.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_full_meal",
+    "img_file": "knorr_noodles_full_meal.jpg"
+  },
+  {
+    "name": "KNORR CHILI GARLIC 190GM",
+    "price": "120.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_chilli_garlic",
+    "img_file": "knorr_chilli_garlic.jpg"
+  },
+  {
+    "name": "KNORR SPICY BEEF 110.5G",
+    "price": "170.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_spicy_beef",
+    "img_file": "knorr_noodles_spicy_beef.jpg"
+  },
+  {
+    "name": "KNORR CHATT PATTA 31G NEW",
+    "price": "30.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chatpatta",
+    "img_file": "knorr_noodles_chatpatta.jpg"
+  },
+  {
+    "name": "KNORR CHICKEN NODALS 31G",
+    "price": "30.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chicken",
+    "img_file": "knorr_noodles_chicken.jpg"
+  },
+  {
+    "name": "KNORR CHAT PATA NODALS 70G",
+    "price": "70.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chatpatta",
+    "img_file": "knorr_noodles_chatpatta.jpg"
+  },
+  {
+    "name": "KNORR CHATPATTA 110G",
+    "price": "100.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chatpatta",
+    "img_file": "knorr_noodles_chatpatta.jpg"
+  },
+  {
+    "name": "KNORR CHICKEN NOODLES 110G",
+    "price": "100.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_chicken",
+    "img_file": "knorr_noodles_chicken.jpg"
+  },
+  {
+    "name": "KNORR BLAZIN HOT NOODLES 110G",
+    "price": "170.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_blazin",
+    "img_file": "knorr_noodles_blazin.jpg"
+  },
+  {
+    "name": "KNORR PIZZA & PASTA SAUCE 400G",
+    "price": "400.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_pizza_sauce",
+    "img_file": "knorr_pizza_sauce.jpg"
+  },
+  {
+    "name": "KNORR SWEET CHILLI SAUCE 400G",
+    "price": "400.00",
+    "brand": "Knorr",
+    "cat": "Sauces & Condiments",
+    "image_key": "knorr_sweet_chilli",
+    "img_file": "knorr_sweet_chilli.jpg"
+  },
+  {
+    "name": "RAFHAN CORN OIL 3LTR BOTTLE",
+    "price": "2920.00",
+    "brand": "Rafhan",
+    "cat": "Cooking Oil & Ghee",
+    "image_key": "rafhan_corn_oil",
+    "img_file": "rafhan_corn_oil_3l.jpg"
+  },
+  {
+    "name": "RAFHAN CORN OIL 1LTR",
+    "price": "1170.00",
+    "brand": "Rafhan",
+    "cat": "Cooking Oil & Ghee",
+    "image_key": "rafhan_corn_oil",
+    "img_file": "rafhan_corn_oil_1l.jpg"
+  },
+  {
+    "name": "KNORR BLAZIN NOODLES 102G",
+    "price": "150.00",
+    "brand": "Knorr",
+    "cat": "Instant Noodles",
+    "image_key": "knorr_noodles_blazin",
+    "img_file": "knorr_noodles_blazin.jpg"
+  }
+]

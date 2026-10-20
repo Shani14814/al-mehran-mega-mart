@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Custom Product Type: Restaurant Item for Al Mehran Restaurant
  */

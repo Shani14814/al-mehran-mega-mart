@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - Master Production Customizer Settings
  * File: inc/customizer.php

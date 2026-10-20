@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Template Name: Track Order Page
  * Template Post Type: page

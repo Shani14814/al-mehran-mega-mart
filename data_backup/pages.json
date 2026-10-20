@@ -1,0 +1,2120 @@
+[
+  {
+    "id": 54,
+    "date": "2026-08-18T18:52:53",
+    "date_gmt": "2026-08-18T13:52:53",
+    "guid": {
+      "rendered": "https://almehrangroup.com/?page_id=54"
+    },
+    "modified": "2026-08-18T18:52:54",
+    "modified_gmt": "2026-08-18T13:52:54",
+    "slug": "contact-us",
+    "status": "publish",
+    "type": "page",
+    "link": "https://almehrangroup.com/contact-us/",
+    "title": {
+      "rendered": "Contact Us"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "page-contact.php",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-54",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Contact Us - AL-MEHRAN MEGA MART</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://almehrangroup.com/contact-us/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Contact Us - AL-MEHRAN MEGA MART\" />\n<meta property=\"og:url\" content=\"https://almehrangroup.com/contact-us/\" />\n<meta property=\"og:site_name\" content=\"AL-MEHRAN MEGA MART\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/ammmd2017\" />\n<meta property=\"article:modified_time\" content=\"2026-08-18T13:52:54+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/almehrangroup.com\\/contact-us\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/contact-us\\/\",\"name\":\"Contact Us - AL-MEHRAN MEGA MART\",\"isPartOf\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\"},\"datePublished\":\"2026-08-18T13:52:53+00:00\",\"dateModified\":\"2026-08-18T13:52:54+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/contact-us\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/almehrangroup.com\\/contact-us\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/almehrangroup.com\\/contact-us\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/almehrangroup.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact Us\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"name\":\"AL-MEHRAN MEGA MART\",\"description\":\"Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;\",\"publisher\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/almehrangroup.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\",\"name\":\"AL-MEHRAN-Group\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"contentUrl\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"width\":2034,\"height\":773,\"caption\":\"AL-MEHRAN-Group\"},\"image\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/ammmd2017\",\"https:\\/\\/www.tiktok.com\\/@almehrangroup?is_from_webapp=1&sender_device=pc\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Contact Us - AL-MEHRAN MEGA MART",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://almehrangroup.com/contact-us/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Contact Us - AL-MEHRAN MEGA MART",
+      "og_url": "https://almehrangroup.com/contact-us/",
+      "og_site_name": "AL-MEHRAN MEGA MART",
+      "article_publisher": "https://www.facebook.com/ammmd2017",
+      "article_modified_time": "2026-08-18T13:52:54+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://almehrangroup.com/contact-us/",
+            "url": "https://almehrangroup.com/contact-us/",
+            "name": "Contact Us - AL-MEHRAN MEGA MART",
+            "isPartOf": {
+              "@id": "https://almehrangroup.com/#website"
+            },
+            "datePublished": "2026-08-18T13:52:53+00:00",
+            "dateModified": "2026-08-18T13:52:54+00:00",
+            "breadcrumb": {
+              "@id": "https://almehrangroup.com/contact-us/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://almehrangroup.com/contact-us/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://almehrangroup.com/contact-us/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://almehrangroup.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Contact Us"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://almehrangroup.com/#website",
+            "url": "https://almehrangroup.com/",
+            "name": "AL-MEHRAN MEGA MART",
+            "description": "Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;",
+            "publisher": {
+              "@id": "https://almehrangroup.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://almehrangroup.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://almehrangroup.com/#organization",
+            "name": "AL-MEHRAN-Group",
+            "url": "https://almehrangroup.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://almehrangroup.com/#/schema/logo/image/",
+              "url": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "contentUrl": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "width": 2034,
+              "height": 773,
+              "caption": "AL-MEHRAN-Group"
+            },
+            "image": {
+              "@id": "https://almehrangroup.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/ammmd2017",
+              "https://www.tiktok.com/@almehrangroup?is_from_webapp=1&sender_device=pc"
+            ]
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/54",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/comments?post=54"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/54/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 55,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/54/revisions/55"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/media?parent=54"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "date": "2026-08-18T18:35:01",
+    "date_gmt": "2026-08-18T13:35:01",
+    "guid": {
+      "rendered": "https://almehrangroup.com/?page_id=52"
+    },
+    "modified": "2026-08-18T18:35:02",
+    "modified_gmt": "2026-08-18T13:35:02",
+    "slug": "track-order",
+    "status": "publish",
+    "type": "page",
+    "link": "https://almehrangroup.com/track-order/",
+    "title": {
+      "rendered": "Track Order"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "page-track-order.php",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-52",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Track Order - AL-MEHRAN MEGA MART</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://almehrangroup.com/track-order/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Track Order - AL-MEHRAN MEGA MART\" />\n<meta property=\"og:url\" content=\"https://almehrangroup.com/track-order/\" />\n<meta property=\"og:site_name\" content=\"AL-MEHRAN MEGA MART\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/ammmd2017\" />\n<meta property=\"article:modified_time\" content=\"2026-08-18T13:35:02+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/almehrangroup.com\\/track-order\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/track-order\\/\",\"name\":\"Track Order - AL-MEHRAN MEGA MART\",\"isPartOf\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\"},\"datePublished\":\"2026-08-18T13:35:01+00:00\",\"dateModified\":\"2026-08-18T13:35:02+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/track-order\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/almehrangroup.com\\/track-order\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/almehrangroup.com\\/track-order\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/almehrangroup.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Track Order\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"name\":\"AL-MEHRAN MEGA MART\",\"description\":\"Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;\",\"publisher\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/almehrangroup.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\",\"name\":\"AL-MEHRAN-Group\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"contentUrl\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"width\":2034,\"height\":773,\"caption\":\"AL-MEHRAN-Group\"},\"image\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/ammmd2017\",\"https:\\/\\/www.tiktok.com\\/@almehrangroup?is_from_webapp=1&sender_device=pc\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Track Order - AL-MEHRAN MEGA MART",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://almehrangroup.com/track-order/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Track Order - AL-MEHRAN MEGA MART",
+      "og_url": "https://almehrangroup.com/track-order/",
+      "og_site_name": "AL-MEHRAN MEGA MART",
+      "article_publisher": "https://www.facebook.com/ammmd2017",
+      "article_modified_time": "2026-08-18T13:35:02+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://almehrangroup.com/track-order/",
+            "url": "https://almehrangroup.com/track-order/",
+            "name": "Track Order - AL-MEHRAN MEGA MART",
+            "isPartOf": {
+              "@id": "https://almehrangroup.com/#website"
+            },
+            "datePublished": "2026-08-18T13:35:01+00:00",
+            "dateModified": "2026-08-18T13:35:02+00:00",
+            "breadcrumb": {
+              "@id": "https://almehrangroup.com/track-order/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://almehrangroup.com/track-order/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://almehrangroup.com/track-order/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://almehrangroup.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Track Order"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://almehrangroup.com/#website",
+            "url": "https://almehrangroup.com/",
+            "name": "AL-MEHRAN MEGA MART",
+            "description": "Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;",
+            "publisher": {
+              "@id": "https://almehrangroup.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://almehrangroup.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://almehrangroup.com/#organization",
+            "name": "AL-MEHRAN-Group",
+            "url": "https://almehrangroup.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://almehrangroup.com/#/schema/logo/image/",
+              "url": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "contentUrl": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "width": 2034,
+              "height": 773,
+              "caption": "AL-MEHRAN-Group"
+            },
+            "image": {
+              "@id": "https://almehrangroup.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/ammmd2017",
+              "https://www.tiktok.com/@almehrangroup?is_from_webapp=1&sender_device=pc"
+            ]
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/52",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/comments?post=52"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/52/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 53,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/52/revisions/53"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/media?parent=52"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "date": "2026-08-16T14:48:43",
+    "date_gmt": "2026-08-16T09:48:43",
+    "guid": {
+      "rendered": "https://almehrangroup.com/?page_id=25"
+    },
+    "modified": "2026-08-16T14:48:43",
+    "modified_gmt": "2026-08-16T09:48:43",
+    "slug": "al-mehran-restaurant",
+    "status": "publish",
+    "type": "page",
+    "link": "https://almehrangroup.com/al-mehran-restaurant/",
+    "title": {
+      "rendered": "AL-MEHRAN Restaurant"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-25",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>AL-MEHRAN Restaurant - AL-MEHRAN MEGA MART</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://almehrangroup.com/al-mehran-restaurant/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"AL-MEHRAN Restaurant - AL-MEHRAN MEGA MART\" />\n<meta property=\"og:url\" content=\"https://almehrangroup.com/al-mehran-restaurant/\" />\n<meta property=\"og:site_name\" content=\"AL-MEHRAN MEGA MART\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/ammmd2017\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/almehrangroup.com\\/al-mehran-restaurant\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/al-mehran-restaurant\\/\",\"name\":\"AL-MEHRAN Restaurant - AL-MEHRAN MEGA MART\",\"isPartOf\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\"},\"datePublished\":\"2026-08-16T09:48:43+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/al-mehran-restaurant\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/almehrangroup.com\\/al-mehran-restaurant\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/almehrangroup.com\\/al-mehran-restaurant\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/almehrangroup.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"AL-MEHRAN Restaurant\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"name\":\"AL-MEHRAN MEGA MART\",\"description\":\"Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;\",\"publisher\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/almehrangroup.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\",\"name\":\"AL-MEHRAN-Group\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"contentUrl\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"width\":2034,\"height\":773,\"caption\":\"AL-MEHRAN-Group\"},\"image\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/ammmd2017\",\"https:\\/\\/www.tiktok.com\\/@almehrangroup?is_from_webapp=1&sender_device=pc\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "AL-MEHRAN Restaurant - AL-MEHRAN MEGA MART",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://almehrangroup.com/al-mehran-restaurant/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "AL-MEHRAN Restaurant - AL-MEHRAN MEGA MART",
+      "og_url": "https://almehrangroup.com/al-mehran-restaurant/",
+      "og_site_name": "AL-MEHRAN MEGA MART",
+      "article_publisher": "https://www.facebook.com/ammmd2017",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://almehrangroup.com/al-mehran-restaurant/",
+            "url": "https://almehrangroup.com/al-mehran-restaurant/",
+            "name": "AL-MEHRAN Restaurant - AL-MEHRAN MEGA MART",
+            "isPartOf": {
+              "@id": "https://almehrangroup.com/#website"
+            },
+            "datePublished": "2026-08-16T09:48:43+00:00",
+            "breadcrumb": {
+              "@id": "https://almehrangroup.com/al-mehran-restaurant/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://almehrangroup.com/al-mehran-restaurant/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://almehrangroup.com/al-mehran-restaurant/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://almehrangroup.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "AL-MEHRAN Restaurant"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://almehrangroup.com/#website",
+            "url": "https://almehrangroup.com/",
+            "name": "AL-MEHRAN MEGA MART",
+            "description": "Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;",
+            "publisher": {
+              "@id": "https://almehrangroup.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://almehrangroup.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://almehrangroup.com/#organization",
+            "name": "AL-MEHRAN-Group",
+            "url": "https://almehrangroup.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://almehrangroup.com/#/schema/logo/image/",
+              "url": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "contentUrl": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "width": 2034,
+              "height": 773,
+              "caption": "AL-MEHRAN-Group"
+            },
+            "image": {
+              "@id": "https://almehrangroup.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/ammmd2017",
+              "https://www.tiktok.com/@almehrangroup?is_from_webapp=1&sender_device=pc"
+            ]
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/25",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/comments?post=25"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/25/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 26,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/25/revisions/26"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/media?parent=25"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "date": "2026-08-16T14:48:20",
+    "date_gmt": "2026-08-16T09:48:20",
+    "guid": {
+      "rendered": "https://almehrangroup.com/?page_id=23"
+    },
+    "modified": "2026-08-16T14:48:21",
+    "modified_gmt": "2026-08-16T09:48:21",
+    "slug": "al-mehran-bakers",
+    "status": "publish",
+    "type": "page",
+    "link": "https://almehrangroup.com/al-mehran-bakers/",
+    "title": {
+      "rendered": "AL-MEHRAN Bakers"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-23",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>AL-MEHRAN Bakers - AL-MEHRAN MEGA MART</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://almehrangroup.com/al-mehran-bakers/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"AL-MEHRAN Bakers - AL-MEHRAN MEGA MART\" />\n<meta property=\"og:url\" content=\"https://almehrangroup.com/al-mehran-bakers/\" />\n<meta property=\"og:site_name\" content=\"AL-MEHRAN MEGA MART\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/ammmd2017\" />\n<meta property=\"article:modified_time\" content=\"2026-08-16T09:48:21+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/almehrangroup.com\\/al-mehran-bakers\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/al-mehran-bakers\\/\",\"name\":\"AL-MEHRAN Bakers - AL-MEHRAN MEGA MART\",\"isPartOf\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\"},\"datePublished\":\"2026-08-16T09:48:20+00:00\",\"dateModified\":\"2026-08-16T09:48:21+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/al-mehran-bakers\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/almehrangroup.com\\/al-mehran-bakers\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/almehrangroup.com\\/al-mehran-bakers\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/almehrangroup.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"AL-MEHRAN Bakers\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"name\":\"AL-MEHRAN MEGA MART\",\"description\":\"Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;\",\"publisher\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/almehrangroup.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\",\"name\":\"AL-MEHRAN-Group\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"contentUrl\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"width\":2034,\"height\":773,\"caption\":\"AL-MEHRAN-Group\"},\"image\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/ammmd2017\",\"https:\\/\\/www.tiktok.com\\/@almehrangroup?is_from_webapp=1&sender_device=pc\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "AL-MEHRAN Bakers - AL-MEHRAN MEGA MART",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://almehrangroup.com/al-mehran-bakers/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "AL-MEHRAN Bakers - AL-MEHRAN MEGA MART",
+      "og_url": "https://almehrangroup.com/al-mehran-bakers/",
+      "og_site_name": "AL-MEHRAN MEGA MART",
+      "article_publisher": "https://www.facebook.com/ammmd2017",
+      "article_modified_time": "2026-08-16T09:48:21+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://almehrangroup.com/al-mehran-bakers/",
+            "url": "https://almehrangroup.com/al-mehran-bakers/",
+            "name": "AL-MEHRAN Bakers - AL-MEHRAN MEGA MART",
+            "isPartOf": {
+              "@id": "https://almehrangroup.com/#website"
+            },
+            "datePublished": "2026-08-16T09:48:20+00:00",
+            "dateModified": "2026-08-16T09:48:21+00:00",
+            "breadcrumb": {
+              "@id": "https://almehrangroup.com/al-mehran-bakers/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://almehrangroup.com/al-mehran-bakers/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://almehrangroup.com/al-mehran-bakers/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://almehrangroup.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "AL-MEHRAN Bakers"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://almehrangroup.com/#website",
+            "url": "https://almehrangroup.com/",
+            "name": "AL-MEHRAN MEGA MART",
+            "description": "Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;",
+            "publisher": {
+              "@id": "https://almehrangroup.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://almehrangroup.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://almehrangroup.com/#organization",
+            "name": "AL-MEHRAN-Group",
+            "url": "https://almehrangroup.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://almehrangroup.com/#/schema/logo/image/",
+              "url": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "contentUrl": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "width": 2034,
+              "height": 773,
+              "caption": "AL-MEHRAN-Group"
+            },
+            "image": {
+              "@id": "https://almehrangroup.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/ammmd2017",
+              "https://www.tiktok.com/@almehrangroup?is_from_webapp=1&sender_device=pc"
+            ]
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/23",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/comments?post=23"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/23/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 24,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/23/revisions/24"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/media?parent=23"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "date": "2026-08-16T14:47:57",
+    "date_gmt": "2026-08-16T09:47:57",
+    "guid": {
+      "rendered": "https://almehrangroup.com/?page_id=21"
+    },
+    "modified": "2026-08-16T14:47:57",
+    "modified_gmt": "2026-08-16T09:47:57",
+    "slug": "al-mehran-mega-mart",
+    "status": "publish",
+    "type": "page",
+    "link": "https://almehrangroup.com/al-mehran-mega-mart/",
+    "title": {
+      "rendered": "AL-MEHRAN Mega Mart"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-21",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>AL-MEHRAN Mega Mart - AL-MEHRAN MEGA MART</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://almehrangroup.com/al-mehran-mega-mart/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"AL-MEHRAN Mega Mart - AL-MEHRAN MEGA MART\" />\n<meta property=\"og:url\" content=\"https://almehrangroup.com/al-mehran-mega-mart/\" />\n<meta property=\"og:site_name\" content=\"AL-MEHRAN MEGA MART\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/ammmd2017\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/almehrangroup.com\\/al-mehran-mega-mart\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/al-mehran-mega-mart\\/\",\"name\":\"AL-MEHRAN Mega Mart - AL-MEHRAN MEGA MART\",\"isPartOf\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\"},\"datePublished\":\"2026-08-16T09:47:57+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/al-mehran-mega-mart\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/almehrangroup.com\\/al-mehran-mega-mart\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/almehrangroup.com\\/al-mehran-mega-mart\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/almehrangroup.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"AL-MEHRAN Mega Mart\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"name\":\"AL-MEHRAN MEGA MART\",\"description\":\"Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;\",\"publisher\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/almehrangroup.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\",\"name\":\"AL-MEHRAN-Group\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"contentUrl\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"width\":2034,\"height\":773,\"caption\":\"AL-MEHRAN-Group\"},\"image\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/ammmd2017\",\"https:\\/\\/www.tiktok.com\\/@almehrangroup?is_from_webapp=1&sender_device=pc\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "AL-MEHRAN Mega Mart - AL-MEHRAN MEGA MART",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://almehrangroup.com/al-mehran-mega-mart/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "AL-MEHRAN Mega Mart - AL-MEHRAN MEGA MART",
+      "og_url": "https://almehrangroup.com/al-mehran-mega-mart/",
+      "og_site_name": "AL-MEHRAN MEGA MART",
+      "article_publisher": "https://www.facebook.com/ammmd2017",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://almehrangroup.com/al-mehran-mega-mart/",
+            "url": "https://almehrangroup.com/al-mehran-mega-mart/",
+            "name": "AL-MEHRAN Mega Mart - AL-MEHRAN MEGA MART",
+            "isPartOf": {
+              "@id": "https://almehrangroup.com/#website"
+            },
+            "datePublished": "2026-08-16T09:47:57+00:00",
+            "breadcrumb": {
+              "@id": "https://almehrangroup.com/al-mehran-mega-mart/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://almehrangroup.com/al-mehran-mega-mart/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://almehrangroup.com/al-mehran-mega-mart/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://almehrangroup.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "AL-MEHRAN Mega Mart"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://almehrangroup.com/#website",
+            "url": "https://almehrangroup.com/",
+            "name": "AL-MEHRAN MEGA MART",
+            "description": "Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;",
+            "publisher": {
+              "@id": "https://almehrangroup.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://almehrangroup.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://almehrangroup.com/#organization",
+            "name": "AL-MEHRAN-Group",
+            "url": "https://almehrangroup.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://almehrangroup.com/#/schema/logo/image/",
+              "url": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "contentUrl": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "width": 2034,
+              "height": 773,
+              "caption": "AL-MEHRAN-Group"
+            },
+            "image": {
+              "@id": "https://almehrangroup.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/ammmd2017",
+              "https://www.tiktok.com/@almehrangroup?is_from_webapp=1&sender_device=pc"
+            ]
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/21",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/comments?post=21"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/21/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 22,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/21/revisions/22"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/media?parent=21"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "date": "2026-08-15T10:13:15",
+    "date_gmt": "2026-08-15T10:13:15",
+    "guid": {
+      "rendered": "https://almehrangroup.com/?page_id=12"
+    },
+    "modified": "2026-08-16T14:41:55",
+    "modified_gmt": "2026-08-16T09:41:55",
+    "slug": "home",
+    "status": "publish",
+    "type": "page",
+    "link": "https://almehrangroup.com/",
+    "title": {
+      "rendered": "Home"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-12",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Home - AL-MEHRAN MEGA MART</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://almehrangroup.com/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Home - AL-MEHRAN MEGA MART\" />\n<meta property=\"og:url\" content=\"https://almehrangroup.com/\" />\n<meta property=\"og:site_name\" content=\"AL-MEHRAN MEGA MART\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/ammmd2017\" />\n<meta property=\"article:modified_time\" content=\"2026-08-16T09:41:55+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/almehrangroup.com\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"name\":\"Home - AL-MEHRAN MEGA MART\",\"isPartOf\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\"},\"datePublished\":\"2026-08-15T10:13:15+00:00\",\"dateModified\":\"2026-08-16T09:41:55+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/almehrangroup.com\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/almehrangroup.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Home\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"name\":\"AL-MEHRAN MEGA MART\",\"description\":\"Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;\",\"publisher\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/almehrangroup.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\",\"name\":\"AL-MEHRAN-Group\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"contentUrl\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"width\":2034,\"height\":773,\"caption\":\"AL-MEHRAN-Group\"},\"image\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/ammmd2017\",\"https:\\/\\/www.tiktok.com\\/@almehrangroup?is_from_webapp=1&sender_device=pc\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Home - AL-MEHRAN MEGA MART",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://almehrangroup.com/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Home - AL-MEHRAN MEGA MART",
+      "og_url": "https://almehrangroup.com/",
+      "og_site_name": "AL-MEHRAN MEGA MART",
+      "article_publisher": "https://www.facebook.com/ammmd2017",
+      "article_modified_time": "2026-08-16T09:41:55+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://almehrangroup.com/",
+            "url": "https://almehrangroup.com/",
+            "name": "Home - AL-MEHRAN MEGA MART",
+            "isPartOf": {
+              "@id": "https://almehrangroup.com/#website"
+            },
+            "datePublished": "2026-08-15T10:13:15+00:00",
+            "dateModified": "2026-08-16T09:41:55+00:00",
+            "breadcrumb": {
+              "@id": "https://almehrangroup.com/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://almehrangroup.com/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://almehrangroup.com/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://almehrangroup.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Home"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://almehrangroup.com/#website",
+            "url": "https://almehrangroup.com/",
+            "name": "AL-MEHRAN MEGA MART",
+            "description": "Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;",
+            "publisher": {
+              "@id": "https://almehrangroup.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://almehrangroup.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://almehrangroup.com/#organization",
+            "name": "AL-MEHRAN-Group",
+            "url": "https://almehrangroup.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://almehrangroup.com/#/schema/logo/image/",
+              "url": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "contentUrl": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "width": 2034,
+              "height": 773,
+              "caption": "AL-MEHRAN-Group"
+            },
+            "image": {
+              "@id": "https://almehrangroup.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/ammmd2017",
+              "https://www.tiktok.com/@almehrangroup?is_from_webapp=1&sender_device=pc"
+            ]
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/12",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/comments?post=12"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/12/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 14,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/12/revisions/14"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/media?parent=12"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "date": "2026-08-15T09:52:20",
+    "date_gmt": "2026-08-15T09:52:20",
+    "guid": {
+      "rendered": "https://almehrangroup.com/my-account/"
+    },
+    "modified": "2026-08-18T19:23:42",
+    "modified_gmt": "2026-08-18T14:23:42",
+    "slug": "my-account",
+    "status": "publish",
+    "type": "page",
+    "link": "https://almehrangroup.com/my-account/",
+    "title": {
+      "rendered": "My account"
+    },
+    "content": {
+      "rendered": "<div class=\"woocommerce\"></div>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "page-my-account.php",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-9",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>My account - AL-MEHRAN MEGA MART</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://almehrangroup.com/my-account/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"My account - AL-MEHRAN MEGA MART\" />\n<meta property=\"og:url\" content=\"https://almehrangroup.com/my-account/\" />\n<meta property=\"og:site_name\" content=\"AL-MEHRAN MEGA MART\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/ammmd2017\" />\n<meta property=\"article:modified_time\" content=\"2026-08-18T14:23:42+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/almehrangroup.com\\/my-account\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/my-account\\/\",\"name\":\"My account - AL-MEHRAN MEGA MART\",\"isPartOf\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\"},\"datePublished\":\"2026-08-15T09:52:20+00:00\",\"dateModified\":\"2026-08-18T14:23:42+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/my-account\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/almehrangroup.com\\/my-account\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/almehrangroup.com\\/my-account\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/almehrangroup.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"My account\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"name\":\"AL-MEHRAN MEGA MART\",\"description\":\"Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;\",\"publisher\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/almehrangroup.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\",\"name\":\"AL-MEHRAN-Group\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"contentUrl\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"width\":2034,\"height\":773,\"caption\":\"AL-MEHRAN-Group\"},\"image\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/ammmd2017\",\"https:\\/\\/www.tiktok.com\\/@almehrangroup?is_from_webapp=1&sender_device=pc\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "My account - AL-MEHRAN MEGA MART",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://almehrangroup.com/my-account/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "My account - AL-MEHRAN MEGA MART",
+      "og_url": "https://almehrangroup.com/my-account/",
+      "og_site_name": "AL-MEHRAN MEGA MART",
+      "article_publisher": "https://www.facebook.com/ammmd2017",
+      "article_modified_time": "2026-08-18T14:23:42+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://almehrangroup.com/my-account/",
+            "url": "https://almehrangroup.com/my-account/",
+            "name": "My account - AL-MEHRAN MEGA MART",
+            "isPartOf": {
+              "@id": "https://almehrangroup.com/#website"
+            },
+            "datePublished": "2026-08-15T09:52:20+00:00",
+            "dateModified": "2026-08-18T14:23:42+00:00",
+            "breadcrumb": {
+              "@id": "https://almehrangroup.com/my-account/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://almehrangroup.com/my-account/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://almehrangroup.com/my-account/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://almehrangroup.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "My account"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://almehrangroup.com/#website",
+            "url": "https://almehrangroup.com/",
+            "name": "AL-MEHRAN MEGA MART",
+            "description": "Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;",
+            "publisher": {
+              "@id": "https://almehrangroup.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://almehrangroup.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://almehrangroup.com/#organization",
+            "name": "AL-MEHRAN-Group",
+            "url": "https://almehrangroup.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://almehrangroup.com/#/schema/logo/image/",
+              "url": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "contentUrl": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "width": 2034,
+              "height": 773,
+              "caption": "AL-MEHRAN-Group"
+            },
+            "image": {
+              "@id": "https://almehrangroup.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/ammmd2017",
+              "https://www.tiktok.com/@almehrangroup?is_from_webapp=1&sender_device=pc"
+            ]
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/9",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/comments?post=9"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/9/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 56,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/9/revisions/56"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/media?parent=9"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "date": "2026-08-15T09:52:20",
+    "date_gmt": "2026-08-15T09:52:20",
+    "guid": {
+      "rendered": "https://almehrangroup.com/checkout/"
+    },
+    "modified": "2026-08-17T22:47:09",
+    "modified_gmt": "2026-08-17T17:47:09",
+    "slug": "checkout",
+    "status": "publish",
+    "type": "page",
+    "link": "https://almehrangroup.com/checkout/",
+    "title": {
+      "rendered": "Checkout"
+    },
+    "content": {
+      "rendered": "<div class=\"woocommerce\"></div>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-8",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Checkout - AL-MEHRAN MEGA MART</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://almehrangroup.com/checkout/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Checkout - AL-MEHRAN MEGA MART\" />\n<meta property=\"og:url\" content=\"https://almehrangroup.com/checkout/\" />\n<meta property=\"og:site_name\" content=\"AL-MEHRAN MEGA MART\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/ammmd2017\" />\n<meta property=\"article:modified_time\" content=\"2026-08-17T17:47:09+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/almehrangroup.com\\/checkout\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/checkout\\/\",\"name\":\"Checkout - AL-MEHRAN MEGA MART\",\"isPartOf\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\"},\"datePublished\":\"2026-08-15T09:52:20+00:00\",\"dateModified\":\"2026-08-17T17:47:09+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/checkout\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/almehrangroup.com\\/checkout\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/almehrangroup.com\\/checkout\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/almehrangroup.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Checkout\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"name\":\"AL-MEHRAN MEGA MART\",\"description\":\"Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;\",\"publisher\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/almehrangroup.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\",\"name\":\"AL-MEHRAN-Group\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"contentUrl\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"width\":2034,\"height\":773,\"caption\":\"AL-MEHRAN-Group\"},\"image\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/ammmd2017\",\"https:\\/\\/www.tiktok.com\\/@almehrangroup?is_from_webapp=1&sender_device=pc\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Checkout - AL-MEHRAN MEGA MART",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://almehrangroup.com/checkout/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Checkout - AL-MEHRAN MEGA MART",
+      "og_url": "https://almehrangroup.com/checkout/",
+      "og_site_name": "AL-MEHRAN MEGA MART",
+      "article_publisher": "https://www.facebook.com/ammmd2017",
+      "article_modified_time": "2026-08-17T17:47:09+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://almehrangroup.com/checkout/",
+            "url": "https://almehrangroup.com/checkout/",
+            "name": "Checkout - AL-MEHRAN MEGA MART",
+            "isPartOf": {
+              "@id": "https://almehrangroup.com/#website"
+            },
+            "datePublished": "2026-08-15T09:52:20+00:00",
+            "dateModified": "2026-08-17T17:47:09+00:00",
+            "breadcrumb": {
+              "@id": "https://almehrangroup.com/checkout/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://almehrangroup.com/checkout/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://almehrangroup.com/checkout/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://almehrangroup.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Checkout"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://almehrangroup.com/#website",
+            "url": "https://almehrangroup.com/",
+            "name": "AL-MEHRAN MEGA MART",
+            "description": "Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;",
+            "publisher": {
+              "@id": "https://almehrangroup.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://almehrangroup.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://almehrangroup.com/#organization",
+            "name": "AL-MEHRAN-Group",
+            "url": "https://almehrangroup.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://almehrangroup.com/#/schema/logo/image/",
+              "url": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "contentUrl": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "width": 2034,
+              "height": 773,
+              "caption": "AL-MEHRAN-Group"
+            },
+            "image": {
+              "@id": "https://almehrangroup.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/ammmd2017",
+              "https://www.tiktok.com/@almehrangroup?is_from_webapp=1&sender_device=pc"
+            ]
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/8",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/comments?post=8"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/8/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 41,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/8/revisions/41"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/media?parent=8"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "date": "2026-08-15T09:52:20",
+    "date_gmt": "2026-08-15T09:52:20",
+    "guid": {
+      "rendered": "https://almehrangroup.com/cart/"
+    },
+    "modified": "2026-08-17T12:04:17",
+    "modified_gmt": "2026-08-17T07:04:17",
+    "slug": "cart",
+    "status": "publish",
+    "type": "page",
+    "link": "https://almehrangroup.com/cart/",
+    "title": {
+      "rendered": "Cart"
+    },
+    "content": {
+      "rendered": "\n<div data-block-name=\"woocommerce/cart\" class=\"wp-block-woocommerce-cart alignwide is-loading\">\n<div data-block-name=\"woocommerce/filled-cart-block\" class=\"wp-block-woocommerce-filled-cart-block\">\n<div data-block-name=\"woocommerce/cart-items-block\" class=\"wp-block-woocommerce-cart-items-block\">\n<div data-block-name=\"woocommerce/cart-line-items-block\" class=\"wp-block-woocommerce-cart-line-items-block\"></div>\n\n\n\n<div data-block-name=\"woocommerce/product-collection\" data-collection=\"woocommerce/product-collection/cross-sells\" data-dimensions=\"{&quot;widthType&quot;:&quot;fill&quot;}\" data-display-layout=\"{&quot;type&quot;:&quot;flex&quot;,&quot;columns&quot;:3,&quot;shrinkColumns&quot;:true}\" data-hide-controls=\"[&quot;filterable&quot;]\" data-query-context-includes=\"[&quot;collection&quot;]\" data-query-id=\"0\" data-query=\"{&quot;perPage&quot;:3,&quot;pages&quot;:1,&quot;offset&quot;:0,&quot;postType&quot;:&quot;product&quot;,&quot;order&quot;:&quot;asc&quot;,&quot;orderBy&quot;:&quot;title&quot;,&quot;search&quot;:&quot;&quot;,&quot;exclude&quot;:[],&quot;inherit&quot;:false,&quot;taxQuery&quot;:[],&quot;isProductCollectionBlock&quot;:true,&quot;featured&quot;:false,&quot;woocommerceOnSale&quot;:false,&quot;woocommerceStockStatus&quot;:[&quot;instock&quot;,&quot;outofstock&quot;,&quot;onbackorder&quot;],&quot;woocommerceAttributes&quot;:[],&quot;woocommerceHandPickedProducts&quot;:[],&quot;filterable&quot;:false,&quot;relatedBy&quot;:{&quot;categories&quot;:true,&quot;tags&quot;:true}}\" data-tag-name=\"div\" class=\"wp-block-woocommerce-product-collection is-layout-flow wp-block-woocommerce-product-collection-is-layout-flow\">\n<h2 class=\"wp-block-heading has-text-align-left\" style=\"margin-bottom:1rem\">You may be interested in…</h2>\n\n\n</div>\n</div>\n\n\n\n<div data-block-name=\"woocommerce/cart-totals-block\" class=\"wp-block-woocommerce-cart-totals-block\">\n<div data-block-name=\"woocommerce/cart-order-summary-block\" class=\"wp-block-woocommerce-cart-order-summary-block\">\n<div data-block-name=\"woocommerce/cart-order-summary-heading-block\" class=\"wp-block-woocommerce-cart-order-summary-heading-block\"></div>\n\n\n\n<div data-block-name=\"woocommerce/cart-order-summary-coupon-form-block\" class=\"wp-block-woocommerce-cart-order-summary-coupon-form-block\"></div>\n\n\n\n<div data-block-name=\"woocommerce/cart-order-summary-totals-block\" class=\"wp-block-woocommerce-cart-order-summary-totals-block\">\n<div data-block-name=\"woocommerce/cart-order-summary-subtotal-block\" class=\"wp-block-woocommerce-cart-order-summary-subtotal-block\"></div>\n\n\n\n<div data-block-name=\"woocommerce/cart-order-summary-fee-block\" class=\"wp-block-woocommerce-cart-order-summary-fee-block\"></div>\n\n\n\n<div data-block-name=\"woocommerce/cart-order-summary-discount-block\" class=\"wp-block-woocommerce-cart-order-summary-discount-block\"></div>\n\n\n\n<div data-block-name=\"woocommerce/cart-order-summary-shipping-block\" class=\"wp-block-woocommerce-cart-order-summary-shipping-block\"></div>\n\n\n\n<div data-block-name=\"woocommerce/cart-order-summary-taxes-block\" class=\"wp-block-woocommerce-cart-order-summary-taxes-block\"></div>\n</div>\n</div>\n\n\n\n<div data-block-name=\"woocommerce/cart-express-payment-block\" class=\"wp-block-woocommerce-cart-express-payment-block\"></div>\n\n\n\n<div data-block-name=\"woocommerce/proceed-to-checkout-block\" class=\"wp-block-woocommerce-proceed-to-checkout-block\"></div>\n\n\n\n<div data-block-name=\"woocommerce/cart-accepted-payment-methods-block\" class=\"wp-block-woocommerce-cart-accepted-payment-methods-block\"></div>\n</div>\n</div>\n\n\n\n<div data-block-name=\"woocommerce/empty-cart-block\" class=\"wp-block-woocommerce-empty-cart-block\">\n<h2 class=\"wp-block-heading has-text-align-center with-empty-cart-icon wc-block-cart__empty-cart__title\">Your cart is currently empty!</h2>\n\n\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity is-style-dots\"/>\n\n\n\n<h2 class=\"wp-block-heading has-text-align-center\">New in store</h2>\n\n\n<div data-block-name=\"woocommerce/product-new\" data-columns=\"4\" data-rows=\"1\" class=\"wc-block-grid wp-block-product-new wp-block-woocommerce-product-new wc-block-product-new has-4-columns\"><ul class=\"wc-block-grid__products\"><li class=\"wc-block-grid__product\">\n\t\t\t\t<a href=\"https://almehrangroup.com/product/deli-glassware-green-apple-w128-golden/\" class=\"wc-block-grid__product-link\">\n\t\t\t\t\t<div class=\"wc-block-grid__product-onsale\">\n\t\t\t<span aria-hidden=\"true\">Sale</span>\n\t\t\t<span class=\"screen-reader-text\">Product on sale</span>\n\t\t</div>\n\t\t\t\t\t<div class=\"wc-block-grid__product-image\"><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T113342.517-300x300.jpeg\" class=\"attachment-woocommerce_thumbnail size-woocommerce_thumbnail\" alt=\"DELI GLASSWARE GREEN APPLE W128 GOLDEN\" srcset=\"https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T113342.517-300x300.jpeg 300w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T113342.517-150x150.jpeg 150w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T113342.517-100x100.jpeg 100w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T113342.517.jpeg 554w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></div>\n\t\t\t\t\t<div class=\"wc-block-grid__product-title\">DELI GLASSWARE GREEN APPLE W128 GOLDEN</div>\n\t\t\t\t</a>\n\t\t\t\t<div class=\"wc-block-grid__product-price price\"><del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8360;</span>2,550</span></del> <span class=\"screen-reader-text\">Original price was: &#8360;2,550.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8360;</span>2,450</span></ins><span class=\"screen-reader-text\">Current price is: &#8360;2,450.</span></div>\n\t\t\t\t\n\t\t\t\t<div class=\"wp-block-button wc-block-grid__product-add-to-cart\"><a href=\"/wp-json/wp/v2/pages?per_page=100&#038;page=1&#038;add-to-cart=2745\" aria-label=\"Add to cart: &ldquo;DELI GLASSWARE GREEN APPLE W128 GOLDEN&rdquo;\" data-quantity=\"1\" data-product_id=\"2745\" data-product_sku=\"\" data-price=\"2450\" rel=\"nofollow\" class=\"wp-block-button__link  add_to_cart_button ajax_add_to_cart\">Add to cart</a></div>\n\t\t\t</li><li class=\"wc-block-grid__product\">\n\t\t\t\t<a href=\"https://almehrangroup.com/product/deli-glassware-gren-apple-w127-sada/\" class=\"wc-block-grid__product-link\">\n\t\t\t\t\t<div class=\"wc-block-grid__product-onsale\">\n\t\t\t<span aria-hidden=\"true\">Sale</span>\n\t\t\t<span class=\"screen-reader-text\">Product on sale</span>\n\t\t</div>\n\t\t\t\t\t<div class=\"wc-block-grid__product-image\"><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T113052.611-300x300.jpeg\" class=\"attachment-woocommerce_thumbnail size-woocommerce_thumbnail\" alt=\"DELI GLASSWARE GREN APPLE W127 SADA\" srcset=\"https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T113052.611-300x300.jpeg 300w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T113052.611-150x150.jpeg 150w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T113052.611-100x100.jpeg 100w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T113052.611.jpeg 447w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></div>\n\t\t\t\t\t<div class=\"wc-block-grid__product-title\">DELI GLASSWARE GREN APPLE W127 SADA</div>\n\t\t\t\t</a>\n\t\t\t\t<div class=\"wc-block-grid__product-price price\"><del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8360;</span>2,200</span></del> <span class=\"screen-reader-text\">Original price was: &#8360;2,200.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8360;</span>2,000</span></ins><span class=\"screen-reader-text\">Current price is: &#8360;2,000.</span></div>\n\t\t\t\t\n\t\t\t\t<div class=\"wp-block-button wc-block-grid__product-add-to-cart\"><a href=\"/wp-json/wp/v2/pages?per_page=100&#038;page=1&#038;add-to-cart=2740\" aria-label=\"Add to cart: &ldquo;DELI GLASSWARE GREN APPLE W127 SADA&rdquo;\" data-quantity=\"1\" data-product_id=\"2740\" data-product_sku=\"\" data-price=\"2000\" rel=\"nofollow\" class=\"wp-block-button__link  add_to_cart_button ajax_add_to_cart\">Add to cart</a></div>\n\t\t\t</li><li class=\"wc-block-grid__product\">\n\t\t\t\t<a href=\"https://almehrangroup.com/product/deli-glassware-dish-set-3pcs-eb20/\" class=\"wc-block-grid__product-link\">\n\t\t\t\t\t<div class=\"wc-block-grid__product-onsale\">\n\t\t\t<span aria-hidden=\"true\">Sale</span>\n\t\t\t<span class=\"screen-reader-text\">Product on sale</span>\n\t\t</div>\n\t\t\t\t\t<div class=\"wc-block-grid__product-image\"><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T112743.867-300x300.jpeg\" class=\"attachment-woocommerce_thumbnail size-woocommerce_thumbnail\" alt=\"DELI GLASSWARE DISH SET 3PCS EB20\" srcset=\"https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T112743.867-300x300.jpeg 300w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T112743.867-150x150.jpeg 150w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T112743.867-100x100.jpeg 100w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T112743.867.jpeg 554w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></div>\n\t\t\t\t\t<div class=\"wc-block-grid__product-title\">DELI GLASSWARE DISH SET 3PCS EB20</div>\n\t\t\t\t</a>\n\t\t\t\t<div class=\"wc-block-grid__product-price price\"><del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8360;</span>2,550</span></del> <span class=\"screen-reader-text\">Original price was: &#8360;2,550.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8360;</span>2,450</span></ins><span class=\"screen-reader-text\">Current price is: &#8360;2,450.</span></div>\n\t\t\t\t\n\t\t\t\t<div class=\"wp-block-button wc-block-grid__product-add-to-cart\"><a href=\"/wp-json/wp/v2/pages?per_page=100&#038;page=1&#038;add-to-cart=2735\" aria-label=\"Add to cart: &ldquo;DELI GLASSWARE DISH SET 3PCS EB20&rdquo;\" data-quantity=\"1\" data-product_id=\"2735\" data-product_sku=\"\" data-price=\"2450\" rel=\"nofollow\" class=\"wp-block-button__link  add_to_cart_button ajax_add_to_cart\">Add to cart</a></div>\n\t\t\t</li><li class=\"wc-block-grid__product\">\n\t\t\t\t<a href=\"https://almehrangroup.com/product/delisoga-bowel-set-print-3pcs-eb100-lchs/\" class=\"wc-block-grid__product-link\">\n\t\t\t\t\t<div class=\"wc-block-grid__product-onsale\">\n\t\t\t<span aria-hidden=\"true\">Sale</span>\n\t\t\t<span class=\"screen-reader-text\">Product on sale</span>\n\t\t</div>\n\t\t\t\t\t<div class=\"wc-block-grid__product-image\"><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"300\" src=\"https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T112310.844-300x300.jpeg\" class=\"attachment-woocommerce_thumbnail size-woocommerce_thumbnail\" alt=\"DELISOGA BOWEL SET PRINT 3PCS EB100/LCHS\" srcset=\"https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T112310.844-300x300.jpeg 300w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T112310.844-150x150.jpeg 150w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T112310.844-100x100.jpeg 100w, https://almehrangroup.com/wp-content/uploads/2026/10/images-2026-10-17T112310.844.jpeg 554w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></div>\n\t\t\t\t\t<div class=\"wc-block-grid__product-title\">DELISOGA BOWEL SET PRINT 3PCS EB100/LCHS</div>\n\t\t\t\t</a>\n\t\t\t\t<div class=\"wc-block-grid__product-price price\"><del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8360;</span>2,600</span></del> <span class=\"screen-reader-text\">Original price was: &#8360;2,600.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\"><span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#8360;</span>2,500</span></ins><span class=\"screen-reader-text\">Current price is: &#8360;2,500.</span></div>\n\t\t\t\t\n\t\t\t\t<div class=\"wp-block-button wc-block-grid__product-add-to-cart\"><a href=\"/wp-json/wp/v2/pages?per_page=100&#038;page=1&#038;add-to-cart=2730\" aria-label=\"Add to cart: &ldquo;DELISOGA BOWEL SET PRINT 3PCS EB100/LCHS&rdquo;\" data-quantity=\"1\" data-product_id=\"2730\" data-product_sku=\"\" data-price=\"2500\" rel=\"nofollow\" class=\"wp-block-button__link  add_to_cart_button ajax_add_to_cart\">Add to cart</a></div>\n\t\t\t</li></ul></div></div>\n</div>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-7",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Cart - AL-MEHRAN MEGA MART</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://almehrangroup.com/cart/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Cart - AL-MEHRAN MEGA MART\" />\n<meta property=\"og:url\" content=\"https://almehrangroup.com/cart/\" />\n<meta property=\"og:site_name\" content=\"AL-MEHRAN MEGA MART\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/ammmd2017\" />\n<meta property=\"article:modified_time\" content=\"2026-08-17T07:04:17+00:00\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/almehrangroup.com\\/cart\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/cart\\/\",\"name\":\"Cart - AL-MEHRAN MEGA MART\",\"isPartOf\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\"},\"datePublished\":\"2026-08-15T09:52:20+00:00\",\"dateModified\":\"2026-08-17T07:04:17+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/cart\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/almehrangroup.com\\/cart\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/almehrangroup.com\\/cart\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/almehrangroup.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Cart\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"name\":\"AL-MEHRAN MEGA MART\",\"description\":\"Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;\",\"publisher\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/almehrangroup.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\",\"name\":\"AL-MEHRAN-Group\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"contentUrl\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"width\":2034,\"height\":773,\"caption\":\"AL-MEHRAN-Group\"},\"image\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/ammmd2017\",\"https:\\/\\/www.tiktok.com\\/@almehrangroup?is_from_webapp=1&sender_device=pc\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Cart - AL-MEHRAN MEGA MART",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://almehrangroup.com/cart/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Cart - AL-MEHRAN MEGA MART",
+      "og_url": "https://almehrangroup.com/cart/",
+      "og_site_name": "AL-MEHRAN MEGA MART",
+      "article_publisher": "https://www.facebook.com/ammmd2017",
+      "article_modified_time": "2026-08-17T07:04:17+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://almehrangroup.com/cart/",
+            "url": "https://almehrangroup.com/cart/",
+            "name": "Cart - AL-MEHRAN MEGA MART",
+            "isPartOf": {
+              "@id": "https://almehrangroup.com/#website"
+            },
+            "datePublished": "2026-08-15T09:52:20+00:00",
+            "dateModified": "2026-08-17T07:04:17+00:00",
+            "breadcrumb": {
+              "@id": "https://almehrangroup.com/cart/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://almehrangroup.com/cart/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://almehrangroup.com/cart/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://almehrangroup.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Cart"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://almehrangroup.com/#website",
+            "url": "https://almehrangroup.com/",
+            "name": "AL-MEHRAN MEGA MART",
+            "description": "Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;",
+            "publisher": {
+              "@id": "https://almehrangroup.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://almehrangroup.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://almehrangroup.com/#organization",
+            "name": "AL-MEHRAN-Group",
+            "url": "https://almehrangroup.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://almehrangroup.com/#/schema/logo/image/",
+              "url": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "contentUrl": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "width": 2034,
+              "height": 773,
+              "caption": "AL-MEHRAN-Group"
+            },
+            "image": {
+              "@id": "https://almehrangroup.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/ammmd2017",
+              "https://www.tiktok.com/@almehrangroup?is_from_webapp=1&sender_device=pc"
+            ]
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/7",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/comments?post=7"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/7/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 29,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/7/revisions/29"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/media?parent=7"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "date": "2026-08-15T09:52:20",
+    "date_gmt": "2026-08-15T09:52:20",
+    "guid": {
+      "rendered": "https://almehrangroup.com/shop/"
+    },
+    "modified": "2026-08-15T09:52:20",
+    "modified_gmt": "2026-08-15T09:52:20",
+    "slug": "shop",
+    "status": "publish",
+    "type": "page",
+    "link": "https://almehrangroup.com/shop/",
+    "title": {
+      "rendered": "Shop"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-6",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Shop - AL-MEHRAN MEGA MART</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://almehrangroup.com/shop/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Shop - AL-MEHRAN MEGA MART\" />\n<meta property=\"og:url\" content=\"https://almehrangroup.com/shop/\" />\n<meta property=\"og:site_name\" content=\"AL-MEHRAN MEGA MART\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/ammmd2017\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/almehrangroup.com\\/shop\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/shop\\/\",\"name\":\"Shop - AL-MEHRAN MEGA MART\",\"isPartOf\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\"},\"datePublished\":\"2026-08-15T09:52:20+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/shop\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/almehrangroup.com\\/shop\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/almehrangroup.com\\/shop\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/almehrangroup.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Shop\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#website\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"name\":\"AL-MEHRAN MEGA MART\",\"description\":\"Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;\",\"publisher\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/almehrangroup.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#organization\",\"name\":\"AL-MEHRAN-Group\",\"url\":\"https:\\/\\/almehrangroup.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"contentUrl\":\"https:\\/\\/almehrangroup.com\\/wp-content\\/uploads\\/2026\\/08\\/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png\",\"width\":2034,\"height\":773,\"caption\":\"AL-MEHRAN-Group\"},\"image\":{\"@id\":\"https:\\/\\/almehrangroup.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/ammmd2017\",\"https:\\/\\/www.tiktok.com\\/@almehrangroup?is_from_webapp=1&sender_device=pc\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+    "yoast_head_json": {
+      "title": "Shop - AL-MEHRAN MEGA MART",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://almehrangroup.com/shop/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Shop - AL-MEHRAN MEGA MART",
+      "og_url": "https://almehrangroup.com/shop/",
+      "og_site_name": "AL-MEHRAN MEGA MART",
+      "article_publisher": "https://www.facebook.com/ammmd2017",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://almehrangroup.com/shop/",
+            "url": "https://almehrangroup.com/shop/",
+            "name": "Shop - AL-MEHRAN MEGA MART",
+            "isPartOf": {
+              "@id": "https://almehrangroup.com/#website"
+            },
+            "datePublished": "2026-08-15T09:52:20+00:00",
+            "breadcrumb": {
+              "@id": "https://almehrangroup.com/shop/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://almehrangroup.com/shop/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://almehrangroup.com/shop/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://almehrangroup.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Shop"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://almehrangroup.com/#website",
+            "url": "https://almehrangroup.com/",
+            "name": "AL-MEHRAN MEGA MART",
+            "description": "Al-Mehran Group — &quot;Everything You Need. Right Around The Corner.&quot;",
+            "publisher": {
+              "@id": "https://almehrangroup.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://almehrangroup.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://almehrangroup.com/#organization",
+            "name": "AL-MEHRAN-Group",
+            "url": "https://almehrangroup.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://almehrangroup.com/#/schema/logo/image/",
+              "url": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "contentUrl": "https://almehrangroup.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-31-2026-12_48_58-PM.png",
+              "width": 2034,
+              "height": 773,
+              "caption": "AL-MEHRAN-Group"
+            },
+            "image": {
+              "@id": "https://almehrangroup.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/ammmd2017",
+              "https://www.tiktok.com/@almehrangroup?is_from_webapp=1&sender_device=pc"
+            ]
+          }
+        ]
+      }
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/6",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/comments?post=6"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 0,
+          "href": "https://almehrangroup.com/wp-json/wp/v2/pages/6/revisions"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://almehrangroup.com/wp-json/wp/v2/media?parent=6"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

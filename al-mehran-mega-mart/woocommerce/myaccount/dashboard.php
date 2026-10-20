@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - My Account Dashboard View
  * File: woocommerce/myaccount/dashboard.php

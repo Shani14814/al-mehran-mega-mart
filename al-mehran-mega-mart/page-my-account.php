@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Template Name: My Account Page
  * Template Post Type: page

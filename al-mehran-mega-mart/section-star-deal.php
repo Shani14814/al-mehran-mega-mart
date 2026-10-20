@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART — Featured Star Deal Section
  * Automatically pulls the latest Starred (Featured) product on heavy discount

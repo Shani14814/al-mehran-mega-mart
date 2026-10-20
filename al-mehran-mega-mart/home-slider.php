@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - Dedicated Homepage Top Slider
  * File: template-parts/home-slider.php

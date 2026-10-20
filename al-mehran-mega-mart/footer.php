@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART — Production Footer Template
  * Location: Batkhela, Malakand, KPK
@@ -107,7 +107,7 @@ if ( ! defined( 'ABSPATH' ) ) {
                     &copy; <?php echo date( 'Y' ); ?> AL-MEHRAN Group. All Rights Reserved. Servicing Batkhela/Dargai, Malakand, KPK.
                 </div>
                 <div>
-                    Developed with ❤️ by <a href="https://www.facebook.com/zeeshan.marketingg/" target="_blank" rel="noreferrer" class="text-gold-400 hover:underline font-bold">Zeelman Digital Marketing Agency</a>
+                    <a href="https://www.facebook.com/zeeshan.marketingg/" target="_blank" rel="noreferrer" class="text-gold-400 hover:underline font-bold">Developed by Zeeshan Shani | Zeelman Digital Marketing Agency</a>
                 </div>
             </div>
         </div>

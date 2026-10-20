@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - Dedicated Multi-Hub Shipping Rules & Rates Module
  * Hubs: Batkhela & Dargai (Malakand, KPK)

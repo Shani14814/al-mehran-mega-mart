@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - My Account Navigation Menu
  * File: woocommerce/myaccount/navigation.php

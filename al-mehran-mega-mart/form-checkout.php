@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - 1-Page COD Checkout Template with GPS Auto-Location Pickup
  * File: woocommerce/checkout/form-checkout.php

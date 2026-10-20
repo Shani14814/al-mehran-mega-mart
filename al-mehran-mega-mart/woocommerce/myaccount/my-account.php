@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * AL-MEHRAN MEGA MART - My Account Main Wrapper
  * File: woocommerce/myaccount/my-account.php

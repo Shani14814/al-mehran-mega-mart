@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /**
  * Template Name: Contact Us Page
  * Template Post Type: page
