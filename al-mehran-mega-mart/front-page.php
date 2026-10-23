@@ -1127,6 +1127,68 @@ if (!function_exists('amm_render_product_card')) {
     <?php endif; ?>
 </section>
 
+<!-- 11.5 OUR TRUSTED BRANDS CAROUSEL (AFTER AL-MEHRAN RESTAURANT) -->
+<section id="our-brands-section" class="amm-section-wrapper max-w-7xl mx-auto py-2">
+    <div class="amm-section-header-box bg-white">
+        <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center text-sm shadow">
+                <i class="fas fa-certificate"></i>
+            </span>
+            <div>
+                <span class="text-[10px] font-extrabold text-amber-700 uppercase tracking-widest block">100% Original & Authentic</span>
+                <h2 class="text-lg md:text-2xl font-extrabold text-slate-900 font-heading">Our Trusted Brands</h2>
+            </div>
+        </div>
+        <div class="hidden sm:flex items-center gap-2 text-xs font-semibold text-slate-500">
+            <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            Official Partner Brands
+        </div>
+    </div>
+
+    <div class="amm-brands-carousel-wrapper mt-3">
+        <div class="amm-brands-track">
+            <?php
+            $brand_logos = array(
+                array('name' => 'LUX', 'file' => 'brand-1.png'),
+                array('name' => 'Farm Fresh', 'file' => 'brand-2.png'),
+                array('name' => 'Gabriel', 'file' => 'brand-3.png'),
+                array('name' => 'Mitchells', 'file' => 'brand-4.png'),
+                array('name' => 'Olpers', 'file' => 'brand-5.png'),
+                array('name' => 'Tapal Tea', 'file' => 'brand-6.png'),
+                array('name' => 'Everyday', 'file' => 'brand-7.png'),
+                array('name' => 'Surf Excel', 'file' => 'brand-8.png'),
+                array('name' => 'Colgate', 'file' => 'brand-9.png'),
+                array('name' => 'PepsiCo', 'file' => 'brand-10.png'),
+                array('name' => 'K&Ns', 'file' => 'brand-11.png'),
+                array('name' => 'Knorr', 'file' => 'brand-12.png'),
+                array('name' => 'Menu Foods', 'file' => 'brand-13.png'),
+                array('name' => 'Procter & Gamble', 'file' => 'brand-14.png'),
+                array('name' => 'Peek Freans', 'file' => 'brand-15.png'),
+                array('name' => 'Rooh Afza', 'file' => 'brand-16.png'),
+                array('name' => 'Sabroso', 'file' => 'brand-17.png'),
+                array('name' => 'Shan Foods', 'file' => 'brand-18.png'),
+                array('name' => 'Unilever', 'file' => 'brand-19.png'),
+            );
+            $brands_uri = get_template_directory_uri() . '/assets/images/brands/';
+            ?>
+            <div class="amm-brands-group">
+                <?php foreach ($brand_logos as $b) : ?>
+                    <div class="amm-brand-item amm-water-hover" title="<?php echo esc_attr($b['name']); ?>">
+                        <img src="<?php echo esc_url($brands_uri . $b['file']); ?>" alt="<?php echo esc_attr($b['name']); ?>" loading="lazy" width="160" height="80">
+                    </div>
+                <?php endforeach; ?>
+            </div>
+            <div class="amm-brands-group" aria-hidden="true">
+                <?php foreach ($brand_logos as $b) : ?>
+                    <div class="amm-brand-item amm-water-hover" title="<?php echo esc_attr($b['name']); ?>">
+                        <img src="<?php echo esc_url($brands_uri . $b['file']); ?>" alt="<?php echo esc_attr($b['name']); ?>" loading="lazy" width="160" height="80">
+                    </div>
+                <?php endforeach; ?>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- 12. SHOPPING FOR THE WHOLE FAMILY -->
 <section class="amm-section-wrapper amm-section-alt">
     <div class="max-w-7xl mx-auto space-y-6">
