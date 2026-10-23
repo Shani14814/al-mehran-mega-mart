@@ -68,10 +68,30 @@ if ( ! defined( 'ABSPATH' ) ) {
                             </a>
                         </li>
                         <li class="pt-2">
-                            <span class="text-slate-400 block mb-1">Accepted Payment:</span>
-                            <span class="text-emerald-400 font-bold bg-emerald-950/80 px-2.5 py-1 rounded-lg text-[11px] border border-emerald-800/80 inline-block">
-                                <i class="fas fa-money-bill-wave mr-1.5"></i> Cash on Delivery (COD)
-                            </span>
+                            <span class="text-slate-400 block mb-1.5">Accepted Payment Methods:</span>
+                            <div class="flex items-center gap-1.5 flex-wrap">
+                                <span class="text-emerald-400 font-bold bg-emerald-950/80 px-2 py-0.5 rounded-lg text-[10px] border border-emerald-800/80 inline-flex items-center">
+                                    <i class="fas fa-money-bill-wave mr-1"></i> COD
+                                </span>
+                                <div class="bg-white rounded-md px-1.5 py-0.5 inline-flex items-center h-6 border border-slate-700 amm-water-hover" title="Easypaisa">
+                                    <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/easypaisa.png'); ?>" alt="Easypaisa" class="h-3.5 w-auto object-contain" />
+                                </div>
+                                <div class="bg-white rounded-md px-1.5 py-0.5 inline-flex items-center h-6 border border-slate-700 amm-water-hover" title="JazzCash">
+                                    <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/jazzcash.png'); ?>" alt="JazzCash" class="h-3.5 w-auto object-contain" />
+                                </div>
+                                <div class="bg-white rounded-md px-1.5 py-0.5 inline-flex items-center h-6 border border-slate-700 amm-water-hover" title="UPaisa">
+                                    <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/upaisa.png'); ?>" alt="UPaisa" class="h-3.5 w-auto object-contain" />
+                                </div>
+                                <div class="bg-white rounded-md px-1.5 py-0.5 inline-flex items-center h-6 border border-slate-700 amm-water-hover" title="PayPak">
+                                    <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/paypak.png'); ?>" alt="PayPak" class="h-3.5 w-auto object-contain" />
+                                </div>
+                                <div class="bg-white rounded-md px-1.5 py-0.5 inline-flex items-center h-6 border border-slate-700 amm-water-hover" title="Visa">
+                                    <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/visa.png'); ?>" alt="Visa" class="h-3.5 w-auto object-contain" />
+                                </div>
+                                <div class="bg-white rounded-md px-1.5 py-0.5 inline-flex items-center h-6 border border-slate-700 amm-water-hover" title="Bank Transfer">
+                                    <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/bank-transfer.png'); ?>" alt="Bank Transfer" class="h-3.5 w-auto object-contain" />
+                                </div>
+                            </div>
                         </li>
                     </ul>
                 </div>
@@ -232,6 +252,30 @@ if ( ! defined( 'ABSPATH' ) ) {
             ammOpenCartModal();
         });
     }
+
+    // SITE-WIDE WATER RIPPLE CLICK & HOVER INTERACTION
+    document.addEventListener('click', function(e) {
+        var target = e.target.closest('.amm-water-hover, button, .button, a.bg-brand-800, a.bg-emerald-600, .amm-payment-badge, .amm-home-product-card');
+        if (!target) return;
+        
+        var rect = target.getBoundingClientRect();
+        var ripple = document.createElement('span');
+        ripple.className = 'amm-water-ripple-wave';
+        var size = Math.max(rect.width, rect.height);
+        var x = e.clientX - rect.left - size / 2;
+        var y = e.clientY - rect.top - size / 2;
+        
+        ripple.style.width = ripple.style.height = size + 'px';
+        ripple.style.left = x + 'px';
+        ripple.style.top = y + 'px';
+        target.appendChild(ripple);
+        
+        setTimeout(function() {
+            if (ripple && ripple.parentNode) {
+                ripple.parentNode.removeChild(ripple);
+            }
+        }, 650);
+    });
     </script>
 
 <?php wp_footer(); ?>

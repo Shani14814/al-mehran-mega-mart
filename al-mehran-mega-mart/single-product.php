@@ -433,6 +433,38 @@ if (!function_exists('almehran_parse_restaurant_item_line')) {
                 </a>
             </div>
 
+            <!-- GUARANTEED SAFE CHECKOUT / PAYMENT OPTIONS -->
+            <div class="amm-payment-badges-card bg-slate-50/90 rounded-2xl p-3 border border-slate-200/90 shadow-2xs space-y-2">
+                <div class="flex items-center justify-between text-[11px] font-bold text-slate-700 border-b border-slate-200/70 pb-1.5">
+                    <span class="flex items-center gap-1.5 font-heading">
+                        <i class="fas fa-shield-alt text-emerald-600 text-xs"></i> 100% Safe & Secure Checkout
+                    </span>
+                    <span class="text-[10px] text-emerald-700 bg-emerald-100/80 px-2 py-0.5 rounded-md font-semibold">
+                        <i class="fas fa-check-double mr-0.5"></i> Verified
+                    </span>
+                </div>
+                <div class="grid grid-cols-6 gap-1.5 sm:gap-2 items-center">
+                    <div class="amm-payment-badge amm-water-hover bg-white border border-slate-200 rounded-xl p-1.5 flex items-center justify-center shadow-2xs h-8 sm:h-9" title="Easypaisa">
+                        <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/easypaisa.png'); ?>" alt="Easypaisa" class="max-h-full max-w-full object-contain" />
+                    </div>
+                    <div class="amm-payment-badge amm-water-hover bg-white border border-slate-200 rounded-xl p-1.5 flex items-center justify-center shadow-2xs h-8 sm:h-9" title="JazzCash">
+                        <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/jazzcash.png'); ?>" alt="JazzCash" class="max-h-full max-w-full object-contain" />
+                    </div>
+                    <div class="amm-payment-badge amm-water-hover bg-white border border-slate-200 rounded-xl p-1.5 flex items-center justify-center shadow-2xs h-8 sm:h-9" title="UPaisa">
+                        <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/upaisa.png'); ?>" alt="UPaisa" class="max-h-full max-w-full object-contain" />
+                    </div>
+                    <div class="amm-payment-badge amm-water-hover bg-white border border-slate-200 rounded-xl p-1.5 flex items-center justify-center shadow-2xs h-8 sm:h-9" title="PayPak">
+                        <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/paypak.png'); ?>" alt="PayPak" class="max-h-full max-w-full object-contain" />
+                    </div>
+                    <div class="amm-payment-badge amm-water-hover bg-white border border-slate-200 rounded-xl p-1.5 flex items-center justify-center shadow-2xs h-8 sm:h-9" title="Visa">
+                        <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/visa.png'); ?>" alt="Visa" class="max-h-full max-w-full object-contain" />
+                    </div>
+                    <div class="amm-payment-badge amm-water-hover bg-white border border-slate-200 rounded-xl p-1.5 flex items-center justify-center shadow-2xs h-8 sm:h-9" title="Bank Transfer / Account">
+                        <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/images/payments/bank-transfer.png'); ?>" alt="Bank Transfer" class="max-h-full max-w-full object-contain" />
+                    </div>
+                </div>
+            </div>
+
             <!-- 4 TRUST BADGES -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-2 text-center text-xs">
                 <div class="bg-slate-50 p-2.5 rounded-xl border border-slate-200">

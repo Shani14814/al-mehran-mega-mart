@@ -2562,3 +2562,117 @@ ul.woocommerce-order-overview li strong {
 .amm-bakers-product-slide .amm-home-business-label {
     color: #b45309 !important;
 }
+
+/* =========================================================
+   AL-MEHRAN UI/UX: WATER HOVER & LIQUID WAVE EFFECTS
+   (Site-Wide Fluid Interaction Engine)
+========================================================= */
+
+/* 1. Water Hover Core Utility */
+.amm-water-hover {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), 
+                box-shadow 0.3s ease, 
+                border-color 0.3s ease;
+    transform: translateZ(0);
+}
+
+.amm-water-hover::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.6) 0%, rgba(56, 189, 248, 0.25) 30%, rgba(14, 165, 233, 0.1) 50%, transparent 70%);
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.amm-water-hover:hover::before {
+    opacity: 1;
+    transform: scale(1.15) rotate(20deg);
+}
+
+.amm-water-hover:hover {
+    transform: translateY(-2.5px) scale(1.02);
+    box-shadow: 0 10px 22px -4px rgba(14, 165, 233, 0.22), 0 4px 8px -2px rgba(0, 0, 0, 0.05);
+    border-color: #38bdf8 !important;
+}
+
+/* 2. Site-wide Water Wave Shimmer on Buttons & Interactive Elements */
+button[name="add-to-cart"],
+.single_add_to_cart_button,
+#amm-whatsapp-order-btn,
+.add_to_cart_button,
+.ajax_add_to_cart {
+    position: relative;
+    overflow: hidden;
+}
+
+button[name="add-to-cart"]::after,
+.single_add_to_cart_button::after,
+#amm-whatsapp-order-btn::after,
+.add_to_cart_button::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.28) 50%, transparent 100%);
+    transition: left 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+    z-index: 1;
+}
+
+button[name="add-to-cart"]:hover::after,
+.single_add_to_cart_button:hover::after,
+#amm-whatsapp-order-btn:hover::after,
+.add_to_cart_button:hover::after {
+    left: 100%;
+}
+
+/* 3. Global Click Liquid Ripple Effect */
+.amm-water-ripple-wave {
+    position: absolute;
+    border-radius: 50%;
+    transform: scale(0);
+    animation: ammWaterDropRipple 0.65s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.65) 0%, rgba(56, 189, 248, 0.35) 45%, rgba(14, 165, 233, 0) 75%);
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes ammWaterDropRipple {
+    to {
+        transform: scale(3);
+        opacity: 0;
+    }
+}
+
+/* 4. Payment Badges Professional Layout */
+.amm-payment-badges-card {
+    transition: all 0.3s ease;
+}
+.amm-payment-badge {
+    height: 32px;
+    transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    cursor: default;
+}
+@media (min-width: 640px) {
+    .amm-payment-badge {
+        height: 38px;
+    }
+}
+.amm-payment-badge img {
+    filter: drop-shadow(0 1px 1px rgba(0,0,0,0.04));
+    transition: transform 0.25s ease;
+}
+.amm-payment-badge:hover img {
+    transform: scale(1.08);
+}
