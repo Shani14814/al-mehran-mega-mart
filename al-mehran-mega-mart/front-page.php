@@ -1127,61 +1127,73 @@ if (!function_exists('amm_render_product_card')) {
     <?php endif; ?>
 </section>
 
-<!-- 11.5 OUR TRUSTED BRANDS CAROUSEL (AFTER AL-MEHRAN RESTAURANT) -->
-<section id="our-brands-section" class="amm-section-wrapper max-w-7xl mx-auto py-2">
-    <div class="amm-section-header-box bg-white">
-        <div class="flex items-center gap-3">
-            <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center text-sm shadow">
-                <i class="fas fa-certificate"></i>
-            </span>
-            <div>
-                <span class="text-[10px] font-extrabold text-amber-700 uppercase tracking-widest block">100% Original & Authentic</span>
-                <h2 class="text-lg md:text-2xl font-extrabold text-slate-900 font-heading">Our Trusted Brands</h2>
+<!-- 11.5 OUR TRUSTED BRANDS (HORIZONTAL SCROLLING + AUTO-SCROLL ANIMATION LIKE CATEGORY) -->
+<section id="our-brands-section" class="amm-section-wrapper py-4 md:py-8 bg-gradient-to-b from-slate-50/70 via-white to-slate-50/40 relative">
+    <div class="max-w-7xl mx-auto px-4">
+        <!-- Section Header: Super Compact on Mobile, Full Luxury on PC -->
+        <div class="flex items-center justify-between gap-3 mb-3 md:mb-6">
+            <div class="space-y-0.5 md:space-y-1.5">
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 md:px-3 md:py-1 rounded-full bg-brand-50 border border-brand-200/60 shadow-sm">
+                    <span class="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full bg-gold-500 animate-pulse"></span>
+                    <span class="text-[9px] md:text-[11px] font-black text-brand-800 uppercase tracking-widest">100% Original & Authentic</span>
+                </div>
+                <h2 class="text-base sm:text-xl md:text-3xl font-extrabold text-slate-900 font-heading tracking-tight leading-tight">
+                    Our Trusted Brands
+                </h2>
+                <p class="hidden md:block text-xs sm:text-sm text-slate-500 font-medium leading-relaxed max-w-xl">
+                    Explore top national & international brands available at AL-MEHRAN Mega Mart.
+                </p>
             </div>
-        </div>
-        <div class="hidden sm:flex items-center gap-2 text-xs font-semibold text-slate-500">
-            <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-            Official Partner Brands
-        </div>
-    </div>
 
-    <div class="amm-brands-carousel-wrapper mt-3">
-        <div class="amm-brands-track">
-            <?php
-            $brand_logos = array(
-                array('name' => 'LUX', 'file' => 'brand-1.png'),
-                array('name' => 'Farm Fresh', 'file' => 'brand-2.png'),
-                array('name' => 'Gabriel', 'file' => 'brand-3.png'),
-                array('name' => 'Mitchells', 'file' => 'brand-4.png'),
-                array('name' => 'Olpers', 'file' => 'brand-5.png'),
-                array('name' => 'Tapal Tea', 'file' => 'brand-6.png'),
-                array('name' => 'Everyday', 'file' => 'brand-7.png'),
-                array('name' => 'Surf Excel', 'file' => 'brand-8.png'),
-                array('name' => 'Colgate', 'file' => 'brand-9.png'),
-                array('name' => 'PepsiCo', 'file' => 'brand-10.png'),
-                array('name' => 'K&Ns', 'file' => 'brand-11.png'),
-                array('name' => 'Knorr', 'file' => 'brand-12.png'),
-                array('name' => 'Menu Foods', 'file' => 'brand-13.png'),
-                array('name' => 'Procter & Gamble', 'file' => 'brand-14.png'),
-                array('name' => 'Peek Freans', 'file' => 'brand-15.png'),
-                array('name' => 'Rooh Afza', 'file' => 'brand-16.png'),
-                array('name' => 'Sabroso', 'file' => 'brand-17.png'),
-                array('name' => 'Shan Foods', 'file' => 'brand-18.png'),
-                array('name' => 'Unilever', 'file' => 'brand-19.png'),
-            );
-            $brands_uri = get_template_directory_uri() . '/assets/images/brands/';
-            ?>
-            <div class="amm-brands-group">
-                <?php foreach ($brand_logos as $b) : ?>
-                    <div class="amm-brand-item amm-water-hover" title="<?php echo esc_attr($b['name']); ?>">
-                        <img src="<?php echo esc_url($brands_uri . $b['file']); ?>" alt="<?php echo esc_attr($b['name']); ?>" loading="lazy" width="160" height="80">
-                    </div>
-                <?php endforeach; ?>
+            <!-- Controls (Desktop Only - Matching Category Section) -->
+            <div class="hidden md:flex items-center gap-2 self-end">
+                <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-400 mr-2 bg-white px-3 py-1.5 rounded-full border border-slate-200 shadow-sm">
+                    <i class="fas fa-arrows-left-right text-brand-800 text-[10px]"></i> Auto-Scrolling
+                </span>
+                <button type="button" id="ammBrandPrev" aria-label="Previous Brands" class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-white border border-slate-200 text-slate-700 hover:bg-brand-800 hover:text-white hover:border-brand-800 flex items-center justify-center text-xs sm:text-sm shadow-sm hover:shadow-md transition-all active:scale-95 cursor-pointer">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button type="button" id="ammBrandNext" aria-label="Next Brands" class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-white border border-slate-200 text-slate-700 hover:bg-brand-800 hover:text-white hover:border-brand-800 flex items-center justify-center text-xs sm:text-sm shadow-sm hover:shadow-md transition-all active:scale-95 cursor-pointer">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
             </div>
-            <div class="amm-brands-group" aria-hidden="true">
-                <?php foreach ($brand_logos as $b) : ?>
-                    <div class="amm-brand-item amm-water-hover" title="<?php echo esc_attr($b['name']); ?>">
-                        <img src="<?php echo esc_url($brands_uri . $b['file']); ?>" alt="<?php echo esc_attr($b['name']); ?>" loading="lazy" width="160" height="80">
+        </div>
+
+        <!-- Carousel Container with Soft Edge Fades -->
+        <div class="relative group/carousel">
+            <!-- Left Soft Gradient Mask -->
+            <div class="pointer-events-none absolute left-0 top-0 bottom-0 w-8 md:w-16 bg-gradient-to-r from-white via-white/80 to-transparent z-10 hidden sm:block"></div>
+            <!-- Right Soft Gradient Mask -->
+            <div class="pointer-events-none absolute right-0 top-0 bottom-0 w-8 md:w-16 bg-gradient-to-l from-white via-white/80 to-transparent z-10 hidden sm:block"></div>
+
+            <div id="ammBrandTrack" class="amm-category-scroll-track flex gap-2.5 sm:gap-3.5 md:gap-4 overflow-x-auto pb-2.5 md:pb-4 pt-1 md:pt-2" style="scrollbar-width: none; -ms-overflow-style: none;">
+                <?php
+                $brand_logos = array(
+                    array('name' => 'LUX', 'file' => 'brand-1.png'),
+                    array('name' => 'Farm Fresh', 'file' => 'brand-2.png'),
+                    array('name' => 'Gabriel', 'file' => 'brand-3.png'),
+                    array('name' => 'Mitchells', 'file' => 'brand-4.png'),
+                    array('name' => 'Olpers', 'file' => 'brand-5.png'),
+                    array('name' => 'Tapal Tea', 'file' => 'brand-6.png'),
+                    array('name' => 'Everyday', 'file' => 'brand-7.png'),
+                    array('name' => 'Surf Excel', 'file' => 'brand-8.png'),
+                    array('name' => 'Colgate', 'file' => 'brand-9.png'),
+                    array('name' => 'PepsiCo', 'file' => 'brand-10.png'),
+                    array('name' => 'K&Ns', 'file' => 'brand-11.png'),
+                    array('name' => 'Knorr', 'file' => 'brand-12.png'),
+                    array('name' => 'Menu Foods', 'file' => 'brand-13.png'),
+                    array('name' => 'Procter & Gamble', 'file' => 'brand-14.png'),
+                    array('name' => 'Peek Freans', 'file' => 'brand-15.png'),
+                    array('name' => 'Rooh Afza', 'file' => 'brand-16.png'),
+                    array('name' => 'Sabroso', 'file' => 'brand-17.png'),
+                    array('name' => 'Shan Foods', 'file' => 'brand-18.png'),
+                    array('name' => 'Unilever', 'file' => 'brand-19.png'),
+                );
+                $brands_uri = get_template_directory_uri() . '/assets/images/brands/';
+                foreach ($brand_logos as $b) :
+                ?>
+                    <div class="group relative flex-shrink-0 w-28 sm:w-36 md:w-44 h-16 sm:h-20 md:h-24 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md hover:border-brand-800 transition-all duration-300 flex items-center justify-center p-2.5 sm:p-3 md:p-3.5 amm-water-hover cursor-pointer" title="<?php echo esc_attr($b['name']); ?>">
+                        <img src="<?php echo esc_url($brands_uri . $b['file']); ?>" alt="<?php echo esc_attr($b['name']); ?>" class="max-h-full max-w-full object-contain filter group-hover:scale-105 transition-transform duration-300" loading="lazy">
                     </div>
                 <?php endforeach; ?>
             </div>
@@ -1600,6 +1612,100 @@ function ammToggleFaq(index) {
         if (icon) icon.classList.add('rotate-180');
     }
 }
+
+// Brand Carousel Auto-scrolling Animation Engine (Exact Category Engine)
+(function() {
+    const track = document.getElementById('ammBrandTrack');
+    const prevBtn = document.getElementById('ammBrandPrev');
+    const nextBtn = document.getElementById('ammBrandNext');
+    if (!track) return;
+
+    let isPaused = false;
+    let isTouching = false;
+    let resumeTimeout = null;
+    let animationId = null;
+    let scrollSpeed = 0.85; // Matches Category scroll speed
+    let accumulator = 0;
+
+    setTimeout(() => {
+        startAutoScroll();
+    }, 1200);
+
+    function autoScrollStep() {
+        if (!isPaused && !isTouching && track) {
+            accumulator += scrollSpeed;
+            if (accumulator >= 1) {
+                const step = Math.floor(accumulator);
+                accumulator -= step;
+                track.scrollLeft += step;
+
+                // When reaching the end, smooth rewind to beginning
+                const maxScroll = track.scrollWidth - track.clientWidth;
+                if (maxScroll > 10 && track.scrollLeft >= maxScroll - 4) {
+                    track.scrollTo({ left: 0, behavior: 'smooth' });
+                    isPaused = true;
+                    clearTimeout(resumeTimeout);
+                    resumeTimeout = setTimeout(() => {
+                        if (!isTouching) isPaused = false;
+                    }, 1400);
+                }
+            }
+        }
+        animationId = requestAnimationFrame(autoScrollStep);
+    }
+
+    function startAutoScroll() {
+        if (!animationId) {
+            animationId = requestAnimationFrame(autoScrollStep);
+        }
+    }
+
+    function pauseTemporarily(delay = 1200) {
+        isPaused = true;
+        clearTimeout(resumeTimeout);
+        resumeTimeout = setTimeout(() => {
+            if (!isTouching) isPaused = false;
+        }, delay);
+    }
+
+    // Pause on Mouse Hover (Desktop)
+    track.addEventListener('mouseenter', () => { isPaused = true; });
+    track.addEventListener('mouseleave', () => { pauseTemporarily(600); });
+
+    // Touch & Swipe Support (Mobile iOS / Android)
+    track.addEventListener('touchstart', () => {
+        isTouching = true;
+        isPaused = true;
+    }, { passive: true });
+
+    track.addEventListener('touchend', () => {
+        isTouching = false;
+        pauseTemporarily(1000);
+    }, { passive: true });
+
+    track.addEventListener('touchcancel', () => {
+        isTouching = false;
+        pauseTemporarily(1000);
+    }, { passive: true });
+
+    // Arrow Buttons Controls (Desktop & Mobile)
+    if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+            pauseTemporarily(2500);
+            const cardWidth = track.firstElementChild ? track.firstElementChild.offsetWidth + 16 : 180;
+            track.scrollBy({ left: cardWidth * 2, behavior: 'smooth' });
+        });
+    }
+
+    if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+            pauseTemporarily(2500);
+            const cardWidth = track.firstElementChild ? track.firstElementChild.offsetWidth + 16 : 180;
+            track.scrollBy({ left: -(cardWidth * 2), behavior: 'smooth' });
+        });
+    }
+})();
+
 </script>
 
 <a href="https://wa.me/923443838170?text=Assalam-o-Alaikum%20AL-MEHRAN,%20I%20want%20to%20place%20an%20order." target="_blank" rel="noreferrer" class="fixed bottom-16 md:bottom-6 right-4 z-40 bg-emerald-600 hover:bg-emerald-700 text-white rounded-full p-3.5 shadow-2xl flex items-center gap-2 font-extrabold text-xs md:text-sm transition-all hover:scale-105 border-2 border-emerald-400 no-underline">
